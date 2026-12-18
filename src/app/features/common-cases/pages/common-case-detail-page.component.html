@@ -1,10 +1,14 @@
 @if (case(); as c) {
   <div class="detail">
-    <a class="back-link" [routerLink]="localeUrl.localize('/common-cases')"><app-icon name="ArrowLeft" [size]="16" /> {{ i18n.t('commonCasesPage.allCases') }}</a>
+    <app-breadcrumbs [items]="crumbs()" [currentPath]="currentPath()" />
 
     <header class="case-header">
       <span class="badge">{{ i18n.t('commonCasesPage.caseLabel') }} {{ c.number }}</span>
       <h1>{{ c.title }}</h1>
+      <app-author-byline />
+      @if (extras(); as x) {
+        <app-quick-answer [text]="x.quickAnswer" />
+      }
       <p class="scenario">{{ c.scenario }}</p>
     </header>
 
@@ -54,10 +58,13 @@
       <h2><app-icon name="WalletCards" [size]="18" /> {{ i18n.t('commonCasesPage.exampleMoney') }}</h2>
       <p class="muted">{{ i18n.t('commonCasesPage.estateUsed') }}: PKR {{ c.exampleEstate | number: '1.0-0' }}</p>
       <div class="money-grid">
-        @for (share of c.keyShares; track share.label) {
+        @for (share of shareAmounts(); track share.label) {
           <div class="money-card">
             <span class="label">{{ share.label }}</span>
             <span class="fraction numeric">{{ share.value }}</span>
+            @if (share.amount !== null) {
+              <span class="amount numeric">PKR {{ share.amount | number: '1.0-0' }}</span>
+            }
           </div>
         }
       </div>
@@ -67,6 +74,38 @@
       <h2><app-icon name="FileText" [size]="18" /> {{ i18n.t('commonCasesPage.ruleExplanation') }}</h2>
       <p class="explanation">{{ c.ruleExplanation }}</p>
     </section>
+
+    @if (extras(); as x) {
+      @for (section of x.sections; track section.heading) {
+        <section class="extra-section">
+          <h2>{{ section.heading }}</h2>
+          <app-rich-text [body]="section.body" />
+        </section>
+      }
+      <app-faq-list [faqs]="x.faqs" />
+      <section class="related-links">
+        @if (relatedLessons().length > 0) {
+          <div>
+            <h2>Related lessons</h2>
+            <ul>
+              @for (l of relatedLessons(); track l.slug) {
+                <li><a [routerLink]="localeUrl.localize('/learn/' + l.slug)">{{ l.title }}</a></li>
+              }
+            </ul>
+          </div>
+        }
+        @if (relatedGuides().length > 0) {
+          <div>
+            <h2>Related guides</h2>
+            <ul>
+              @for (g of relatedGuides(); track g.slug) {
+                <li><a [routerLink]="'/guides/' + g.slug">{{ g.title }}</a></li>
+              }
+            </ul>
+          </div>
+        }
+      </section>
+    }
 
     <section>
       <h2>{{ i18n.t('commonCasesPage.relatedConcepts') }}</h2>

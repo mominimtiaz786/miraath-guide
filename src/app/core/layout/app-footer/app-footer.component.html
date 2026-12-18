@@ -6,6 +6,13 @@
         <span class="wordmark">Miraath Guide</span>
       </div>
       <p>{{ i18n.t('footer.summary') }}</p>
+      <p class="social">
+        <span>{{ i18n.t('nav.follow') }}:</span>
+        @for (social of author.socials; track social.url) {
+          <a [href]="social.url" target="_blank" rel="noopener me">{{ social.label }}</a>
+        }
+        <a [href]="'mailto:' + author.email">{{ author.email }}</a>
+      </p>
     </div>
 
     <nav class="col" [attr.aria-label]="i18n.t('nav.quickLinks')">
@@ -19,9 +26,11 @@
 
     <nav class="col" [attr.aria-label]="i18n.t('nav.resources')">
       <h3>{{ i18n.t('nav.resources') }}</h3>
+      <a [routerLink]="localeUrl.localize('/guides')">{{ i18n.t('nav.guides') }}</a>
       <a [routerLink]="localeUrl.localize('/inheritance-guide')">{{ i18n.t('nav.inheritanceGuide') }}</a>
       <a [routerLink]="localeUrl.localize('/glossary')">{{ i18n.t('nav.glossary') }}</a>
-      <a [routerLink]="localeUrl.localize('/methodology')">{{ i18n.t('nav.methodology') }}</a>
+      <a [routerLink]="localeUrl.localize('/sources')">{{ i18n.t('nav.sources') }}</a>
+      <a [routerLink]="localeUrl.localize('/contact')">{{ i18n.t('nav.contact') }}</a>
       <a [routerLink]="localeUrl.localize('/privacy')">{{ i18n.t('nav.privacy') }}</a>
       <a [routerLink]="localeUrl.localize('/disclaimer')">{{ i18n.t('nav.disclaimer') }}</a>
     </nav>

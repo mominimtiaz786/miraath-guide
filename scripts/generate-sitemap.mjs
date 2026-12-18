@@ -9,59 +9,72 @@ const workspaceRoot = resolve(__dirname, '..');
 const sitemapPath = resolve(workspaceRoot, 'public/sitemap.xml');
 const siteUrl = 'https://miraath-guide.islamictools.app';
 
-const locales = [
-  { code: 'en', prefix: '' },
-  { code: 'ur', prefix: '/ur' },
-  { code: 'hi', prefix: '/hi' },
-  { code: 'fr', prefix: '/fr' },
-  { code: 'ar', prefix: '/ar' },
-];
+/**
+ * Only locales we ask Google to index are listed (keep in sync with
+ * INDEXABLE_LOCALES in src/app/core/seo/seo.constants.ts). Translated pages
+ * stay live for visitors but are noindex for now. Privacy, disclaimer and
+ * contact pages are noindex (policy pages) and left out on purpose.
+ */
+const locales = [{ code: 'en', prefix: '' }];
+
+const today = new Date().toISOString().split('T')[0];
 
 const localizePath = (path, locale) => {
   if (locale.code === 'en') return path;
   return path === '/' ? `${locale.prefix}/` : `${locale.prefix}${path}`;
 };
 
-const lastModifiedForFile = (relativeDataPath) => {
+/**
+ * The date the page's source last changed: today if it has uncommitted edits,
+ * otherwise its last commit date. Every URL gets its own real date instead of
+ * one shared build date.
+ */
+const lastModified = (...relativePaths) => {
+  const run = (command) => execSync(command, { cwd: workspaceRoot, encoding: 'utf8' }).trim();
+  const quoted = relativePaths.map((path) => `'${path}'`).join(' ');
   try {
-    const rawGitDate = execSync(`git log -1 --format=%cI -- ${relativeDataPath}`, {
-      cwd: workspaceRoot,
-      encoding: 'utf8',
-    }).trim();
-    return rawGitDate ? new Date(rawGitDate).toISOString().split('T')[0] : null;
+    if (run(`git status --porcelain -- ${quoted}`)) return today;
+    const rawGitDate = run(`git log -1 --format=%cI -- ${quoted}`);
+    return rawGitDate ? new Date(rawGitDate).toISOString().split('T')[0] : today;
   } catch {
-    return null;
+    return today;
   }
 };
 
-const buildSlugFamilies = (relativeDataPath, routePrefix) => {
-  const dataFilePath = resolve(workspaceRoot, relativeDataPath);
-  const dataFile = readFileSync(dataFilePath, 'utf8');
-  const slugs = [...dataFile.matchAll(/slug:\s*'([^']+)'/g)].map((match) => match[1]);
-  const fileLastmod = lastModifiedForFile(relativeDataPath);
-  return slugs.map((slug) => ({
-    path: `${routePrefix}/${slug}`,
-    lastmod: fileLastmod,
-  }));
+const slugsIn = (relativeDataPath) => {
+  const dataFile = readFileSync(resolve(workspaceRoot, relativeDataPath), 'utf8');
+  return [...dataFile.matchAll(/^\s{4}slug:\s*'([^']+)'/gm)].map((match) => match[1]);
 };
 
+const slugFamilies = (relativeDataPath, routePrefix, options = {}) => {
+  const lastmod = lastModified(relativeDataPath);
+  return slugsIn(relativeDataPath).map((slug) => ({ path: `${routePrefix}/${slug}`, lastmod, ...options }));
+};
+
+const feature = (path) => `src/app/features/${path}`;
+
 const staticFamilies = [
-  '/',
-  '/calculator',
-  '/common-cases',
-  '/learn',
-  '/about',
-  '/methodology',
-  '/glossary',
-  '/inheritance-guide',
-  '/privacy',
-  '/disclaimer',
-].map((path) => ({ path, lastmod: null }));
+  ['/', feature('home'), 'src/app/i18n/locales/en.ts'],
+  ['/calculator', feature('calculator/pages/calculator-intro-page.component.html')],
+  ['/common-cases', feature('common-cases/pages/common-cases-list-page.component.html')],
+  ['/learn', feature('learn/pages/learn-landing-page.component.html')],
+  ['/about', feature('about'), 'src/app/data/site'],
+  ['/methodology', feature('methodology')],
+  ['/glossary', feature('glossary'), 'src/app/data/glossary/glossary.data.ts'],
+  ['/inheritance-guide', feature('inheritance-guide')],
+].map(([path, ...sources]) => ({ path, lastmod: lastModified(...sources) }));
+
+const englishOnlyFamilies = [
+  ['/guides', feature('guides'), 'src/app/data/guides/guides.data.ts'],
+  ['/sources', feature('sources'), 'src/app/data/sources/sources.data.ts'],
+].map(([path, ...sources]) => ({ path, lastmod: lastModified(...sources), englishOnly: true }));
 
 const families = [
   ...staticFamilies,
-  ...buildSlugFamilies('src/app/data/lessons/lessons.data.ts', '/learn'),
-  ...buildSlugFamilies('src/app/data/common-cases/common-cases.data.ts', '/common-cases'),
+  ...englishOnlyFamilies,
+  ...slugFamilies('src/app/data/lessons/lessons.data.ts', '/learn'),
+  ...slugFamilies('src/app/data/common-cases/common-cases.data.ts', '/common-cases'),
+  ...slugFamilies('src/app/data/guides/guides.data.ts', '/guides', { englishOnly: true }),
 ];
 
 const escapeXml = (value) =>
@@ -87,19 +100,19 @@ const alternateTags = (familyPath) =>
     .join('\n');
 
 const entries = families.flatMap((family) =>
-  locales.map((locale) => ({
-    familyPath: family.path,
+  (family.englishOnly ? [locales[0]] : locales).map((locale) => ({
+    family,
     loc: `${siteUrl}${localizePath(family.path, locale)}`,
-    lastmod: family.lastmod,
   })),
 );
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries
-  .map((entry) => {
-    const lastmodTag = entry.lastmod ? `\n    <lastmod>${escapeXml(entry.lastmod)}</lastmod>` : '';
-    return `  <url>\n    <loc>${escapeXml(entry.loc)}</loc>${lastmodTag}\n${alternateTags(entry.familyPath)}\n  </url>`;
+  .map(({ family, loc }) => {
+    const lastmodTag = family.lastmod ? `\n    <lastmod>${escapeXml(family.lastmod)}</lastmod>` : '';
+    const alternates = family.englishOnly || locales.length < 2 ? '' : `\n${alternateTags(family.path)}`;
+    return `  <url>\n    <loc>${escapeXml(loc)}</loc>${lastmodTag}${alternates}\n  </url>`;
   })
   .join('\n')}\n</urlset>\n`;
 
 writeFileSync(sitemapPath, xml, 'utf8');
-console.log(`Wrote ${entries.length} localized sitemap URLs to ${sitemapPath}`);
+console.log(`Wrote ${entries.length} sitemap URLs to ${sitemapPath}`);

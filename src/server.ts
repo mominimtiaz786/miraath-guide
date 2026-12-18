@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
 import { LESSONS } from './app/data/lessons/lessons.data';
 import { COMMON_CASES } from './app/data/common-cases/common-cases.data';
+import { GUIDES } from './app/data/guides/guides.data';
 import { PREFIXED_LOCALE_CODES } from './app/i18n/config/locale.config';
 import { createLeadsApi } from './server/leads/leads-api';
 import { describeLeadsConfig, readLeadsConfig } from './server/leads/leads-config';
@@ -78,7 +79,7 @@ app.use(
 // invalid lesson slugs do not render a false 200 with stale metadata.
 app.use((req, res, next) => {
   const localePattern = `(?:${PREFIXED_LOCALE_CODES.join('|')})`;
-  const detailMatch = req.path.match(new RegExp(`^/(?:${localePattern}/)?(learn|common-cases)/([^/]+)/?$`));
+  const detailMatch = req.path.match(new RegExp(`^/(?:${localePattern}/)?(learn|common-cases|guides)/([^/]+)/?$`));
   if (!detailMatch) {
     next();
     return;
@@ -88,7 +89,9 @@ app.use((req, res, next) => {
   const exists =
     section === 'learn'
       ? LESSONS.some((lesson) => lesson.slug === slug)
-      : COMMON_CASES.some((commonCase) => commonCase.slug === slug);
+      : section === 'guides'
+        ? GUIDES.some((guide) => guide.slug === slug)
+        : COMMON_CASES.some((commonCase) => commonCase.slug === slug);
 
   if (exists) {
     next();

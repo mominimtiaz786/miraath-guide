@@ -2,6 +2,7 @@ import { RenderMode, ServerRoute } from '@angular/ssr';
 import { PREFIXED_LOCALE_CODES } from './i18n/config/locale.config';
 import { COMMON_CASES } from './data/common-cases/common-cases.data';
 import { LESSONS } from './data/lessons/lessons.data';
+import { GUIDES } from './data/guides/guides.data';
 
 const staticPrerenderPaths = [
   '',
@@ -12,6 +13,9 @@ const staticPrerenderPaths = [
   'about',
   'glossary',
   'inheritance-guide',
+  'guides',
+  'sources',
+  'contact',
   'privacy',
   'disclaimer',
   '404',
@@ -48,6 +52,13 @@ const localizedDynamicRoutes = (locale = ''): ServerRoute[] => {
       renderMode: RenderMode.Prerender,
       async getPrerenderParams() {
         return LESSONS.map((l) => ({ slug: l.slug }));
+      },
+    },
+    {
+      path: `${prefix}guides/:slug`,
+      renderMode: RenderMode.Prerender,
+      async getPrerenderParams() {
+        return GUIDES.map((g) => ({ slug: g.slug }));
       },
     },
   ];

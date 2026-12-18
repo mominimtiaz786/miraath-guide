@@ -33,15 +33,6 @@ export const FR_COMMON_CASES = localizeCommonCases(COMMON_CASES, {
     calculationSteps: ['La fille prend 1/2.', 'La mère prend 1/6.', 'Le père prend son 1/6.', 'Le reliquat de 1/6 revient aussi au père.'],
     ruleExplanation: 'Le père peut recevoir à la fois une part fixe et le reliquat quand aucun Asabah plus proche n’existe.',
   },
-  'one-daughter-with-parents': {
-    title: 'Une fille avec les parents',
-    summary: 'La moitié de la fille et les parts des parents épuisent la succession.',
-    scenario: 'Même structure que le cas précédent, présentée pour mettre en évidence la combinaison des parts.',
-    keyShares: [{ label: 'Fille', value: '1/2' }, { label: 'Mère', value: '1/6' }, { label: 'Père', value: '1/3' }],
-    eligibleHeirs: [{ label: 'Fille', value: '1/2 - part fixe' }, { label: 'Mère', value: '1/6 - part fixe' }, { label: 'Père', value: '1/3 - fixe plus reliquat' }],
-    calculationSteps: ['Attribuer 1/2 à la fille.', 'Attribuer 1/6 à la mère.', 'Attribuer 1/6 au père.', 'Ajouter le reliquat de 1/6 au père.'],
-    ruleExplanation: 'Ce cas vérifie que les parts fixes et le reliquat peuvent totaliser exactement une succession.',
-  },
   'two-daughters-with-parents': {
     title: 'Deux filles ou plus avec les parents',
     heirs: [{ label: 'Père', icon: 'UserRound' }, { label: 'Mère', icon: 'UserRound' }, { label: 'Filles', icon: 'UsersRound' }],

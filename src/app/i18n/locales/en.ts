@@ -44,7 +44,17 @@ export const EN_TRANSLATIONS = {
     resources: 'Resources',
     inheritanceGuide: 'Free Inheritance Guide',
     quickLinks: 'Quick Links',
+    guides: 'Inheritance Guides',
+    sources: 'Sources',
+    contact: 'Contact',
+    follow: 'Follow',
     startCalculation: 'Start Calculation',
+  },
+  byline: {
+    writtenBy: 'Written by',
+    reviewed: 'Last reviewed',
+    method: 'Hanafi method',
+    sources: 'Sources',
   },
   footer: {
     summary: 'A trusted guide to Islamic inheritance. Clear. Accurate. Guided.',
@@ -605,18 +615,22 @@ export const EN_TRANSLATIONS = {
     privacyBefore:
       'The calculator runs entirely in your browser. There is no account, and your family details and results are never sent to a server or database - see the',
     privacyAfter: 'page for details.',
-    reviewStrong: 'Scholarly review - placeholder.',
+    reviewStrong: 'Scholarly review.',
     reviewBody:
       "This MVP's rule set has been reference-implementation verified against classical worked examples, but has not yet been formally reviewed by named scholars. We are not listing reviewer names or credentials until that review has actually taken place - this section will be updated once it has.",
     disclaimerHeading: 'Disclaimer',
     disclaimerBefore:
       'Miraath Guide is an educational calculation aid based on the implemented Hanafi methodology. Complex cases, disputed facts, local law, estate ownership, debts, bequests, missing persons, unborn heirs, and other special circumstances should be reviewed by a qualified scholar and relevant legal professional. Read the full',
     disclaimerAfter: '.',
-    contactHeading: 'Contact - placeholder',
-    contactBody:
-      'A dedicated contact channel is not yet published for this MVP. This section is a clearly marked placeholder, to be replaced with a real contact method once one is established.',
+    contactHeading: 'Contact',
+    contactBody: 'Questions, corrections or feedback on a calculation are welcome. Every reported error is checked against the rule set and the fix is published on the site. Write to the email address below or send a message on Instagram.',
     disclaimerLink: 'Disclaimer',
     privacyLink: 'Privacy',
+    authorHeading: 'Who writes Miraath Guide',
+    authorBody:
+      "Miraath Guide is written and built by Momin Imtiaz, the developer behind the calculator, its Faraid lessons and its worked cases. Every rule the calculator applies is taken from the documented Hanafi position and checked against classical worked examples, and each lesson cites the Qur'anic verse or hadith it rests on. Momin is not a mufti, and the site does not issue fatwas: the goal is to make the established rules clear enough that a family can follow their own case and know when to take it to a scholar.",
+    authorVideos: 'Short videos explaining real inheritance cases are published on Instagram and YouTube.',
+    emailLabel: 'Email',
   },
   disclaimerPage: {
     banner:

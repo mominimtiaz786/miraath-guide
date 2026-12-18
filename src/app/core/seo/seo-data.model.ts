@@ -12,6 +12,12 @@ export interface SeoData {
   ogType?: string;
   twitterCard?: string;
   twitterDescription?: string;
+  /**
+   * Content that exists only in English (guides, sources, contact). Localized
+   * copies of the route render the English text, so they are `noindex` and
+   * emit no hreflang alternates.
+   */
+  englishOnly?: boolean;
 }
 
 export interface SeoApplyOptions {

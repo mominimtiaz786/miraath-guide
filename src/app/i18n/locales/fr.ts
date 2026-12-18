@@ -636,16 +636,15 @@ export const FR_TRANSLATIONS = {
     privacyBefore:
       'Le calculateur fonctionne entièrement dans votre navigateur. Il n’y a pas de compte, et vos détails familiaux et résultats ne sont jamais envoyés à un serveur ni à une base de données - voyez la page',
     privacyAfter: 'pour les détails.',
-    reviewStrong: 'Révision savante - espace réservé.',
+    reviewStrong: 'Révision savante.',
     reviewBody:
       'Le jeu de règles de cette version initiale a été vérifié par implémentation de référence face à des exemples classiques résolus, mais n’a pas encore fait l’objet d’une révision formelle par des savants nommés. Nous n’indiquons ni noms ni qualifications de relecteurs tant que cette révision n’a pas réellement eu lieu - cette section sera mise à jour une fois que ce sera le cas.',
     disclaimerHeading: 'Avertissement',
     disclaimerBefore:
       'Miraath Guide est une aide au calcul à visée éducative fondée sur la méthodologie hanafite implémentée. Les cas complexes, les faits contestés, le droit local, la propriété des biens, les dettes, les legs, les personnes disparues, les héritiers à naître et autres circonstances particulières doivent être examinés par un savant qualifié et un professionnel du droit compétent. Lisez l’intégralité de l’',
     disclaimerAfter: '.',
-    contactHeading: 'Contact - espace réservé',
-    contactBody:
-      'Aucun canal de contact dédié n’est encore publié pour cette version initiale. Cette section est un espace réservé clairement identifié, à remplacer par un vrai moyen de contact dès qu’il sera établi.',
+    contactHeading: 'Contact',
+    contactBody: 'Questions, corrections ou remarques sur un calcul sont les bienvenues. Écrivez à l’adresse ci-dessous ou envoyez un message sur Instagram.',
     disclaimerLink: 'Avertissement',
     privacyLink: 'Confidentialité',
   },

@@ -2,7 +2,7 @@ import { SeoDictionary } from './seo.types';
 
 export const EN_SEO: SeoDictionary = {
   home: {
-    title: 'Islamic Inheritance Calculator | Miraath Guide',
+    title: 'Islamic Inheritance Calculator (Hanafi) – Shares Explained',
     description:
       'Calculate Islamic inheritance shares for eligible heirs with Miraath Guide, an educational Sharia inheritance calculator based on the principles of Ilm al-Faraid.',
     keywords: ['islamic inheritance calculator', 'muslim inheritance calculator', 'sharia inheritance calculator'],
@@ -10,7 +10,7 @@ export const EN_SEO: SeoDictionary = {
     twitterDescription: 'Calculate Islamic inheritance shares and understand the principles of Ilm al-Faraid.',
   },
   calculator: {
-    title: 'Sharia Inheritance Calculator - Calculate Heir Shares | Miraath Guide',
+    title: 'Faraid Calculator – Step-by-Step Heir Shares | Miraath Guide',
     description:
       'Use the Miraath Guide Sharia inheritance calculator to estimate the shares of eligible heirs and understand how the calculation was determined.',
     keywords: ['sharia inheritance calculator', 'islamic inheritance law calculator', 'inheritance islamic calculator'],
@@ -63,10 +63,12 @@ export const EN_SEO: SeoDictionary = {
     title: 'Privacy Policy | Miraath Guide',
     description:
       'Read how Miraath Guide handles your data: no accounts, no calculation data uploaded, and inheritance figures processed locally in your browser.',
+    robots: 'noindex, follow',
   },
   disclaimer: {
     title: 'Disclaimer | Miraath Guide',
     description: 'Important limitations to read before relying on a Miraath Guide inheritance calculation result.',
+    robots: 'noindex, follow',
   },
   notFound: {
     title: 'Page Not Found | Miraath Guide',

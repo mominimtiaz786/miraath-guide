@@ -12,7 +12,11 @@ import { AppIconComponent } from '../../icons/app-icon.component';
         @if (source(id); as ref) {
           <li class="source-pill" [title]="ref.translation">
             <app-icon name="BookMarked" [size]="14" />
-            {{ ref.label }}
+            @if (ref.url) {
+              <a [href]="ref.url" target="_blank" rel="noopener">{{ ref.label }}</a>
+            } @else {
+              {{ ref.label }}
+            }
           </li>
         }
       }
@@ -20,6 +24,10 @@ import { AppIconComponent } from '../../icons/app-icon.component';
   `,
   styles: [
     `
+      .source-pill a {
+        color: inherit;
+        text-decoration: underline;
+      }
       .sources {
         list-style: none;
         margin: 0;

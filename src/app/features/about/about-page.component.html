@@ -8,6 +8,25 @@
     <p>{{ i18n.t('aboutPage.whatBody') }}</p>
   </section>
 
+  <section id="author" class="author-section">
+    <h2>{{ i18n.t('aboutPage.authorHeading') }}</h2>
+    <div class="author-card">
+      <img [src]="author.avatar" [alt]="author.name" width="96" height="96" loading="lazy" decoding="async" />
+      <div>
+        <p class="author-name">{{ author.name }}</p>
+        <p class="author-role">{{ author.role }}</p>
+      </div>
+    </div>
+    <p>{{ i18n.t('aboutPage.authorBody') }}</p>
+    <p>{{ i18n.t('aboutPage.authorVideos') }}</p>
+    <ul class="link-list">
+      @for (social of author.socials; track social.url) {
+        <li><a class="text-link-inline" [href]="social.url" target="_blank" rel="noopener me">{{ social.label }}: {{ social.handle }}</a></li>
+      }
+      <li>{{ i18n.t('aboutPage.emailLabel') }}: <a class="text-link-inline" [href]="'mailto:' + author.email">{{ author.email }}</a></li>
+    </ul>
+  </section>
+
   <section>
     <h2>{{ i18n.t('aboutPage.whyHeading') }}</h2>
     <p>{{ i18n.t('aboutPage.whyBody') }}</p>
@@ -63,5 +82,9 @@
   <section>
     <h2>{{ i18n.t('aboutPage.contactHeading') }}</h2>
     <p>{{ i18n.t('aboutPage.contactBody') }}</p>
+    <p>
+      {{ i18n.t('aboutPage.emailLabel') }}: <a class="text-link-inline" [href]="'mailto:' + author.email">{{ author.email }}</a>
+      · <a class="text-link-inline" [routerLink]="localeUrl.localize('/contact')">{{ i18n.t('nav.contact') }}</a>
+    </p>
   </section>
 </div>

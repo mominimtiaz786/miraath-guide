@@ -1,0 +1,60 @@
+<app-page-hero
+  eyebrow="CONTACT"
+  heading="Contact Miraath Guide"
+  body="Found a result that looks wrong, or have a question about a lesson? Get in touch. Every message is read."
+></app-page-hero>
+
+<div class="content">
+  <section>
+    <h2>Email</h2>
+    <p>
+      The quickest way to reach us is by email:
+      <a class="text-link-inline" [href]="'mailto:' + author.email">{{ author.email }}</a>
+    </p>
+  </section>
+
+  <section>
+    <h2>Social media</h2>
+    <ul class="link-list">
+      @for (social of author.socials; track social.url) {
+        <li>
+          {{ social.label }}:
+          <a class="text-link-inline" [href]="social.url" target="_blank" rel="noopener me">{{ social.handle }}</a>
+        </li>
+      }
+    </ul>
+    <p>Short videos on Instagram and YouTube walk through real inheritance cases step by step.</p>
+  </section>
+
+  <section>
+    <h2>What to include when reporting a calculation</h2>
+    <ul>
+      <li>The gender of the deceased.</li>
+      <li>Every surviving relative you entered, with counts (for example "wife, 2 sons, 1 daughter, mother").</li>
+      <li>The shares the calculator gave, and the shares you expected with the source for them if you have one.</li>
+    </ul>
+    <p>
+      Please don't send names, ID numbers or documents. The relationships alone are enough to check a calculation.
+    </p>
+  </section>
+
+  <section>
+    <h2>Scholars and teachers</h2>
+    <p>
+      If you teach Faraid or have formal training in Hanafi fiqh and are willing to review the rule set, please email. A named
+      scholarly review is the most valuable improvement the site can make. See the
+      <a class="text-link-inline" [routerLink]="localeUrl.localize('/methodology')">methodology</a> and
+      <a class="text-link-inline" [routerLink]="localeUrl.localize('/sources')">sources</a> pages for what the calculator
+      currently implements.
+    </p>
+  </section>
+
+  <section>
+    <h2>Personal rulings</h2>
+    <p>
+      Miraath Guide can't issue a fatwa or give legal advice about a specific estate. For a disputed or complex case, please
+      consult a qualified mufti and, where property must be transferred, a lawyer in your country. Read the
+      <a class="text-link-inline" [routerLink]="localeUrl.localize('/disclaimer')">disclaimer</a> for details.
+    </p>
+  </section>
+</div>

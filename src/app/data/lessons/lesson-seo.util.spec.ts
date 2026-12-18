@@ -6,7 +6,7 @@ describe('getLessonSeoData', () => {
     const lesson = LESSONS[0];
     const data = getLessonSeoData(lesson, lesson.slug);
 
-    expect(data.title).toBe(`${lesson.title} | Miraath Guide`);
+    expect(data.title).toBe(lesson.metaTitle ?? `${lesson.title} | Miraath Guide`);
     expect(data.description).toBe(lesson.metaDescription ?? lesson.summary);
     expect(data.canonicalPath).toBe(`/learn/${lesson.slug}`);
     expect(data.robots).toBeUndefined();

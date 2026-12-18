@@ -21,7 +21,7 @@ export const FR_SEO: SeoDictionary = {
       'Téléchargez le cahier gratuit de Miraath Guide sur l’héritage familial : exemples hanafites, listes de contrôle de la succession et fiches pratiques pour préparer la suite. PDF en anglais.',
     ogImage: '/images/inheritance-guide/starter-kit-cover.jpg',
   },
-  privacy: { title: 'Politique de confidentialité | Miraath Guide', description: 'Découvrez comment Miraath Guide traite vos données : pas de compte, calculs dans votre navigateur.' },
-  disclaimer: { title: 'Avertissement | Miraath Guide', description: 'Limites importantes à lire avant de vous appuyer sur un résultat de Miraath Guide.' },
+  privacy: { title: 'Politique de confidentialité | Miraath Guide', description: 'Découvrez comment Miraath Guide traite vos données : pas de compte, calculs dans votre navigateur.', robots: 'noindex, follow' },
+  disclaimer: { title: 'Avertissement | Miraath Guide', description: 'Limites importantes à lire avant de vous appuyer sur un résultat de Miraath Guide.', robots: 'noindex, follow' },
   notFound: { title: 'Page introuvable | Miraath Guide', description: 'La page recherchée a peut-être été déplacée ou n’existe plus.', robots: 'noindex, follow' },
 };

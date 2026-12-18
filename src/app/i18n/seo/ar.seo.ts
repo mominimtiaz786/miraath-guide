@@ -21,7 +21,7 @@ export const AR_SEO: SeoDictionary = {
       'حمّل دليل العمل المجاني من Miraath Guide لميراث الأسرة: أمثلة على المذهب الحنفي وقوائم تحقق للتركة وأوراق عمل تطبيقية للاستعداد لخطوتك التالية. الملف بالإنجليزية.',
     ogImage: '/images/inheritance-guide/starter-kit-cover.jpg',
   },
-  privacy: { title: 'سياسة الخصوصية | Miraath Guide', description: 'اعرف كيف يتعامل Miraath Guide مع بياناتك: لا حسابات ولا رفع لبيانات الحساب.' },
-  disclaimer: { title: 'إخلاء المسؤولية | Miraath Guide', description: 'حدود مهمة يجب قراءتها قبل الاعتماد على نتيجة حساب في Miraath Guide.' },
+  privacy: { title: 'سياسة الخصوصية | Miraath Guide', description: 'اعرف كيف يتعامل Miraath Guide مع بياناتك: لا حسابات ولا رفع لبيانات الحساب.', robots: 'noindex, follow' },
+  disclaimer: { title: 'إخلاء المسؤولية | Miraath Guide', description: 'حدود مهمة يجب قراءتها قبل الاعتماد على نتيجة حساب في Miraath Guide.', robots: 'noindex, follow' },
   notFound: { title: 'الصفحة غير موجودة | Miraath Guide', description: 'الصفحة التي تبحث عنها ربما نُقلت أو لم تعد موجودة.', robots: 'noindex, follow' },
 };
