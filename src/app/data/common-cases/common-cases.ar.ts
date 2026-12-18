@@ -33,15 +33,6 @@ export const AR_COMMON_CASES = localizeCommonCases(COMMON_CASES, {
     calculationSteps: ['للبنت النصف.', 'للأم السدس.', 'للأب السدس فرضا.', 'الباقي سدس ويضاف إلى الأب تعصيبا.'],
     ruleExplanation: 'الأب يجمع بين الفرض والتعصيب عند وجود فرع وارث أنثى وعدم وجود عاصب أقرب.',
   },
-  'one-daughter-with-parents': {
-    title: 'بنت واحدة مع الأبوين',
-    summary: 'نصف البنت مع أنصبة الأبوين يستوعب التركة.',
-    scenario: 'الحالة نفسها من زاوية البنت لإظهار اجتماع نصفها مع نصيب الأبوين.',
-    keyShares: [{ label: 'بنت', value: '1/2' }, { label: 'أم', value: '1/6' }, { label: 'أب', value: '1/3' }],
-    eligibleHeirs: [{ label: 'بنت', value: '1/2 - فرض' }, { label: 'أم', value: '1/6 - فرض' }, { label: 'أب', value: '1/3 - فرض مع الباقي' }],
-    calculationSteps: ['يعطى للبنت النصف.', 'يعطى للأم السدس.', 'يعطى للأب السدس.', 'يضاف الباقي، وهو سدس، إلى الأب.'],
-    ruleExplanation: 'توضح هذه المسألة توافق الفروض والباقي مع كامل التركة عند عدم العول أو الرد.',
-  },
   'two-daughters-with-parents': {
     title: 'بنتان فأكثر مع الأبوين',
     heirs: [{ label: 'أب', icon: 'UserRound' }, { label: 'أم', icon: 'UserRound' }, { label: 'بنات', icon: 'UsersRound' }],

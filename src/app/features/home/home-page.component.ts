@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, OnDestroy, computed, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, OnDestroy, computed, effect, inject } from '@angular/core';
 import { StructuredDataService } from '../../core/seo/structured-data.service';
 import { SectionHeadingComponent } from '../../shared/components/section-heading/section-heading.component';
 import { IconFeatureCardComponent } from '../../shared/components/icon-feature-card/icon-feature-card.component';
@@ -17,6 +17,10 @@ import { CommonCaseRepository } from '../../data/common-cases/common-case.reposi
 import { LessonRepository } from '../../data/lessons/lesson.repository';
 import { LocaleUrlService } from '../../i18n/locale-url.service';
 import { TranslationService } from '../../i18n/translation.service';
+import { FaqListComponent } from '../../shared/components/faq-list/faq-list.component';
+import { GUIDES } from '../../data/guides/guides.data';
+import { HOME_FAQS, HOME_SHARE_TABLE } from '../../data/site/home-content';
+import { ORGANIZATION_ID, faqSchema, organizationSchema } from '../../data/site/author.data';
 
 @Component({
   selector: 'app-home-page',
@@ -34,6 +38,7 @@ import { TranslationService } from '../../i18n/translation.service';
     IslamicPatternComponent,
     LessonCardComponent,
     AppIconComponent,
+    FaqListComponent,
   ],
   templateUrl: './home-page.component.html',
   styleUrl: './home-page.component.css',
@@ -47,33 +52,52 @@ export class HomePageComponent implements OnDestroy {
   protected readonly localeUrl = inject(LocaleUrlService);
 
   constructor() {
-    this.structuredData.set('website', {
-      '@context': 'https://schema.org',
-      '@type': 'WebSite',
-      name: 'Miraath Guide',
-      url: `https://miraath-guide.islamictools.app${this.localeUrl.localize('/')}`,
-      description: this.i18n.t('home.body'),
-    });
-    this.structuredData.set('app', {
-      '@context': 'https://schema.org',
-      '@type': 'WebApplication',
-      name: 'Miraath Guide',
-      url: `https://miraath-guide.islamictools.app${this.localeUrl.localize('/')}`,
-      applicationCategory: 'EducationalApplication',
-      operatingSystem: 'Any',
-      description: this.i18n.t('home.body'),
-      offers: {
-        '@type': 'Offer',
-        price: '0',
-        priceCurrency: 'USD',
-      },
+    // Runs again once the locale resolves on NavigationEnd, so language-specific schema matches the page.
+    effect(() => {
+      this.structuredData.set('website', {
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: 'Miraath Guide',
+        url: `https://miraath-guide.islamictools.app${this.localeUrl.localize('/')}`,
+        description: this.i18n.t('home.body'),
+        inLanguage: this.i18n.locale(),
+        publisher: { '@id': ORGANIZATION_ID },
+      });
+      this.structuredData.set('organization', { '@context': 'https://schema.org', ...organizationSchema() });
+      if (this.isEnglish()) {
+        this.structuredData.set('home-faq', faqSchema(HOME_FAQS));
+      } else {
+        this.structuredData.remove('home-faq');
+      }
+      this.structuredData.set('app', {
+        '@context': 'https://schema.org',
+        '@type': 'WebApplication',
+        name: 'Miraath Guide',
+        url: `https://miraath-guide.islamictools.app${this.localeUrl.localize('/')}`,
+        applicationCategory: 'EducationalApplication',
+        operatingSystem: 'Any',
+        description: this.i18n.t('home.body'),
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'USD',
+        },
+      });
     });
   }
 
   ngOnDestroy(): void {
     this.structuredData.remove('website');
     this.structuredData.remove('app');
+    this.structuredData.remove('organization');
+    this.structuredData.remove('home-faq');
   }
+
+  /** The long-form overview and FAQs are written in English only. */
+  protected readonly isEnglish = () => this.i18n.locale() === 'en';
+  protected readonly shareTable = HOME_SHARE_TABLE;
+  protected readonly homeFaqs = HOME_FAQS;
+  protected readonly guides = GUIDES;
 
   // Matches the "Wife, one son and one daughter" common case exactly (1/8 + 7/12 + 7/24 = 1).
   protected readonly previewChart = computed(() => [

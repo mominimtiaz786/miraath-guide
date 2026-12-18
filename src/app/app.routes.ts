@@ -84,6 +84,22 @@ const publicRoutes: Routes = [
     data: { seoKey: 'inheritanceGuide', canonicalPath: '/inheritance-guide' },
   },
   {
+    path: 'guides',
+    loadComponent: () => import('./features/guides/guides-list-page.component').then((m) => m.GuidesListPageComponent),
+  },
+  {
+    path: 'guides/:slug',
+    loadComponent: () => import('./features/guides/guide-detail-page.component').then((m) => m.GuideDetailPageComponent),
+  },
+  {
+    path: 'sources',
+    loadComponent: () => import('./features/sources/sources-page.component').then((m) => m.SourcesPageComponent),
+  },
+  {
+    path: 'contact',
+    loadComponent: () => import('./features/contact/contact-page.component').then((m) => m.ContactPageComponent),
+  },
+  {
     path: 'privacy',
     loadComponent: () => import('./features/misc/privacy-page.component').then((m) => m.PrivacyPageComponent),
     data: { seoKey: 'privacy', canonicalPath: '/privacy' },

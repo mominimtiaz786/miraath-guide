@@ -99,3 +99,16 @@ h3 {
     justify-content: space-between;
   }
 }
+
+.brand-col .social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.brand-col .social a {
+  font-size: var(--fs-helper);
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}

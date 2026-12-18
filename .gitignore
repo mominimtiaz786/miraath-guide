@@ -47,3 +47,6 @@ Thumbs.db
 /var/
 leads.json
 .leads.json.*.tmp
+
+# Local planning drafts (link building, outreach); not part of the site
+docs/link-building/

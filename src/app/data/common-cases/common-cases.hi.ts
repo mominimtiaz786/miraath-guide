@@ -33,15 +33,6 @@ export const HI_COMMON_CASES = localizeCommonCases(COMMON_CASES, {
     calculationSteps: ['बेटी 1/2 लेती है।', 'मां 1/6 लेती है।', 'पिता 1/6 लेते हैं।', 'बाकी 1/6 पिता को residue के रूप में मिलता है।'],
     ruleExplanation: 'पिता descendant की मौजूदगी में fixed share लेते हैं और निकट Asabah न हो तो residue भी लेते हैं।',
   },
-  'one-daughter-with-parents': {
-    title: 'एक बेटी माता-पिता के साथ',
-    summary: 'एक ही संरचना में बेटी का आधा हिस्सा और माता-पिता के हिस्से estate को पूरा करते हैं।',
-    scenario: 'मामला बेटी के दृष्टिकोण से दिखाया गया है ताकि उसका आधा हिस्सा और माता-पिता के हिस्से स्पष्ट हों।',
-    keyShares: [{ label: 'बेटी', value: '1/2' }, { label: 'मां', value: '1/6' }, { label: 'पिता', value: '1/3' }],
-    eligibleHeirs: [{ label: 'बेटी', value: '1/2 - fixed share' }, { label: 'मां', value: '1/6 - fixed share' }, { label: 'पिता', value: '1/3 - fixed plus residue' }],
-    calculationSteps: ['बेटी का 1/2 निर्धारित करें।', 'मां का 1/6 निर्धारित करें।', 'पिता का 1/6 निर्धारित करें।', 'बाकी 1/6 पिता को दें।'],
-    ruleExplanation: 'यह दिखाता है कि बिना Awl या Radd के fixed shares और residue पूरी estate से मेल खाते हैं।',
-  },
   'two-daughters-with-parents': {
     title: 'दो या अधिक बेटियाँ माता-पिता के साथ',
     heirs: [{ label: 'पिता', icon: 'UserRound' }, { label: 'मां', icon: 'UserRound' }, { label: 'बेटियाँ', icon: 'UsersRound' }],

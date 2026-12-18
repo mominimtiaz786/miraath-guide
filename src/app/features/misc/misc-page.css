@@ -37,3 +37,37 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+.content .link-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.author-section {
+  scroll-margin-top: var(--space-20);
+}
+
+.author-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.author-card img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.content .author-card p {
+  margin: 0;
+}
+
+.content .author-card .author-name {
+  color: var(--color-text);
+  font-weight: 700;
+  font-size: var(--fs-body-lg);
+}

@@ -1,6 +1,6 @@
 @if (lesson(); as l) {
   <div class="detail">
-    <a class="back-link" [routerLink]="localeUrl.localize('/learn')"><app-icon name="ArrowLeft" [size]="16" /> {{ i18n.t('learnPage.allLessons') }}</a>
+    <app-breadcrumbs [items]="crumbs()" [currentPath]="currentPath()" />
 
     <header class="lesson-header">
       <div class="icon-badge"><app-icon [name]="l.icon" [size]="24" /></div>
@@ -10,11 +10,37 @@
         <p class="summary">{{ l.summary }}</p>
       </div>
     </header>
+    <app-author-byline />
+    @if (isEnglish() && l.quickAnswer) {
+      <app-quick-answer [text]="l.quickAnswer" />
+    }
 
     @for (section of l.sections; track section.heading) {
       <section class="lesson-section">
         <h2>{{ section.heading }}</h2>
-        <p>{{ section.body }}</p>
+        <app-rich-text [body]="section.body" />
+      </section>
+    }
+
+    @if (faqs().length > 0) {
+      <app-faq-list [faqs]="faqs()" />
+    }
+
+    @if (l.sourceIds?.length) {
+      <section class="related">
+        <h2>{{ i18n.t('byline.sources') }}</h2>
+        <app-source-reference [sourceIds]="l.sourceIds ?? []" />
+      </section>
+    }
+
+    @if (relatedCases().length > 0) {
+      <section class="related">
+        <h2>{{ i18n.t('nav.commonCases') }}</h2>
+        <ul class="case-links">
+          @for (c of relatedCases(); track c.slug) {
+            <li><a [routerLink]="localeUrl.localize('/common-cases/' + c.slug)">{{ c.title }}</a></li>
+          }
+        </ul>
       </section>
     }
 

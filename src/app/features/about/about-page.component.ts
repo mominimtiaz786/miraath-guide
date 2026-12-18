@@ -1,7 +1,10 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, OnDestroy, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { PageHeroComponent } from '../../shared/components/page-hero/page-hero.component';
 import { InfoBannerComponent } from '../../shared/components/info-banner/info-banner.component';
+import { StructuredDataService } from '../../core/seo/structured-data.service';
+import { SITE_URL } from '../../core/seo/seo.constants';
+import { AUTHOR, organizationSchema, personSchema } from '../../data/site/author.data';
 import { LocaleUrlService } from '../../i18n/locale-url.service';
 import { TranslationService } from '../../i18n/translation.service';
 
@@ -13,7 +16,23 @@ import { TranslationService } from '../../i18n/translation.service';
   styleUrl: '../misc/misc-page.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class AboutPageComponent {
+export class AboutPageComponent implements OnDestroy {
   protected readonly i18n = inject(TranslationService);
   protected readonly localeUrl = inject(LocaleUrlService);
+  private readonly structuredData = inject(StructuredDataService);
+  protected readonly author = AUTHOR;
+
+  constructor() {
+    this.structuredData.set('about-page', {
+      '@context': 'https://schema.org',
+      '@type': 'AboutPage',
+      url: `${SITE_URL}${this.localeUrl.localize('/about')}`,
+      mainEntity: personSchema(),
+      publisher: organizationSchema(),
+    });
+  }
+
+  ngOnDestroy(): void {
+    this.structuredData.remove('about-page');
+  }
 }

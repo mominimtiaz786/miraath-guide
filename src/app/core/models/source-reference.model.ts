@@ -4,4 +4,6 @@ export interface SourceReference {
   arabic?: string;
   translation: string;
   note?: string;
+  /** Where to read the full text, e.g. quran.com or sunnah.com. */
+  url?: string;
 }

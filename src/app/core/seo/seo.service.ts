@@ -4,7 +4,7 @@ import { Meta, Title } from '@angular/platform-browser';
 import { ActivatedRoute, NavigationEnd, Router } from '@angular/router';
 import { filter } from 'rxjs';
 import { AppLocale } from '../../i18n/config/locale.types';
-import { DEFAULT_LOCALE, SUPPORTED_LOCALES, getLocaleDefinition } from '../../i18n/config/locale.config';
+import { DEFAULT_LOCALE, getLocaleDefinition } from '../../i18n/config/locale.config';
 import { LocaleService } from '../../i18n/locale.service';
 import { LocaleUrlService } from '../../i18n/locale-url.service';
 import { AR_SEO } from '../../i18n/seo/ar.seo';
@@ -14,7 +14,7 @@ import { HI_SEO } from '../../i18n/seo/hi.seo';
 import { SeoDictionary, SeoKey } from '../../i18n/seo/seo.types';
 import { UR_SEO } from '../../i18n/seo/ur.seo';
 import { SeoApplyOptions, SeoData } from './seo-data.model';
-import { DEFAULT_ROBOTS, SITE_NAME, SITE_URL } from './seo.constants';
+import { DEFAULT_ROBOTS, INDEXABLE_LOCALES, NOINDEX_ROBOTS, SITE_NAME, SITE_URL } from './seo.constants';
 
 const SEO_DICTIONARIES: Record<AppLocale, SeoDictionary> = {
   en: EN_SEO,
@@ -72,9 +72,10 @@ export class SeoService {
   update(data: SeoData): void {
     const locale = this.locale.locale();
     const localeDefinition = getLocaleDefinition(locale);
+    const indexableLocales: readonly AppLocale[] = data.englishOnly ? [DEFAULT_LOCALE] : INDEXABLE_LOCALES;
     this.title.setTitle(data.title);
     this.setTag('description', data.description);
-    this.setTag('robots', data.robots ?? DEFAULT_ROBOTS);
+    this.setTag('robots', indexableLocales.includes(locale) ? (data.robots ?? DEFAULT_ROBOTS) : NOINDEX_ROBOTS);
 
     const ogTitle = data.ogTitle ?? data.title;
     const ogDescription = data.ogDescription ?? data.description;
@@ -87,7 +88,7 @@ export class SeoService {
     this.setProperty('og:description', ogDescription);
     this.setProperty('og:url', canonicalUrl);
     this.setProperty('og:locale', localeDefinition.ogLocale);
-    this.setAlternateOgLocales(locale);
+    this.setAlternateOgLocales(locale, indexableLocales);
     if (data.ogImage) {
       this.setProperty('og:image', this.absoluteUrl(data.ogImage));
       this.setTag('twitter:image', this.absoluteUrl(data.ogImage));
@@ -101,7 +102,7 @@ export class SeoService {
     this.setTag('twitter:description', data.twitterDescription ?? ogDescription);
 
     this.setCanonical(canonicalUrl);
-    this.setHreflangLinks(data.canonicalPath);
+    this.setHreflangLinks(data.canonicalPath, indexableLocales);
     this.document.documentElement.lang = localeDefinition.htmlLang;
     this.document.documentElement.dir = localeDefinition.direction;
   }
@@ -113,7 +114,8 @@ export class SeoService {
       const seoKey = current.snapshot.data['seoKey'] as string | undefined;
       const canonicalPath = current.snapshot.data['canonicalPath'] as string | undefined;
       if (seoKey && canonicalPath) {
-        options = { seoKey, canonicalPath };
+        const englishOnly = current.snapshot.data['englishOnly'] === true;
+        options = { seoKey, canonicalPath, data: englishOnly ? { englishOnly } : undefined };
       }
       current = current.firstChild;
     }
@@ -146,10 +148,13 @@ export class SeoService {
     link.setAttribute('href', url);
   }
 
-  private setHreflangLinks(canonicalPath: string): void {
+  private setHreflangLinks(canonicalPath: string, indexableLocales: readonly AppLocale[]): void {
     this.document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((node) => node.remove());
+    if (indexableLocales.length < 2) {
+      return;
+    }
     const englishPath = this.localeUrl.localize(canonicalPath, DEFAULT_LOCALE);
-    for (const locale of Object.keys(SUPPORTED_LOCALES) as AppLocale[]) {
+    for (const locale of indexableLocales) {
       this.appendAlternate(locale, this.localeUrl.localize(canonicalPath, locale));
     }
     this.appendAlternate('x-default', englishPath);
@@ -163,9 +168,9 @@ export class SeoService {
     this.document.head.appendChild(link);
   }
 
-  private setAlternateOgLocales(currentLocale: AppLocale): void {
+  private setAlternateOgLocales(currentLocale: AppLocale, indexableLocales: readonly AppLocale[]): void {
     this.document.head.querySelectorAll('meta[property="og:locale:alternate"]').forEach((node) => node.remove());
-    for (const locale of Object.keys(SUPPORTED_LOCALES) as AppLocale[]) {
+    for (const locale of indexableLocales) {
       if (locale === currentLocale) {
         continue;
       }
