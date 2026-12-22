@@ -1,11 +1,33 @@
 <app-page-hero
   eyebrow="SOURCES"
-  heading="Where the inheritance rules come from"
+  heading="Inheritance verses in the Quran and hadith"
   body="Every share Miraath Guide calculates rests on a Qur'anic verse, a hadith, or the documented position of the Hanafi school. This page lists them and explains what each one is used for."
 ></app-page-hero>
 
 <div class="content">
   <app-author-byline />
+
+  <section>
+    <h2>What the Quran says about inheritance</h2>
+    <p>
+      The Quran sets the inheritance shares in three verses of Surah An-Nisa: 4:11 for children and parents, 4:12 for husbands,
+      wives and maternal siblings, and 4:176 for brothers and sisters when there is no child or father. It calls these shares
+      an obligation from Allah (4:11) and the limits He has set (4:13), and it gives women a share in their own right (4:7).
+    </p>
+    <div class="table-wrap">
+      <table>
+        <caption>Which verse or hadith sets each share</caption>
+        <thead>
+          <tr><th scope="col">Heir</th><th scope="col">Share</th><th scope="col">Source</th></tr>
+        </thead>
+        <tbody>
+          @for (row of shareSources; track row.heir) {
+            <tr><td>{{ row.heir }}</td><td>{{ row.share }}</td><td>{{ row.source }}</td></tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
 
   <section>
     <h2>The three inheritance verses</h2>
@@ -41,7 +63,7 @@
   </section>
 
   <section>
-    <h2>Hadith</h2>
+    <h2>Hadith about inheritance in Islam</h2>
     <p>
       The Sunnah fills in what the verses leave open: who takes the remainder, the limit on bequests, and the grandmother's share.
     </p>
@@ -76,6 +98,8 @@
       <p><strong>Used for:</strong> {{ entry.usedFor }}</p>
     }
   </section>
+
+  <app-faq-list [faqs]="faqs" heading="Questions about the inheritance verses" headingId="sources-faq" />
 
   <section>
     <h2>How the sources are applied</h2>

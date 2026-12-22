@@ -134,7 +134,7 @@ describe('readLeadsConfig', () => {
     const config = readLeadsConfig({ env: {}, cwd: '/srv/app' });
     assert.equal(config.driver, 'none');
     assert.equal(config.jsonPath, '/srv/app/var/miraath-guide/leads.json');
-    assert.deepEqual(config.allowedOrigins, ['https://miraath-guide.islamictools.app']);
+    assert.deepEqual(config.allowedOrigins, ['https://miraathguide.com']);
   });
 
   it('refuses a path inside public assets or build output', () => {
@@ -152,7 +152,7 @@ describe('readLeadsConfig', () => {
 });
 
 describe('POST /api/leads', () => {
-  const ORIGIN = 'https://miraath-guide.islamictools.app';
+  const ORIGIN = 'https://miraathguide.com';
 
   async function startApi(repository: LeadRepository | null, rateLimitMax = 100) {
     const app = express();

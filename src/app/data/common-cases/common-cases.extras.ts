@@ -8,6 +8,10 @@ import { CommonCaseDetailSection } from './common-case.model';
  * the whole estate.
  */
 export interface CommonCaseExtras {
+  /** English search title (keyword first). Falls back to "<case title> | Miraath Guide". */
+  metaTitle?: string;
+  /** English meta description. Falls back to the case summary. */
+  metaDescription?: string;
   quickAnswer: string;
   sections: CommonCaseDetailSection[];
   faqs: Faq[];
@@ -17,6 +21,9 @@ export interface CommonCaseExtras {
 
 export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
   'wife-and-both-parents': {
+    metaTitle: 'Umariyyatayn: Wife and Both Parents Inheritance in Islam',
+    metaDescription:
+      'The Umariyyatayn case explained: a wife or husband with both parents, why the mother takes 1/3 of the remainder, the usual mistake and worked amounts.',
     quickAnswer:
       "With a wife and both parents and no children, the wife takes 1/4, the mother takes 1/3 of what is left (1/4 of the estate), and the father takes the rest (1/2). This is the Umariyyatayn ruling.",
     sections: [
@@ -24,6 +31,16 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
         heading: 'Why the mother takes a third of the remainder',
         body:
           "Read literally, [Qur'an 4:11](https://quran.com/4/11) gives the mother 1/3 when there is no child. With a wife and both parents, that would leave the father 5/12 against the mother's 4/12. Umar ibn al-Khattab ruled that in this case, and in the matching case of a husband and both parents, the mother takes one-third of what is left after the spouse. That keeps the father's share at twice the mother's, the same ratio the verse sets when the parents inherit alone. The four Sunni schools follow this ruling; Ibn Abbas held the literal reading.",
+      },
+      {
+        heading: 'How to recognise an Umariyyatayn case',
+        body:
+          "All four conditions must hold. A husband or wife survives. Both the father and the mother survive (the father himself, not a grandfather). The deceased left no child and no son's child. And the deceased left at most one brother or sister, because two or more would cut the mother to 1/6 and the special rule would no longer be needed.\n\nWhen all four hold, the mother's share always works out to 1/4 of the whole estate with a wife, or 1/6 with a husband, and the father's is always twice hers.",
+      },
+      {
+        heading: 'The usual mistake, in amounts',
+        body:
+          "Many families give the mother a straight third of everything. On this case's PKR 4,000,000 that would mean wife 1,000,000, mother 1,333,333 and father only 1,666,667, so the mother would receive almost as much as the father.\n\nThe correct division is wife 1,000,000, mother 1,000,000 (a third of the 3,000,000 left after the wife) and father 2,000,000. For an estate of £240,000 the same fractions give the wife £60,000, the mother £60,000 and the father £120,000.",
       },
       {
         heading: 'What changes if the family is different (estate PKR 4,000,000)',
@@ -58,6 +75,9 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
     relatedGuides: ['inheritance-without-children', 'wife-share-in-inheritance'],
   },
   'wife-son-daughter': {
+    metaTitle: 'Inheritance in Islam If Father Dies: Wife, Son and Daughter',
+    metaDescription:
+      "When a father dies leaving his wife, a son and a daughter: the wife's 1/8, the 2:1 split between the children, rent before division, and worked amounts.",
     quickAnswer:
       "The wife takes 1/8 because there are children. The son and daughter share the remaining 7/8 at 2:1, so the son receives 7/12 and the daughter 7/24 of the estate.",
     sections: [
@@ -65,6 +85,16 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
         heading: 'The common mistake',
         body:
           "Many people give the daughter a fixed half and the son the rest. That rule applies only when there is no son. As soon as a son is present, the daughter has no fixed share: she and her brother [share whatever is left](/guides/brother-and-sister-share-in-inheritance) after the wife, the son taking two parts for each one she takes.",
+      },
+      {
+        heading: 'Rent and income before the property is divided',
+        body:
+          "Families often leave a house or shop undivided for years and let it out. The rent belongs to all the heirs in the same fractions as the property itself, from the day of the death.\n\nIf this family's rented house brings in PKR 72,000 a month after expenses, the widow receives 1/8 (9,000), the son 7/12 (42,000) and the daughter 7/24 (21,000) every month. A son who collects the rent and keeps it, or a mother who spends it all on the household without the others agreeing, is using money that belongs to the other heirs.",
+      },
+      {
+        heading: 'When the children are still minors',
+        body:
+          "Young children inherit exactly the same shares as adults. Their portion cannot be spent by the other heirs, given away on their behalf, or sold cheaply to settle a family dispute. It is kept for them and managed by a guardian until they come of age, so it is worth recording each child's share in writing as soon as the estate is valued.",
       },
       {
         heading: 'What changes if the family is different (estate PKR 2,400,000)',
@@ -98,6 +128,9 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
     relatedGuides: ['brother-and-sister-share-in-inheritance', 'wife-share-in-inheritance', 'daughter-share-in-inheritance'],
   },
   'parents-one-daughter': {
+    metaTitle: 'Inheritance in Islam If Only One Daughter, With Both Parents',
+    metaDescription:
+      "An only daughter with both parents alive: why she takes 1/2, why the father ends up with 1/3, when she can receive more, and worked amounts.",
     quickAnswer:
       "The daughter takes 1/2, the mother 1/6, and the father 1/6 plus the 1/6 left over, giving him 1/3. Nobody else inherits while the father is alive.",
     sections: [
@@ -105,6 +138,16 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
         heading: 'The father inherits in two ways',
         body:
           "The father appears twice in this calculation. Because the deceased left a child, he has a fixed 1/6, like the mother. Because there is no son to take the remainder, he is also [the nearest male relative](/learn/parents-and-grandparents), so the 1/6 left over after all the fixed shares is added to his. That is why he ends up with 1/3 while the mother has 1/6.",
+      },
+      {
+        heading: 'Does an only daughter take everything?',
+        body:
+          "No, although many families expect her to. One daughter's share is fixed at half. She can receive more than half only through Radd, when there is no father, grandfather or other male relative on the father's side to take the remainder.\n\nFor example, if only her mother and she survive, their shares (1/6 and 1/2) stand at 1 to 3, and the whole PKR 3,000,000 is divided that way: mother 750,000, daughter 2,250,000. While the father is alive, as in this case, that cannot happen, because he takes the remainder himself.",
+      },
+      {
+        heading: 'When the deceased is a woman who also leaves her husband',
+        body:
+          "Add a husband to this family and the fixed shares no longer fit: husband 1/4, daughter 1/2, mother 1/6 and father 1/6 add up to 13/12. [Awl](/learn/awl) raises the base from 12 to 13. On PKR 3,000,000, rounded to the rupee: husband 692,308; daughter 1,384,615; mother 461,538; father 461,538. The father no longer receives any remainder, because there is none.",
       },
       {
         heading: 'What changes if the family is different (estate PKR 3,000,000)',
@@ -138,13 +181,26 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
     relatedGuides: ['daughter-share-in-inheritance'],
   },
   'wife-daughter-and-brother': {
+    metaTitle: 'Does a Brother Inherit If There Is a Daughter? Islamic Ruling',
+    metaDescription:
+      "Why the deceased's brother inherits alongside his daughter in Islam, the two opposite myths families believe, how the brother can give his share, and amounts.",
     quickAnswer:
       "The wife takes 1/8 and the daughter 1/2. With no son, father or grandfather, the deceased's full brother takes the remaining 3/8 as the nearest male relative.",
     sections: [
       {
         heading: 'Why the brother inherits',
         body:
-          "This is one of the most common questions families ask: why does the uncle get a share when there is a daughter? The daughter's share is fixed by the Qur'an at 1/2. The Prophet (peace be upon him) said: \"Give the fixed shares to those entitled to them, and whatever remains goes to the nearest male relative\" ([Sahih al-Bukhari 6732](https://sunnah.com/bukhari:6732)). With no son, father or paternal grandfather, the nearest male relative is the deceased's brother.",
+          "This is one of the most common questions families ask: why does the uncle get a share when there is a daughter? The daughter's share is fixed by the Qur'an at 1/2. The Prophet (peace be upon him) taught that once the fixed shares are given, what is left belongs to the closest male relative ([Sahih al-Bukhari 6732](https://sunnah.com/bukhari:6732)). With no son, father or paternal grandfather, that relative is the deceased's brother.",
+      },
+      {
+        heading: 'Two opposite myths',
+        body:
+          "Families tend to make one of two mistakes in this situation. Some believe that because there is no son, the brother takes the whole estate as head of the family. Others believe the only daughter takes everything because she is the closest relative. Both are wrong.\n\nOn an estate of PKR 4,800,000, the daughter receives her fixed half (2,400,000), the widow her eighth (600,000), and the brother what is left (1,800,000). Neither the daughter nor the uncle can exclude the other.",
+      },
+      {
+        heading: "Giving the brother's share to his niece",
+        body:
+          "Many uncles feel uncomfortable taking property that their brother's daughter grew up in. The share is still his by right, but once it is his he is free to give part or all of it to her as a gift. The family can also agree to a settlement in which he takes cash instead of a part of the house.\n\nWhat no one can do is decide in advance that his share is cancelled, or pressure him to waive it. The same applies if he lives abroad or has had no contact with the family: distance and estrangement do not remove his right.",
       },
       {
         heading: 'What changes if the family is different (estate PKR 2,400,000)',
@@ -179,6 +235,9 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
     relatedGuides: ['daughter-share-in-inheritance', 'wife-share-in-inheritance'],
   },
   'two-daughters-with-parents': {
+    metaTitle: 'Inheritance in Islam If Only Daughters (No Son): the 2/3 Rule',
+    metaDescription:
+      'How inheritance works in Islam when there are only daughters and no son: the 2/3 share, who takes the last third, gifting a house to daughters, and amounts.',
     quickAnswer:
       "Two or more daughters share 2/3, and the mother and father take 1/6 each. The shares add up to exactly the whole estate, so nothing is left over.",
     sections: [
@@ -186,6 +245,16 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
         heading: 'Why two-thirds',
         body:
           "[Qur'an 4:11](https://quran.com/4/11) gives two or more daughters 2/3, shared equally however many there are. The number of daughters changes each one's portion but not the total. Here the fixed shares (2/3 + 1/6 + 1/6) use up the whole estate exactly, so the father receives only his fixed sixth.",
+      },
+      {
+        heading: 'If the father has already died: who takes the last third?',
+        body:
+          "Here the parents' two sixths use up what the daughters leave. When the father has died, his sixth is no longer fixed, and the remainder goes to the nearest male relative on the deceased's father's side instead.\n\nWith two daughters, the mother and a full brother on PKR 3,000,000: daughters 2/3 = 2,000,000 (1,000,000 each); mother 1/6 = 500,000; brother the remaining 500,000. If there were no such male relative at all, the daughters and the mother would share the surplus through [Radd](/learn/radd).",
+      },
+      {
+        heading: 'Gifting the house to daughters during life',
+        body:
+          "Parents with only daughters sometimes transfer their house to them while alive, so that relatives on the father's side receive less later. A gift (hiba) made during life is not inheritance and can be valid, but only if three things are true.\n\nThe daughters actually take possession: the house is handed over and the parents no longer treat it as theirs, not merely registered in the daughters' names on paper. The gift is made while the parent is in normal health, not during a final illness, when it would count as a bequest limited to one-third. And it is a genuine gift rather than a device whose only purpose is to deprive other heirs, which scholars warn against. A will cannot achieve the same result, because a bequest to an heir needs the other heirs' consent.",
       },
       {
         heading: 'What changes if the family is different (estate PKR 3,000,000)',
@@ -219,6 +288,9 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
     relatedGuides: ['daughter-share-in-inheritance'],
   },
   'siblings-in-kalalah': {
+    metaTitle: 'Brother and Sister Inheritance With No Parents or Children',
+    metaDescription:
+      'Who inherits when someone dies with no children and no father in Islam: a brother and sister share 2:1, with a spouse, if a sibling dies first, and amounts.',
     quickAnswer:
       "With no children and no father or grandfather, a full brother and full sister share the whole estate 2:1: the brother takes 2/3 and the sister 1/3.",
     sections: [
@@ -226,6 +298,16 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
         heading: 'Why siblings inherit here',
         body:
           "This case is [kalalah](/learn/kalalah): the deceased left no child, no son's child, no father and no paternal grandfather, so the brothers and sisters inherit the whole estate. [Qur'an 4:176](https://quran.com/4/176) gives full siblings the same 2:1 ratio as sons and daughters. In the Hanafi school a paternal grandfather blocks siblings just as a father does; the other schools let siblings share with him.",
+      },
+      {
+        heading: 'If the deceased was married',
+        body:
+          "A spouse always takes their share first, and the brother and sister divide what remains at 2:1.\n\nA man leaving his wife, a full brother and a full sister: wife 1/4 = 375,000 (no children); brother 750,000; sister 375,000.\n\nA woman leaving her husband, a full brother and a full sister: husband 1/2 = 750,000; brother 500,000; sister 250,000.",
+      },
+      {
+        heading: 'If the sister dies before the estate is divided',
+        body:
+          "Her 500,000 was hers from the moment her sibling died, so it does not go back to her brother. It becomes part of her own estate and passes to her own heirs. If she leaves her husband and one son, the husband takes 1/4 (125,000) and the son 375,000. Each death is worked out separately, as explained in the lesson on [what is paid before inheritance](/learn/estate-before-distribution).",
       },
       {
         heading: 'What changes if the family is different (estate PKR 1,500,000)',
@@ -259,6 +341,9 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
     relatedGuides: ['inheritance-without-children', 'brother-and-sister-share-in-inheritance'],
   },
   'sister-with-a-daughter': {
+    metaTitle: "Sister's Share When There Is a Daughter in Islam",
+    metaDescription:
+      "Why a deceased's full sister inherits alongside his daughter in Islam, why she takes the remainder rather than a fixed half, and examples in amounts.",
     quickAnswer:
       "The daughter takes her fixed 1/2. The deceased's full sister becomes a residuary heir through the daughter and takes the other 1/2.",
     sections: [
@@ -266,6 +351,16 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
         heading: 'Residuary "through another"',
         body:
           "A full sister normally has a fixed share. When the deceased leaves a daughter (or son's daughter) and no son, the sister instead takes whatever remains after the daughter's share. Scholars call this [asabah ma'a al-ghayr](/learn/full-and-half-siblings). It rests on the ruling of Abdullah ibn Mas'ud, reported in Sahih al-Bukhari, that he was following the Prophet's own judgement: the daughter took half, the son's daughter a sixth, and the sister the rest.",
+      },
+      {
+        heading: 'Why she takes the remainder, not a fixed half',
+        body:
+          "In this family the answer is the same either way: half and half. The difference shows as soon as a wife is added. As a residuary heir, the sister takes what is left after the wife's 1/8 and the daughter's 1/2: on PKR 2,000,000 that is wife 250,000, daughter 1,000,000, sister 750,000.\n\nIf she kept a fixed half instead, the shares would add up to 9/8 and Awl would cut everyone, the wife and daughter included: about 222,222, 888,889 and 888,889. The ruling that a sister becomes residuary with a daughter protects the daughter's and widow's full shares.",
+      },
+      {
+        heading: "With a daughter and a son's daughter",
+        body:
+          "This is the case Abdullah ibn Mas'ud decided. The daughter takes 1/2 and the son's daughter 1/6, completing the two-thirds that daughters can take together. The sister takes what remains, 1/3. On PKR 2,000,000: daughter 1,000,000; son's daughter 333,333; sister 666,667.",
       },
       {
         heading: 'What changes if the family is different (estate PKR 2,000,000)',
@@ -299,6 +394,9 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
     relatedGuides: ['brother-and-sister-share-in-inheritance'],
   },
   'mother-and-full-sisters': {
+    metaTitle: 'Mother and Sisters Inheritance in Islam: How Radd Divides It',
+    metaDescription:
+      "When only the mother and full sisters inherit in Islam: their shares, how the surplus is returned, what one sister changes, and the relative families forget.",
     quickAnswer:
       "The mother's 1/6 and the two sisters' 2/3 leave 1/6 unclaimed. Radd returns it in proportion, so the mother receives 1/5 and the sisters 4/5 of the estate.",
     sections: [
@@ -306,6 +404,16 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
         heading: 'How the surplus is returned',
         body:
           "The fixed shares here (1/6 for the mother, 2/3 for the sisters) add up to only 5/6, and there is no residuary heir to take the rest. [Radd](/learn/radd) returns the surplus to the fixed-share heirs in proportion to their shares. The mother's 1/6 and the sisters' 4/6 stand in a ratio of 1 to 4, so the estate is divided into 5 parts: one to the mother, four to the sisters.",
+      },
+      {
+        heading: 'One sister instead of two',
+        body:
+          "The number of sisters changes the mother's share as well as theirs. With a single full sister, the mother is not reduced: she takes 1/3, and the sister 1/2. Those add up to 5/6, so Radd divides the whole estate in the ratio 2 to 3. On PKR 1,000,000 the mother receives 400,000 and the sister 600,000, twice the mother's 200,000 in the two-sister case.",
+      },
+      {
+        heading: 'Check for a male relative on the father\'s side first',
+        body:
+          "Radd happens only when no residuary heir exists at all, and families often overlook distant ones. A paternal uncle, or the son of a paternal uncle, still counts. If such a cousin is alive, there is no Radd: the mother keeps 1/6 (166,667), the two sisters 2/3 (333,333 each), and the cousin takes the remaining 166,667.\n\nBefore dividing by Radd, confirm that the deceased left no brother, nephew, paternal uncle or uncle's son, through either a full or a paternal half-tie.",
       },
       {
         heading: 'What changes if the family is different (estate PKR 1,000,000)',
@@ -339,6 +447,9 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
     relatedGuides: ['inheritance-without-children'],
   },
   'awl-example': {
+    metaTitle: 'Husband, Mother and Two Sisters Inheritance in Islam (Awl)',
+    metaDescription:
+      "A woman leaves her husband, mother and two sisters: why the Qur'anic shares exceed the estate, how Awl cuts each by a quarter, and the one-sister variation.",
     quickAnswer:
       "The husband's 1/2, the mother's 1/6 and the sisters' 2/3 add up to 8/6 of the estate. Awl scales each down by the same ratio: husband 3/8, mother 1/8, sisters 1/2.",
     sections: [
@@ -346,6 +457,16 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
         heading: 'Why Awl is needed',
         body:
           "Without adjustment, the shares here would be: husband 800,000, mother 266,667 and sisters 1,066,667, a total of 2,133,333 from an estate of 1,600,000. [Awl](/learn/awl) reduces every fixed share by the same ratio, so each heir bears the shortfall in proportion to their share and nobody is dropped. The practice dates to Umar ibn al-Khattab, who adopted it after consulting the Companions; Ibn Abbas did not accept it.",
+      },
+      {
+        heading: 'Everyone gives up the same quarter',
+        body:
+          "A simple way to explain this case to a family: the claims add up to 8 parts where only 6 exist, so every heir receives 6/8, or three-quarters, of what their Qur'anic fraction would have given. The husband's 800,000 becomes 600,000, the mother's 266,667 becomes 200,000, and the sisters' 1,066,667 becomes 800,000 (400,000 each). No one is singled out, and no one loses more than the others in proportion.",
+      },
+      {
+        heading: 'With only one sister',
+        body:
+          "One full sister changes two things. She takes 1/2 rather than the 2/3 two sisters share, and a single sibling does not reduce the mother, who now takes 1/3. The shares become 1/2, 1/3 and 1/2, which still exceed the estate, at 4/3. Over a base of 6 that is 3 + 2 + 3 = 8 again. On PKR 1,600,000: husband 600,000; mother 400,000; sister 600,000.",
       },
       {
         heading: 'How Awl is written',
@@ -379,6 +500,9 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
     relatedGuides: ['inheritance-without-children'],
   },
   'radd-example': {
+    metaTitle: 'Radd Example: Wife and One Daughter Inheritance in Islam',
+    metaDescription:
+      "A worked Radd example: a man leaves only his wife and one daughter. Why the daughter receives 7/8, why the wife stays at 1/8, and how other families change it.",
     quickAnswer:
       "The wife keeps her fixed 1/8. The daughter takes her 1/2 plus the whole 3/8 surplus through Radd, receiving 7/8, because the spouse never shares in Radd.",
     sections: [
@@ -386,6 +510,16 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
         heading: "Why the wife's share does not grow",
         body:
           "The wife's share is set by [Qur'an 4:12](https://quran.com/4/12) and in the Hanafi school it never increases through Radd, because [Radd](/learn/radd) follows blood relationship and marriage is not a blood tie. The daughter, the only blood relative here, receives her fixed half and the entire surplus.",
+      },
+      {
+        heading: 'Working this case step by step',
+        body:
+          "1. Confirm there is no residuary heir: no son or son's son, no father or paternal grandfather, and no brother, nephew, paternal uncle or uncle's son. If any one of them is alive, he takes the remainder and this is not a Radd case.\n\n2. Give the wife her fixed 1/8: 100,000.\n\n3. Give the daughter her fixed 1/2: 400,000. That leaves 300,000 unclaimed.\n\n4. Return the 300,000 to the blood relatives in proportion to their shares. The daughter is the only one, so she receives all of it, ending with 700,000.",
+      },
+      {
+        heading: 'Two daughters and the mother',
+        body:
+          "When there is more than one blood relative, the surplus is shared in proportion. With the wife, two daughters and the deceased's mother: the wife takes 1/8 (100,000). The daughters' 2/3 and the mother's 1/6 stand at 4 to 1, so the remaining 700,000 is divided into five parts: the daughters receive 560,000 (280,000 each) and the mother 140,000.",
       },
       {
         heading: 'What changes if the family is different (estate PKR 800,000)',

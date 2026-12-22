@@ -3,6 +3,7 @@ import { PREFIXED_LOCALE_CODES } from './i18n/config/locale.config';
 import { COMMON_CASES } from './data/common-cases/common-cases.data';
 import { LESSONS } from './data/lessons/lessons.data';
 import { GUIDES } from './data/guides/guides.data';
+import { isPathReleased } from './data/release/release';
 
 const staticPrerenderPaths = [
   '',
@@ -19,7 +20,7 @@ const staticPrerenderPaths = [
   'privacy',
   'disclaimer',
   '404',
-];
+].filter((path) => isPathReleased(`/${path}`)); // hubs wait for their first released page
 
 const clientOnlyPaths = ['calculator/wizard', 'calculator/review', 'calculator/results'];
 

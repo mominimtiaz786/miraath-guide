@@ -78,6 +78,71 @@
   </ol>
 </section>
 
+@if (isEnglish()) {
+  <section class="section guide-detail" aria-labelledby="contents-heading">
+    <div class="guide-detail-inner">
+      <h2 id="contents-heading">What's inside the Islamic inheritance guide PDF</h2>
+      <p>
+        The guide is a 36-page A4 workbook in plain English. Read pages 3 to 5 first, fill in the case snapshot on page 26,
+        then go straight to the part that matches your situation. You don't need to learn every rule before you start
+        gathering the right facts.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <caption>Contents of the Family Inheritance Starter Kit</caption>
+          <thead>
+            <tr><th scope="col">Part</th><th scope="col">Pages</th><th scope="col">What it covers</th></tr>
+          </thead>
+          <tbody>
+            @for (row of contents; track row.part) {
+              <tr><td>{{ row.part }}</td><td class="numeric">{{ row.pages }}</td><td>{{ row.covers }}</td></tr>
+            }
+          </tbody>
+        </table>
+      </div>
+
+      <h2>How to divide inheritance in Islam: the five stages in the guide</h2>
+      <p>
+        Shares are worked out only after the estate itself is clear. The guide follows this order, which is the order
+        Hanafi scholars apply to every estate:
+      </p>
+      <ol class="stages">
+        @for (item of stages; track item.stage) {
+          <li><strong>{{ item.stage }}.</strong> {{ item.detail }}</li>
+        }
+      </ol>
+      <p>
+        If the debts may be larger than the assets, or the ownership of a property is disputed, the guide tells you to stop
+        and get advice before anything is distributed.
+      </p>
+
+      <h2>The seven worked examples</h2>
+      <p>
+        Each example states the family, the net estate in PKR and every share as a fraction and an amount, so you can check
+        the arithmetic yourself.
+      </p>
+      <ul class="examples">
+        @for (example of examples; track example.title; let i = $index) {
+          <li>
+            <strong>{{ exampleLetters[i] }}. {{ example.title }}:</strong> {{ example.point }}
+            @if (example.caseSlug && released('/common-cases/' + example.caseSlug)) {
+              <a [routerLink]="localeUrl.localize('/common-cases/' + example.caseSlug)">{{ example.caseLabel }}</a>
+            }
+          </li>
+        }
+      </ul>
+
+      <h2>Who the guide is for</h2>
+      <p>
+        Families who have just lost someone and need to know what to do first, heirs who want to understand their share
+        before a family discussion, and anyone preparing questions for a scholar or a lawyer. It is especially useful when
+        the estate includes a family house, land, rental income or a business, because pages 20 to 23 explain the options
+        for dividing them fairly.
+      </p>
+    </div>
+  </section>
+}
+
 <section class="section signup-section" aria-labelledby="signup-heading">
   <div class="signup-card">
     <div class="signup-intro">

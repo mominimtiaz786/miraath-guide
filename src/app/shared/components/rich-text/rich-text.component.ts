@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { LocaleUrlService } from '../../../i18n/locale-url.service';
+import { isPathReleased } from '../../../data/release/release';
 
 interface Segment {
   text: string;
@@ -13,7 +14,8 @@ const LINK_PATTERN = /\[([^\]]+)\]\(([^)\s]+)\)/g;
 /**
  * Renders long-form body text: paragraphs split on blank lines, with inline
  * `[label](/path)` or `[label](https://...)` links. Internal links go through
- * the router (localized); external ones open in a new tab.
+ * the router (localized); external ones open in a new tab. A link to a page
+ * that is not released yet is shown as plain text.
  */
 @Component({
   selector: 'app-rich-text',
@@ -76,6 +78,11 @@ export class RichTextComponent {
       }
       const href = match[2];
       const internal = href.startsWith('/');
+      if (internal && !isPathReleased(href)) {
+        segments.push({ text: match[1] });
+        last = match.index + match[0].length;
+        continue;
+      }
       segments.push({ text: match[1], href: internal ? this.localeUrl.localize(href) : href, internal });
       last = match.index + match[0].length;
     }

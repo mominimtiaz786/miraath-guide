@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { calculatorProgressGuard } from './core/guards/calculator-progress.guard';
+import { releasedPageGuard } from './core/guards/released.guard';
 import { PREFIXED_LOCALE_CODES } from './i18n/config/locale.config';
 
 const publicRoutes: Routes = [
@@ -36,6 +37,7 @@ const publicRoutes: Routes = [
   },
   {
     path: 'common-cases',
+    canMatch: [releasedPageGuard],
     loadComponent: () =>
       import('./features/common-cases/pages/common-cases-list-page.component').then(
         (m) => m.CommonCasesListPageComponent,
@@ -44,6 +46,7 @@ const publicRoutes: Routes = [
   },
   {
     path: 'common-cases/:slug',
+    canMatch: [releasedPageGuard],
     loadComponent: () =>
       import('./features/common-cases/pages/common-case-detail-page.component').then(
         (m) => m.CommonCaseDetailPageComponent,
@@ -51,12 +54,14 @@ const publicRoutes: Routes = [
   },
   {
     path: 'learn',
+    canMatch: [releasedPageGuard],
     loadComponent: () =>
       import('./features/learn/pages/learn-landing-page.component').then((m) => m.LearnLandingPageComponent),
     data: { seoKey: 'learn', canonicalPath: '/learn' },
   },
   {
     path: 'learn/:slug',
+    canMatch: [releasedPageGuard],
     loadComponent: () =>
       import('./features/learn/pages/lesson-detail-page.component').then((m) => m.LessonDetailPageComponent),
   },
@@ -85,10 +90,12 @@ const publicRoutes: Routes = [
   },
   {
     path: 'guides',
+    canMatch: [releasedPageGuard],
     loadComponent: () => import('./features/guides/guides-list-page.component').then((m) => m.GuidesListPageComponent),
   },
   {
     path: 'guides/:slug',
+    canMatch: [releasedPageGuard],
     loadComponent: () => import('./features/guides/guide-detail-page.component').then((m) => m.GuideDetailPageComponent),
   },
   {

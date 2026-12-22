@@ -1,7 +1,19 @@
-.grid {
+.term-group {
   max-width: var(--page-max-width);
   margin: 0 auto;
-  padding: var(--space-12) var(--space-6) var(--space-20);
+  padding: var(--space-10) var(--space-6) 0;
+}
+
+.term-group:last-child {
+  padding-bottom: var(--space-20);
+}
+
+.term-group h2 {
+  font-size: var(--fs-section-heading);
+  margin: 0 0 var(--space-4);
+}
+
+.grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--space-4);

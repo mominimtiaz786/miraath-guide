@@ -251,3 +251,89 @@
     grid-template-columns: repeat(5, 1fr);
   }
 }
+
+/* English-only detail section: formula, Hanafi positions, test cases (mirrors the homepage overview). */
+.method-detail-inner {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.method-detail h2 {
+  font-size: var(--fs-section-heading);
+  margin: var(--space-4) 0 0;
+}
+
+.method-detail h2:first-child {
+  margin-top: 0;
+}
+
+.method-detail p,
+.method-detail li {
+  margin: 0;
+  color: var(--color-text-secondary);
+}
+
+.method-detail .formula {
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-bg-ivory);
+  border-radius: var(--radius-md);
+}
+
+.method-detail .formula strong {
+  color: var(--color-text);
+}
+
+.method-detail a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.method-detail .test-cases,
+.method-detail .not-covered {
+  margin: 0;
+  padding-inline-start: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.method-detail .table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.method-detail table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-helper);
+}
+
+.method-detail caption {
+  text-align: start;
+  font-weight: 700;
+  padding: var(--space-3) var(--space-4) 0;
+}
+
+.method-detail th,
+.method-detail td {
+  text-align: start;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: top;
+}
+
+.method-detail td.numeric {
+  white-space: nowrap;
+}
+
+.method-detail th {
+  background: var(--color-bg-ivory);
+}
+
+.method-detail tbody tr:last-child td {
+  border-bottom: none;
+}

@@ -6,13 +6,13 @@ import { LessonCardComponent } from '../../../shared/components/lesson-card/less
 import { ProcessStepComponent } from '../../../shared/components/process-step/process-step.component';
 import { QuranReferenceCardComponent } from '../../../shared/components/quran-reference-card/quran-reference-card.component';
 import { PrimaryButtonComponent } from '../../../shared/components/primary-button/primary-button.component';
-import { GlossaryTermCardComponent } from '../../../shared/components/glossary-term-card/glossary-term-card.component';
 import { AppIconComponent } from '../../../shared/icons/app-icon.component';
 import { Lesson, LessonCategory } from '../../../data/lessons/lesson.model';
 import { LessonRepository } from '../../../data/lessons/lesson.repository';
 import { GlossaryRepository } from '../../../data/glossary/glossary.repository';
 import { LocaleUrlService } from '../../../i18n/locale-url.service';
 import { TranslationService } from '../../../i18n/translation.service';
+import { NISA_4_11_CHILDREN } from '../../../data/sources/quran-text';
 
 interface LessonFilter {
   id: LessonCategory | 'all';
@@ -41,7 +41,6 @@ const FILTERS: LessonFilter[] = [
     ProcessStepComponent,
     QuranReferenceCardComponent,
     PrimaryButtonComponent,
-    GlossaryTermCardComponent,
     AppIconComponent,
   ],
   templateUrl: './learn-landing-page.component.html',
@@ -49,13 +48,19 @@ const FILTERS: LessonFilter[] = [
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class LearnLandingPageComponent {
+  /** Qur'an 4:11 in Arabic, exact text from quran-text.ts. */
+  protected readonly quranChildren = NISA_4_11_CHILDREN;
   private readonly lessonRepository = inject(LessonRepository);
   private readonly glossaryRepository = inject(GlossaryRepository);
   protected readonly i18n = inject(TranslationService);
   protected readonly localeUrl = inject(LocaleUrlService);
   protected readonly filters = FILTERS;
   protected readonly activeFilter = signal<LessonFilter['id']>('all');
-  protected readonly glossaryPreview = computed(() => this.glossaryRepository.terms().slice(2, 8));
+  /** Key terms shown as links to their entry on /glossary. */
+  private readonly previewIds = ['ashab-al-furud', 'asabah', 'hajb', 'kalalah', 'awl', 'radd', 'umariyyatayn', 'dhawil-al-arham'];
+  protected readonly glossaryPreview = computed(() =>
+    this.previewIds.map((id) => this.glossaryRepository.terms().find((term) => term.id === id)).filter((term) => !!term),
+  );
 
   protected readonly featuredLessons = computed(() =>
     FEATURED_LESSON_SLUGS.map((slug) => this.lessonRepository.findBySlug(slug)).filter(

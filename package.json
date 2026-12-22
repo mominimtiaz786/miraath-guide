@@ -3,17 +3,18 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "start:leads": "ng serve --proxy-config proxy.conf.json",
+    "start": "node scripts/write-release.mjs && ng serve",
+    "start:leads": "node scripts/write-release.mjs && ng serve --proxy-config proxy.conf.json",
     "api:leads": "node scripts/leads-api.mjs",
-    "build": "node scripts/generate-sitemap.mjs && ng build && node scripts/postprocess-prerender.mjs",
-    "watch": "node scripts/generate-sitemap.mjs && ng build --watch --configuration development",
-    "test": "ng test",
+    "build": "node scripts/write-release.mjs && node scripts/generate-sitemap.mjs && ng build && node scripts/postprocess-prerender.mjs",
+    "watch": "node scripts/write-release.mjs && node scripts/generate-sitemap.mjs && ng build --watch --configuration development",
+    "test": "node scripts/write-release.mjs && ng test",
     "test:leads": "node scripts/test-leads-api.mjs",
     "lint": "ng lint",
     "indexnow": "node scripts/indexnow.mjs",
     "serve:ssr:mirath-guide": "NG_ALLOWED_HOSTS=localhost node dist/mirath-guide/server/server.mjs",
-    "serve:ssr:leads": "LEADS_STORAGE_DRIVER=json LEADS_JSON_PATH=./var/miraath-guide/leads.json NG_ALLOWED_HOSTS=localhost node dist/mirath-guide/server/server.mjs"
+    "serve:ssr:leads": "LEADS_STORAGE_DRIVER=json LEADS_JSON_PATH=./var/miraath-guide/leads.json NG_ALLOWED_HOSTS=localhost node dist/mirath-guide/server/server.mjs",
+    "release:status": "node scripts/release-status.mjs"
   },
   "private": true,
   "dependencies": {

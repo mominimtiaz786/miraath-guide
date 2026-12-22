@@ -40,7 +40,7 @@
 
 <section class="section quran-panel">
   <app-quran-reference-card
-    arabic="يُوصِيكُمُ اللَّهُ فِي أَوْلَادِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنثَيَيْنِ"
+    [arabic]="quranOpening"
     [translation]="i18n.t('quran.nisa411Short')"
     [reference]="i18n.t('quran.nisa411Ref')"
   />
@@ -67,6 +67,7 @@
   </div>
 </section>
 
+@if (scenarioCases().length > 0) {
 <section class="section">
   <app-section-heading [heading]="i18n.t('home.scenariosHeading')" [centered]="true" />
   <div class="grid grid-4">
@@ -79,6 +80,7 @@
     }
   </div>
 </section>
+}
 
 <section class="section ivory">
   <app-section-heading [heading]="i18n.t('home.conceptsHeading')" [centered]="true" />
@@ -93,6 +95,7 @@
   </div>
 </section>
 
+@if (featuredLessons().length > 0) {
 <section class="section">
   <app-section-heading [heading]="i18n.t('home.learnHeading')" [subheading]="i18n.t('home.learnSubheading')" [centered]="true" />
   <div class="grid grid-4">
@@ -104,17 +107,37 @@
     <a class="text-link" [routerLink]="localeUrl.localize('/learn')">{{ i18n.t('home.browseLessons') }} <app-icon name="ArrowRight" [size]="16" /></a>
   </div>
 </section>
+}
 
 @if (isEnglish()) {
   <section class="section overview" aria-labelledby="overview-heading">
     <div class="overview-inner">
-      <h2 id="overview-heading">Islamic inheritance at a glance</h2>
+      <app-author-byline />
+      <h2 id="overview-heading">How inheritance is divided in Islam</h2>
       <p>
-        Islamic inheritance (Faraid) divides an estate according to shares set out in Surah An-Nisa, verses 11, 12 and 176,
-        and explained in the Sunnah. Before anything is divided, the funeral costs are paid, then every debt (including a
-        wife's unpaid mahr), and then any bequest the deceased made, which can be no more than one-third and cannot go to an
-        heir. What remains is shared among the heirs.
+        Islamic inheritance (Faraid) divides what a Muslim leaves behind according to shares fixed in the Qur'an, in Surah
+        An-Nisa
+        <a href="https://quran.com/4/11-12" target="_blank" rel="noopener">verses 11 and 12</a> and
+        <a href="https://quran.com/4/176" target="_blank" rel="noopener">verse 176</a>, and explained in the Sunnah. Spouses,
+        parents and daughters receive fixed fractions such as 1/8, 1/6 or 1/2. What is left goes to the nearest male
+        relative, usually a son, and each daughter receives half of what each son receives.
       </p>
+
+      <h3>What is paid before the estate is divided</h3>
+      <ol>
+        <li>The cost of the funeral and burial, at a moderate level.</li>
+        <li>Every debt, including a wife's unpaid mahr, loans and unpaid bills.</li>
+        <li>
+          Any bequest (wasiyyah) the deceased made, up to one-third of what remains. A bequest to an heir, or anything above
+          one-third, stands only if the other adult heirs agree after the death.
+        </li>
+      </ol>
+      <p>
+        Only the amount left after these three steps is inherited. Enter that net figure in the calculator, or leave it out to
+        see fractions and percentages only.
+      </p>
+
+      <h3>Who receives a fixed share and who takes the rest</h3>
       <p>
         Close relatives such as the spouse, parents and daughters receive fixed fractions. What is left goes to the nearest
         male relative through the father's line, usually a son, with each daughter receiving half of each son's share. Nearer
@@ -123,7 +146,7 @@
       </p>
       <div class="table-wrap">
         <table>
-          <caption>The main shares in Islamic inheritance</caption>
+          <caption>The main shares in Islamic inheritance (Hanafi)</caption>
           <thead>
             <tr><th scope="col">Heir</th><th scope="col">Share</th><th scope="col">When</th></tr>
           </thead>
@@ -137,18 +160,77 @@
       <h3>When the fractions don't add up</h3>
       <p>
         Because each share is set independently, they sometimes add up to more than the whole estate. Then every fixed share is
-        reduced in proportion, a rule called <a [routerLink]="localeUrl.localize('/learn/awl')">Awl</a>. When they add up to
+        reduced in proportion, a rule called
+        @if (released('/learn/awl')) {<a [routerLink]="localeUrl.localize('/learn/awl')">Awl</a>} @else {Awl}. When they add up to
         less and no residuary heir exists, the surplus is returned to the blood relatives, a rule called
-        <a [routerLink]="localeUrl.localize('/learn/radd')">Radd</a>. The calculator applies both automatically and shows the
+        @if (released('/learn/radd')) {<a [routerLink]="localeUrl.localize('/learn/radd')">Radd</a>} @else {Radd}. The calculator applies both automatically and shows the
         working.
       </p>
-      <h3>How to use the calculator</h3>
+      <h2>Worked example: a husband leaves a wife, a son and a daughter</h2>
+      <p>
+        The wife receives 1/8 because her husband left children. The remaining 7/8 goes to the children, with the son taking
+        two parts for each part the daughter takes. That makes the son's share 7/12 and the daughter's 7/24. The fractions
+        add up to exactly the whole estate.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <caption>Shares of a net estate of PKR 12,000,000 (or £240,000)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Heir</th>
+              <th scope="col">Share</th>
+              <th scope="col">Percentage</th>
+              <th scope="col">PKR 12,000,000</th>
+              <th scope="col">£240,000</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (row of workedExample; track row.heir) {
+              <tr>
+                <td>{{ row.heir }}</td>
+                <td class="numeric">{{ row.fraction }}</td>
+                <td class="numeric">{{ row.percent }}</td>
+                <td class="numeric">{{ row.pkr }}</td>
+                <td class="numeric">{{ row.gbp }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+      <p>
+        If the husband's mother were also alive, she would take 1/6 and the children would share what is left after the wife
+        and mother.
+        @if (released('/common-cases/wife-son-daughter')) {
+          The
+          <a [routerLink]="localeUrl.localize('/common-cases/wife-son-daughter')">wife, son and daughter case</a> walks through
+          the steps.
+        }
+      </p>
+
+      <h2>How to use the calculator</h2>
       <p>
         Enter the gender of the deceased, then answer yes or no and give counts for the surviving relatives. The questions
         adapt as you go: if you say the father is alive, you won't be asked about the grandfather or siblings, because he
-        blocks them. At the end you see each heir's fraction, percentage and amount, who is blocked and why, and the
-        Qur'anic or hadith basis for every share. You can download the result as a PDF.
+        blocks them. Add the net estate value if you want amounts as well as fractions. At the end you see each heir's
+        fraction, percentage and amount, who is blocked and why, and the Qur'anic or hadith basis for every share. You can
+        download the result as a PDF.
       </p>
+
+      <h2>What this Sharia inheritance calculator covers</h2>
+      <p>
+        The calculator follows the Hanafi school, which most Muslims in Pakistan, India, Bangladesh, Turkey and Central Asia
+        follow. Most results are the same in all four Sunni schools; they differ in a few cases, such as a grandfather
+        alongside brothers and sisters. Shia (Jafari) rules differ more widely and are not covered. It handles spouses
+        (including up to four wives), children and grandchildren through sons, parents and grandparents, full, paternal and
+        maternal siblings, nephews, uncles and cousins, and applies blocking, Awl and Radd automatically.
+      </p>
+      <h3>Cases to take to a scholar</h3>
+      <p>
+        An unborn child, a missing heir, relatives who died together with no clear order of death, a disputed marriage or
+        divorce, or heirs of a different religion all need a scholar's ruling. Use the calculator to understand the shares,
+        then confirm any real division with a qualified scholar.
+      </p>
+
       <h3>Guides to common questions</h3>
       <ul class="guide-links">
         @for (guide of guides; track guide.slug) {

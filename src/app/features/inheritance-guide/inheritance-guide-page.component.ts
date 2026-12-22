@@ -4,6 +4,7 @@ import {
   ElementRef,
   OnDestroy,
   afterNextRender,
+  effect,
   inject,
   signal,
   viewChild,
@@ -32,11 +33,15 @@ import {
   sanitizeAttribution,
 } from './lead-signup.contract';
 import { LeadSignupService } from './lead-signup.service';
+import { STARTER_KIT_CONTENTS, STARTER_KIT_EXAMPLES, STARTER_KIT_STAGES } from '../../data/site/starter-kit-content';
+import { faqSchema } from '../../data/site/author.data';
+import { isPathReleased } from '../../data/release/release';
 
 /** The English workbook. Served from `public/`, identical on every locale's page. */
 export const STARTER_KIT_PDF_URL = '/downloads/family-inheritance-starter-kit.pdf';
 const STARTER_KIT_FILENAME = 'Miraath-Guide-Family-Inheritance-Starter-Kit.pdf';
 const STRUCTURED_DATA_ID = 'inheritance-guide';
+const FAQ_DATA_ID = 'inheritance-guide-faq';
 
 type SignupStatus = 'idle' | 'submitting' | 'saved' | 'failed' | 'rate_limited';
 type FieldError = 'emailRequired' | 'emailInvalid' | 'consentRequired' | null;
@@ -60,6 +65,8 @@ const STEP_ICONS: AppIconName[] = ['Download', 'ClipboardList', 'Calculator'];
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class InheritanceGuidePageComponent implements OnDestroy {
+  /** Links to scheduled pages are shown only once the page is released. */
+  protected readonly released = isPathReleased;
   protected readonly i18n = inject(TranslationService);
   protected readonly localeUrl = inject(LocaleUrlService);
   private readonly structuredData = inject(StructuredDataService);
@@ -75,6 +82,13 @@ export class InheritanceGuidePageComponent implements OnDestroy {
   protected readonly insideItems = () => this.i18n.value<string[][]>('inheritanceGuide.inside');
   protected readonly steps = () => this.i18n.value<string[][]>('inheritanceGuide.steps');
   protected readonly faqs = () => this.i18n.value<string[][]>('inheritanceGuide.faq');
+
+  /** The contents, stages and examples are written in English only, like the homepage overview. */
+  protected readonly isEnglish = () => this.i18n.locale() === 'en';
+  protected readonly contents = STARTER_KIT_CONTENTS;
+  protected readonly stages = STARTER_KIT_STAGES;
+  protected readonly examples = STARTER_KIT_EXAMPLES;
+  protected readonly exampleLetters = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
 
   /** False in prerendered HTML so the form can't natively submit before hydration. */
   protected readonly interactive = signal(false);
@@ -114,6 +128,15 @@ export class InheritanceGuidePageComponent implements OnDestroy {
       },
     });
 
+    // FAQ rich results only for the indexed English page; reruns once the locale resolves.
+    effect(() => {
+      if (this.isEnglish()) {
+        this.structuredData.set(FAQ_DATA_ID, faqSchema(this.faqs().map(([question, answer]) => ({ question, answer }))));
+      } else {
+        this.structuredData.remove(FAQ_DATA_ID);
+      }
+    });
+
     afterNextRender(() => {
       this.interactive.set(true);
       this.analytics.event('inheritance_guide_view', { locale: this.i18n.locale() });
@@ -122,6 +145,7 @@ export class InheritanceGuidePageComponent implements OnDestroy {
 
   ngOnDestroy(): void {
     this.structuredData.remove(STRUCTURED_DATA_ID);
+    this.structuredData.remove(FAQ_DATA_ID);
   }
 
   protected trackPdf(placement: 'hero' | 'final', action: 'download' | 'view'): void {

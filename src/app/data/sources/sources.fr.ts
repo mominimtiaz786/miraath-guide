@@ -2,22 +2,23 @@ import { localizeSources } from '../content-localization.util';
 import { SOURCE_REFERENCES } from './sources.data';
 
 export const FR_SOURCE_REFERENCES = localizeSources(SOURCE_REFERENCES, {
+  // Qur'an translations: Miraath Guide's own rendering of meaning; flagged for scholar review.
   'quran-4-11': {
     label: 'Coran 4:11',
     translation:
-      'Allah vous enjoint au sujet de vos enfants : au fils, une part égale à celle de deux filles. Ce verset fixe également les parts des parents.',
+      'Allah vous recommande, au sujet de vos enfants : au garçon, une part équivalente à celle de deux filles. S’il n’y a que des filles, deux ou plus, elles reçoivent les deux tiers de ce que le défunt laisse ; s’il n’y en a qu’une, elle reçoit la moitié. Chacun de ses père et mère reçoit le sixième de ce qu’il laisse, s’il a un enfant. S’il n’a pas d’enfant et que ses père et mère héritent de lui, sa mère reçoit le tiers ; mais s’il a des frères et sœurs, sa mère reçoit le sixième. Tout cela après exécution du legs qu’il a fait, ou paiement d’une dette. Vos pères et vos enfants : vous ne savez pas lesquels d’entre eux vous sont les plus proches en utilité. Ce sont des parts fixées par Allah. Allah est Omniscient et Sage.',
     note: 'Base principale des parts des enfants, des parents et des parts fixes du père et de la mère.',
   },
   'quran-4-12': {
     label: 'Coran 4:12',
     translation:
-      'Fixe les parts des époux, des épouses et des frères et sœurs utérins (kalalah), c’est-à-dire du côté de la mère.',
+      'À vous la moitié de ce que laissent vos épouses, si elles n’ont pas d’enfant ; si elles ont un enfant, à vous le quart de ce qu’elles laissent, après exécution du legs qu’elles ont fait, ou paiement d’une dette. À elles le quart de ce que vous laissez, si vous n’avez pas d’enfant ; si vous avez un enfant, à elles le huitième de ce que vous laissez, après exécution du legs que vous avez fait, ou paiement d’une dette. Si un homme ou une femme meurt sans père ni enfant (kalalah) et laisse un frère ou une sœur (du côté de la mère), à chacun d’eux le sixième ; s’ils sont plus nombreux, ils se partagent le tiers, après exécution du legs ou paiement d’une dette, sans que personne ne soit lésé. Tel est l’ordre d’Allah, et Allah est Omniscient et Indulgent.',
     note: 'Base principale des parts du conjoint et de la part fixe des frères et sœurs utérins.',
   },
   'quran-4-176': {
     label: 'Coran 4:176',
     translation:
-      'Le dernier verset sur l’héritage (kalalah), qui traite d’une personne mourant sans enfant ni père, et des parts d’une sœur ou d’un frère dans ce cas.',
+      'Ils te demandent ce qui a été décrété. Dis : Allah vous donne Son décret au sujet du kalalah. Si un homme meurt sans enfant et qu’il a une sœur, à elle la moitié de ce qu’il laisse ; et lui hérite d’elle si elle n’a pas d’enfant. S’il y a deux sœurs, à elles les deux tiers de ce qu’il laisse. S’il y a des frères et des sœurs, hommes et femmes, à l’homme une part équivalente à celle de deux femmes. Allah vous l’expose clairement afin que vous ne vous égariez pas, et Allah connaît parfaitement toute chose.',
     note: 'Base principale des parts fixes des frères et sœurs germains et consanguins.',
   },
   'bukhari-6732': {

@@ -62,7 +62,7 @@ export const FR_LESSONS = localizeLessons(LESSONS, {
     summary: 'Règles relatives aux frères et soeurs de différentes catégories.',
     sections: [
       { heading: 'Trois types de frères et soeurs', body: 'Les Faraid distinguent germains, consanguins et utérins, chacun avec des règles propres.' },
-      { heading: 'Quand ils peuvent hériter', body: 'Aucun frère ou soeur n’hérite en présence du père, du grand-père paternel ou d’un descendant masculin; c’est la condition de Kalalah.' },
+      { heading: 'Quand ils peuvent hériter', body: 'Aucun frère ou soeur n’hérite en présence du père, du grand-père paternel ou d’un descendant masculin. Les frères et soeurs utérins sont en plus exclus par toute descendante, fille ou fille du fils.' },
       { heading: 'Les soeurs germaines', body: 'En Kalalah, une soeur germaine reçoit 1/2, deux ou plus 2/3, ou devient Asabah avec un frère au ratio 2:1.' },
       { heading: 'Les demi-soeurs paternelles', body: 'Elles suivent le modèle des soeurs germaines seulement lorsque celles-ci ne les précèdent pas.' },
       { heading: 'Les frères et soeurs utérins', body: 'Un seul reçoit 1/6; deux ou plus partagent 1/3 à égalité, sans ratio 2:1.' },
@@ -105,7 +105,7 @@ export const FR_LESSONS = localizeLessons(LESSONS, {
     sections: [
       { heading: 'Quand Radd s’applique', body: 'Si les parts fixes sont inférieures à la succession et qu’aucun Asabah ne reçoit le reliquat, le surplus revient aux héritiers fixes admissibles.' },
       { heading: 'Le conjoint est exclu', body: 'Le Radd est proportionnel, mais la part du conjoint n’augmente pas par Radd.' },
-      { heading: 'Quand personne ne reçoit Radd', body: 'Si le conjoint est le seul héritier, ce MVP ne distribue pas le surplus; les Dhawil al-Arham et Bayt al-Mal dépassent son périmètre.' },
+      { heading: 'Quand personne ne reçoit Radd', body: 'Si le conjoint est le seul parent, il prend 1/2 ou 1/4. Classiquement, le reste va aux parents éloignés (Dhawil al-Arham), puis au trésor public (Bayt al-Mal). Beaucoup de savants hanafites tardifs permettent de le rendre au conjoint lorsqu’il n’existe aucun parent ni trésor qui fonctionne. Le calculateur ne tranche pas ce cas ; soumettez-le à un savant.' },
     ],
   },
   'worked-examples': {

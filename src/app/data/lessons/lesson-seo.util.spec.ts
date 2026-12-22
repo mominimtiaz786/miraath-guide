@@ -1,9 +1,9 @@
-import { LESSONS } from './lessons.data';
+import { ALL_LESSONS } from './lessons.data';
 import { getLessonSeoData } from './lesson-seo.util';
 
 describe('getLessonSeoData', () => {
   it('uses lesson-specific title, description, and canonical metadata for a valid lesson', () => {
-    const lesson = LESSONS[0];
+    const lesson = ALL_LESSONS[0]; // the date gate may hide every lesson in a test build
     const data = getLessonSeoData(lesson, lesson.slug);
 
     expect(data.title).toBe(lesson.metaTitle ?? `${lesson.title} | Miraath Guide`);

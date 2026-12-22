@@ -1,7 +1,7 @@
 import { isAbsolute, relative, resolve } from 'node:path';
 
 export const DEFAULT_LEADS_JSON_PATH = './var/miraath-guide/leads.json';
-export const DEFAULT_ALLOWED_ORIGINS = ['https://miraath-guide.islamictools.app'];
+export const DEFAULT_ALLOWED_ORIGINS = ['https://miraathguide.com'];
 
 export interface LeadsConfig {
   /** `json` stores signups in `jsonPath`; `none` makes the API answer 503. */

@@ -71,3 +71,39 @@
   font-weight: 700;
   font-size: var(--fs-body-lg);
 }
+
+/* Tables on content pages (sources share-by-verse table). */
+.content .table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-4);
+}
+
+.content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-helper);
+}
+
+.content caption {
+  text-align: start;
+  font-weight: 700;
+  padding: var(--space-3) var(--space-4) 0;
+}
+
+.content th,
+.content td {
+  text-align: start;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: top;
+}
+
+.content th {
+  background: var(--color-bg-ivory);
+}
+
+.content tbody tr:last-child td {
+  border-bottom: none;
+}

@@ -44,7 +44,7 @@
             "scripts": [],
             "server": "src/main.server.ts",
             "security": {
-              "allowedHosts": ["miraath-guide.islamictools.app"]
+              "allowedHosts": ["miraathguide.com"]
             },
             "outputMode": "server",
             "prerender": true,

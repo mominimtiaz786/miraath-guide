@@ -1,3 +1,4 @@
+import { RouterLink } from '@angular/router';
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
 import { PageHeroComponent } from '../../../shared/components/page-hero/page-hero.component';
 import { InfoBannerComponent } from '../../../shared/components/info-banner/info-banner.component';
@@ -28,7 +29,7 @@ const TABS: CategoryTab[] = [
 @Component({
   selector: 'app-common-cases-list-page',
   standalone: true,
-  imports: [PageHeroComponent, InfoBannerComponent, CaseCardComponent, IconFeatureCardComponent, PrimaryButtonComponent, AppIconComponent],
+  imports: [PageHeroComponent, InfoBannerComponent, CaseCardComponent, IconFeatureCardComponent, PrimaryButtonComponent, AppIconComponent, RouterLink],
   templateUrl: './common-cases-list-page.component.html',
   styleUrl: './common-cases-list-page.component.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -37,6 +38,8 @@ export class CommonCasesListPageComponent {
   private readonly caseRepository = inject(CommonCaseRepository);
   protected readonly i18n = inject(TranslationService);
   protected readonly localeUrl = inject(LocaleUrlService);
+  /** The intro is written in English only, like the homepage overview. */
+  protected readonly isEnglish = () => this.i18n.locale() === 'en';
   protected readonly tabs = TABS;
   protected readonly activeTab = signal<CategoryTab['id']>('all');
   protected readonly allCases = this.caseRepository.cases;

@@ -11,7 +11,7 @@ export const UR_GLOSSARY_TERMS = localizeGlossary(GLOSSARY_TERMS, {
   awl: { term: 'عول', romanUrdu: 'Awl', definition: 'جب مقرر حصے کل ترکہ سے بڑھ جائیں تو سب حصوں کو ایک نسبت سے کم کرنا۔' },
   radd: { term: 'رد', romanUrdu: 'Radd', definition: 'جب کوئی عصبہ نہ ہو تو بچا ہوا حصہ اہل مقرر ورثاء کو واپس کرنا۔' },
   umariyyatayn: { term: 'عمریاتین', romanUrdu: 'Umariyyatayn', definition: 'وہ دو صورتیں جن میں والدہ کا تہائی شریک حیات کے حصے کے بعد باقی سے لیا جاتا ہے۔' },
-  'dhawil-al-arham': { term: 'ذوی الارحام', romanUrdu: 'Zawil Arham', definition: 'دور کے رشتہ دار جو نہ اصحاب الفروض ہیں نہ عصبہ؛ یہ MVP انہیں تقسیم نہیں کرتا۔' },
+  'dhawil-al-arham': { term: 'ذوی الارحام', romanUrdu: 'Zawil Arham', definition: 'دور کے رشتہ دار جو نہ اصحاب الفروض ہیں نہ عصبہ، جیسے نواسا نواسی یا ماموں۔ یہ صرف اس وقت وارث بنتے ہیں جب ایسے ورثاء موجود نہ ہوں؛ کیلکولیٹر انہیں تقسیم نہیں کرتا۔' },
   wasiyyah: { term: 'وصیت', romanUrdu: 'Wasiyyah', definition: 'غیر وارث کے لیے ایک تہائی تک درست وصیت، جو فرائض سے پہلے ادا ہوتی ہے۔' },
   'asabah-maa-al-ghayr': { term: 'عصبہ مع الغیر', romanUrdu: "Asabah ma'a al-ghayr", definition: 'وہ بہن جو بیٹی یا پوتی کی موجودگی سے باقی ترکہ لینے والی عصبہ بن جائے۔' },
 });
