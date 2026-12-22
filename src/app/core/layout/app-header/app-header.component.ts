@@ -5,6 +5,7 @@ import { TranslationService } from '../../../i18n/translation.service';
 import { AppIconComponent } from '../../../shared/icons/app-icon.component';
 import { PrimaryButtonComponent } from '../../../shared/components/primary-button/primary-button.component';
 import { LanguageSwitcherComponent } from '../../../shared/components/language-switcher/language-switcher.component';
+import { isPathReleased } from '../../../data/release/release';
 
 interface NavLink {
   labelKey: string;
@@ -30,7 +31,8 @@ const NAV_LINKS: NavLink[] = [
 export class AppHeaderComponent {
   protected readonly i18n = inject(TranslationService);
   protected readonly localeUrl = inject(LocaleUrlService);
-  protected readonly navLinks = NAV_LINKS;
+  // Hubs such as /learn appear once their first page is released.
+  protected readonly navLinks = NAV_LINKS.filter((link) => isPathReleased(link.path));
   protected readonly menuOpen = signal(false);
 
   toggleMenu(): void {

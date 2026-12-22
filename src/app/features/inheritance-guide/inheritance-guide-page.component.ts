@@ -35,6 +35,7 @@ import {
 import { LeadSignupService } from './lead-signup.service';
 import { STARTER_KIT_CONTENTS, STARTER_KIT_EXAMPLES, STARTER_KIT_STAGES } from '../../data/site/starter-kit-content';
 import { faqSchema } from '../../data/site/author.data';
+import { isPathReleased } from '../../data/release/release';
 
 /** The English workbook. Served from `public/`, identical on every locale's page. */
 export const STARTER_KIT_PDF_URL = '/downloads/family-inheritance-starter-kit.pdf';
@@ -64,6 +65,8 @@ const STEP_ICONS: AppIconName[] = ['Download', 'ClipboardList', 'Calculator'];
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class InheritanceGuidePageComponent implements OnDestroy {
+  /** Links to scheduled pages are shown only once the page is released. */
+  protected readonly released = isPathReleased;
   protected readonly i18n = inject(TranslationService);
   protected readonly localeUrl = inject(LocaleUrlService);
   private readonly structuredData = inject(StructuredDataService);

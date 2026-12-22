@@ -1,4 +1,5 @@
 import { CommonCase } from './common-case.model';
+import { isPathReleased } from '../release/release';
 
 /**
  * All figures below are computed directly from the Hanafi rules in spec
@@ -6,7 +7,8 @@ import { CommonCase } from './common-case.model';
  * mockup placeholder text - see section 34/35 on not reproducing garbled
  * or doctrinally-incorrect mockup numbers.
  */
-export const COMMON_CASES: CommonCase[] = [
+/** Every commonCase written, released or not. Use COMMON_CASES for anything a visitor can see. */
+export const ALL_COMMON_CASES: CommonCase[] = [
   {
     id: 'wife-and-both-parents',
     number: 1,
@@ -443,3 +445,6 @@ export const COMMON_CASES: CommonCase[] = [
     },
   },
 ];
+
+/** The commonCases live on this build's release date (see release/release-schedule.json). */
+export const COMMON_CASES: CommonCase[] = ALL_COMMON_CASES.filter((commonCase) => isPathReleased(`/common-cases/${commonCase.slug}`));

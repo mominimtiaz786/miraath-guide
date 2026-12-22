@@ -67,6 +67,7 @@
   </div>
 </section>
 
+@if (scenarioCases().length > 0) {
 <section class="section">
   <app-section-heading [heading]="i18n.t('home.scenariosHeading')" [centered]="true" />
   <div class="grid grid-4">
@@ -79,6 +80,7 @@
     }
   </div>
 </section>
+}
 
 <section class="section ivory">
   <app-section-heading [heading]="i18n.t('home.conceptsHeading')" [centered]="true" />
@@ -93,6 +95,7 @@
   </div>
 </section>
 
+@if (featuredLessons().length > 0) {
 <section class="section">
   <app-section-heading [heading]="i18n.t('home.learnHeading')" [subheading]="i18n.t('home.learnSubheading')" [centered]="true" />
   <div class="grid grid-4">
@@ -104,6 +107,7 @@
     <a class="text-link" [routerLink]="localeUrl.localize('/learn')">{{ i18n.t('home.browseLessons') }} <app-icon name="ArrowRight" [size]="16" /></a>
   </div>
 </section>
+}
 
 @if (isEnglish()) {
   <section class="section overview" aria-labelledby="overview-heading">
@@ -156,9 +160,10 @@
       <h3>When the fractions don't add up</h3>
       <p>
         Because each share is set independently, they sometimes add up to more than the whole estate. Then every fixed share is
-        reduced in proportion, a rule called <a [routerLink]="localeUrl.localize('/learn/awl')">Awl</a>. When they add up to
+        reduced in proportion, a rule called
+        @if (released('/learn/awl')) {<a [routerLink]="localeUrl.localize('/learn/awl')">Awl</a>} @else {Awl}. When they add up to
         less and no residuary heir exists, the surplus is returned to the blood relatives, a rule called
-        <a [routerLink]="localeUrl.localize('/learn/radd')">Radd</a>. The calculator applies both automatically and shows the
+        @if (released('/learn/radd')) {<a [routerLink]="localeUrl.localize('/learn/radd')">Radd</a>} @else {Radd}. The calculator applies both automatically and shows the
         working.
       </p>
       <h2>Worked example: a husband leaves a wife, a son and a daughter</h2>
@@ -194,9 +199,12 @@
       </div>
       <p>
         If the husband's mother were also alive, she would take 1/6 and the children would share what is left after the wife
-        and mother. The
-        <a [routerLink]="localeUrl.localize('/common-cases/wife-son-daughter')">wife, son and daughter case</a> walks through
-        the steps.
+        and mother.
+        @if (released('/common-cases/wife-son-daughter')) {
+          The
+          <a [routerLink]="localeUrl.localize('/common-cases/wife-son-daughter')">wife, son and daughter case</a> walks through
+          the steps.
+        }
       </p>
 
       <h2>How to use the calculator</h2>

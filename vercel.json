@@ -3,8 +3,67 @@
   "routes": [
     {
       "src": "/(.*)",
-      "has": [{ "type": "host", "value": "miraath-guide.mominimtiaz.tech" }],
-      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "has": [
+        {
+          "type": "host",
+          "value": "miraath-guide.islamictools.app"
+        }
+      ],
+      "status": 301,
+      "headers": {
+        "Location": "https://miraathguide.com/$1"
+      }
+    },
+    {
+      "src": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.miraathguide.com"
+        }
+      ],
+      "status": 301,
+      "headers": {
+        "Location": "https://miraathguide.com/$1"
+      }
+    },
+    {
+      "src": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "mirathguide.com"
+        }
+      ],
+      "status": 301,
+      "headers": {
+        "Location": "https://miraathguide.com/$1"
+      }
+    },
+    {
+      "src": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.mirathguide.com"
+        }
+      ],
+      "status": 301,
+      "headers": {
+        "Location": "https://miraathguide.com/$1"
+      }
+    },
+    {
+      "src": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "miraath-guide.mominimtiaz.tech"
+        }
+      ],
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
       "continue": true
     },
     {

@@ -1,4 +1,5 @@
 import { Lesson } from './lesson.model';
+import { isPathReleased } from '../release/release';
 
 /**
  * English lesson content. Section bodies may hold several paragraphs separated
@@ -7,7 +8,8 @@ import { Lesson } from './lesson.model';
  * Localized files override `sections` wholesale, so the extra depth here only
  * affects the English pages.
  */
-export const LESSONS: Lesson[] = [
+/** Every lesson written, released or not. Use LESSONS for anything a visitor can see. */
+export const ALL_LESSONS: Lesson[] = [
   {
     id: 'foundations-of-inheritance',
     number: 1,
@@ -950,3 +952,6 @@ export const LESSONS: Lesson[] = [
     ],
   },
 ];
+
+/** The lessons live on this build's release date (see release/release-schedule.json). */
+export const LESSONS: Lesson[] = ALL_LESSONS.filter((lesson) => isPathReleased(`/learn/${lesson.slug}`));

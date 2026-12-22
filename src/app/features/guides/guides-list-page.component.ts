@@ -5,6 +5,7 @@ import { PageHeroComponent } from '../../shared/components/page-hero/page-hero.c
 import { SeoService } from '../../core/seo/seo.service';
 import { GUIDES } from '../../data/guides/guides.data';
 import { LocaleUrlService } from '../../i18n/locale-url.service';
+import { isPathReleased } from '../../data/release/release';
 
 @Component({
   selector: 'app-guides-list-page',
@@ -31,11 +32,13 @@ import { LocaleUrlService } from '../../i18n/locale-url.service';
           <a [routerLink]="localeUrl.localize('/')">Islamic inheritance calculator</a>; for unfamiliar terms, see the
           <a [routerLink]="localeUrl.localize('/glossary')">Faraid glossary</a>.
         </p>
+        @if (released('/common-cases')) {
         <p>
           The guides answer a question across every family situation. If you would rather see one family worked through from
           start to finish, with each step and amount, the
           <a [routerLink]="localeUrl.localize('/common-cases')">worked inheritance cases</a> do that.
         </p>
+        }
       </section>
       <ul class="guide-list">
         @for (guide of guides; track guide.slug) {
@@ -54,6 +57,7 @@ import { LocaleUrlService } from '../../i18n/locale-url.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class GuidesListPageComponent {
+  protected readonly released = isPathReleased;
   protected readonly localeUrl = inject(LocaleUrlService);
   protected readonly guides = GUIDES;
 

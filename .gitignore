@@ -50,3 +50,9 @@ leads.json
 
 # Local planning drafts (link building, outreach); not part of the site
 docs/link-building/
+
+# Generated at build time from release-schedule.json (scripts/write-release.mjs)
+src/app/data/release/released-paths.generated.ts
+
+# Local SEO research and planning drafts; not part of the site
+docs/seo-research/

@@ -125,7 +125,7 @@
         @for (example of examples; track example.title; let i = $index) {
           <li>
             <strong>{{ exampleLetters[i] }}. {{ example.title }}:</strong> {{ example.point }}
-            @if (example.caseSlug) {
+            @if (example.caseSlug && released('/common-cases/' + example.caseSlug)) {
               <a [routerLink]="localeUrl.localize('/common-cases/' + example.caseSlug)">{{ example.caseLabel }}</a>
             }
           </li>

@@ -1,0 +1,77 @@
+# Releases one scheduled page a day (src/app/data/release/release-schedule.json).
+# Pages are gated at build time, so a page goes live only when the site is
+# rebuilt on or after its date. This job triggers that rebuild through a Vercel
+# deploy hook, waits for the new page to answer 200, then submits it to IndexNow.
+#
+# Setup (once): Vercel project > Settings > Git > Deploy Hooks > create a hook
+# for the production branch (master), and save its URL as the repository secret
+# VERCEL_DEPLOY_HOOK_URL (GitHub > Settings > Secrets and variables > Actions).
+# Scheduled workflows run only from the default branch.
+name: Daily page release
+
+on:
+  schedule:
+    - cron: '5 19 * * *' # 00:05 in Asia/Karachi (UTC+5); GitHub may start it a few minutes late
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Find pages released today
+        id: today
+        run: |
+          node scripts/release-status.mjs
+          urls="$(node scripts/release-status.mjs --today-urls)"
+          echo "Released today:"; echo "${urls:-(none)}"
+          {
+            echo 'urls<<URLS_END'
+            echo "$urls"
+            echo 'URLS_END'
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Rebuild production on Vercel
+        if: steps.today.outputs.urls != ''
+        env:
+          VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$VERCEL_DEPLOY_HOOK_URL" ]; then
+            echo "::error::Repository secret VERCEL_DEPLOY_HOOK_URL is not set."
+            exit 1
+          fi
+          curl --fail --silent --show-error -X POST "$VERCEL_DEPLOY_HOOK_URL"
+
+      - name: Wait for the new pages to go live
+        if: steps.today.outputs.urls != ''
+        env:
+          URLS: ${{ steps.today.outputs.urls }}
+        run: |
+          for url in $URLS; do
+            for attempt in $(seq 1 60); do
+              status="$(curl -s -o /dev/null -w '%{http_code}' "$url")"
+              if [ "$status" = "200" ]; then echo "live: $url"; continue 2; fi
+              sleep 30
+            done
+            echo "::error::$url is still answering $status after 30 minutes."
+            exit 1
+          done
+
+      - name: Submit to IndexNow
+        if: steps.today.outputs.urls != ''
+        env:
+          URLS: ${{ steps.today.outputs.urls }}
+        run: node scripts/indexnow.mjs $URLS

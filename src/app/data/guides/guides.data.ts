@@ -1,4 +1,5 @@
 import { Guide } from './guide.model';
+import { isPathReleased } from '../release/release';
 
 /**
  * Long-form English guides that answer specific inheritance searches.
@@ -6,7 +7,8 @@ import { Guide } from './guide.model';
  * hand against the calculator's Hanafi rules: shares in each example add up
  * to exactly the whole estate.
  */
-export const GUIDES: Guide[] = [
+/** Every guide written, released or not. Use GUIDES for anything a visitor can see. */
+export const ALL_GUIDES: Guide[] = [
   {
     slug: 'wife-share-in-inheritance',
     title: "Wife's share in her husband's property after death in Islam",
@@ -939,3 +941,6 @@ export const GUIDES: Guide[] = [
     relatedLessons: ['foundations-of-inheritance', 'hajb', 'children-and-grandchildren'],
   },
 ];
+
+/** The guides live on this build's release date (see release/release-schedule.json). */
+export const GUIDES: Guide[] = ALL_GUIDES.filter((guide) => isPathReleased(`/guides/${guide.slug}`));

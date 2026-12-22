@@ -1,0 +1,39 @@
+{
+  "$comment": "Single source of truth for page releases. Pages in `launch` are live from launchDate. Pages in `daily` go live one per day after launch: daily[0] on launchDate + 1 day, daily[1] on launchDate + 2 days, and so on. The date is the calendar date in timeZone at build time; the daily GitHub Actions rebuild picks up each new page. A hub (/learn, /common-cases, /guides) goes live with its first page. Every guide, lesson and case must appear in exactly one list (the build fails otherwise).",
+  "launchDate": "2026-12-22",
+  "timeZone": "Asia/Karachi",
+  "launch": [
+    "/guides/wife-share-in-inheritance",
+    "/guides/daughter-share-in-inheritance"
+  ],
+  "daily": [
+    "/learn/foundations-of-inheritance",
+    "/learn/worked-examples",
+    "/common-cases/two-daughters-with-parents",
+    "/guides/brother-and-sister-share-in-inheritance",
+    "/learn/children-and-grandchildren",
+    "/common-cases/parents-one-daughter",
+    "/learn/radd",
+    "/learn/kalalah",
+    "/common-cases/siblings-in-kalalah",
+    "/common-cases/wife-daughter-and-brother",
+    "/guides/inheritance-without-children",
+    "/learn/spouses-in-faraid",
+    "/common-cases/wife-son-daughter",
+    "/learn/parents-and-grandparents",
+    "/common-cases/wife-and-both-parents",
+    "/learn/estate-before-distribution",
+    "/learn/hajb",
+    "/learn/full-and-half-siblings",
+    "/common-cases/sister-with-a-daughter",
+    "/learn/awl",
+    "/common-cases/awl-example",
+    "/common-cases/radd-example",
+    "/common-cases/mother-and-full-sisters",
+    "/guides/husband-share-in-wife-property",
+    "/guides/islamic-inheritance-chart",
+    "/guides/islamic-will-wasiyyah",
+    "/guides/hiba-gift-vs-inheritance",
+    "/guides/who-cannot-inherit-in-islam"
+  ]
+}

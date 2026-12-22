@@ -16,7 +16,7 @@ import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const KEY = '78dcc70737cd4a01b8f94311c9d7c2d4';
-const HOST = 'miraath-guide.islamictools.app';
+const HOST = 'miraathguide.com';
 const SITE_URL = `https://${HOST}`;
 const KEY_LOCATION = `${SITE_URL}/${KEY}.txt`;
 const ENDPOINT = 'https://api.indexnow.org/indexnow';
