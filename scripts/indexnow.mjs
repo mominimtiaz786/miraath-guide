@@ -15,7 +15,7 @@ import { readFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const KEY = '7bdffd6ec89d69ad7392418f11967091';
+const KEY = '0320144b6c5c45848a9a7402a2cb4833';
 const HOST = 'miraathguide.com';
 const SITE_URL = `https://${HOST}`;
 const KEY_LOCATION = `${SITE_URL}/${KEY}.txt`;
