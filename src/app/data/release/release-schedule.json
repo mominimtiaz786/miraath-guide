@@ -1,6 +1,6 @@
 {
   "$comment": "Single source of truth for page releases. Pages in `launch` are live from launchDate. Pages in `daily` go live one per day after launch: daily[0] on launchDate + 1 day, daily[1] on launchDate + 2 days, and so on. The date is the calendar date in timeZone at build time; the daily GitHub Actions rebuild picks up each new page. A hub (/learn, /common-cases, /guides) goes live with its first page. Every guide, lesson and case must appear in exactly one list (the build fails otherwise).",
-  "launchDate": "2026-12-22",
+  "launchDate": "2026-12-23",
   "timeZone": "Asia/Karachi",
   "launch": [
     "/guides/wife-share-in-inheritance",
