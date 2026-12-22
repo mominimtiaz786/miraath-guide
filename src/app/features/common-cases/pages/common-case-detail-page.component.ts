@@ -83,9 +83,12 @@ export class CommonCaseDetailPageComponent implements OnDestroy {
   constructor() {
     effect(() => {
       const current = this.case();
-      const title = current ? `${current.title} | Miraath Guide` : this.i18n.t('commonCasesPage.notFound');
+      const englishExtras = this.extras();
+      const title = current
+        ? (englishExtras?.metaTitle ?? `${current.title} | Miraath Guide`)
+        : this.i18n.t('commonCasesPage.notFound');
       const description = current
-        ? current.summary
+        ? (englishExtras?.metaDescription ?? current.summary)
         : this.i18n.t('commonCasesPage.notFound');
       const path = `/common-cases/${this.slug() ?? ''}`;
       this.seo.update({

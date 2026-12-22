@@ -2,8 +2,13 @@
   [body]="i18n.t('glossaryPage.body')">
 </app-page-hero>
 
-<div class="grid">
-  @for (term of terms(); track term.term) {
-    <app-glossary-term-card [term]="term" />
-  }
-</div>
+@for (group of groups(); track group.category) {
+  <section class="term-group" [attr.aria-labelledby]="'group-' + group.category">
+    <h2 [id]="'group-' + group.category">{{ i18n.t('glossaryPage.categories.' + group.category) }}</h2>
+    <div class="grid">
+      @for (term of group.terms; track term.id) {
+        <app-glossary-term-card [term]="term" />
+      }
+    </div>
+  </section>
+}

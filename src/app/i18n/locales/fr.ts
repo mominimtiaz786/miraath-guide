@@ -53,7 +53,7 @@ export const FR_TRANSLATIONS = {
   quran: {
     nisa411Short: 'Allah vous recommande, au sujet de vos enfants : au garçon, une part équivalente à celle de deux filles.',
     nisa411Long:
-      'Allah vous recommande, au sujet de vos enfants : au garçon, une part équivalente à celle de deux filles. Et s’il n’y a qu’une fille, elle reçoit la moitié.',
+      'Allah vous recommande, au sujet de vos enfants : au garçon, une part équivalente à celle de deux filles. S’il n’y a que des filles, deux ou plus, elles reçoivent les deux tiers de ce que le défunt laisse ; s’il n’y en a qu’une, elle reçoit la moitié.',
     nisa411Ref: 'Sourate An-Nisa (4:11)',
   },
   home: {
@@ -65,26 +65,26 @@ export const FR_TRANSLATIONS = {
     primaryCta: 'Commencer le calcul',
     secondaryCta: 'Voir la méthode',
     chips: ['Méthode hanafite', 'Aucun compte requis', 'Disponible en 5 langues'],
-    seoNote: "Utilisez Miraath Guide comme calculateur d'héritage islamique pour comprendre les parts, les héritiers exclus et la succession.",
+    seoNote: 'Gratuit, sans inscription. Chaque part est affichée en fraction, en pourcentage et en montant, avec son fondement coranique.',
     previewStep: 'Étape 2 sur 7',
     previewQuestion: 'Quel était le sexe de la personne décédée ?',
     previewComplete: 'Calcul terminé',
     whyEyebrow: 'Pourquoi nous',
-    whyHeading: 'Pourquoi ce calculateur est différent',
+    whyHeading: 'Ce qui distingue ce calculateur d’héritage selon la charia',
     whyIntro: "Voyez qui hérite, qui est exclu et pourquoi, selon une méthode hanafite documentée.",
     features: [
       ['Questions pertinentes seulement', 'Nous demandons uniquement ce qui compte pour votre cas. Les proches sans effet sont ignorés automatiquement.'],
       ['Chaque part expliquée', 'Consultez la règle, la raison et la référence derrière chaque part.'],
       ['Pour apprendre et traiter des cas réels', 'Des explications simples, appuyées sur une méthode hanafite documentée.'],
     ],
-    howHeading: 'Fonctionnement',
+    howHeading: 'Comment fonctionne le calculateur d’héritage islamique',
     steps: [
       ['Décrivez la personne décédée', 'Commencez par le sexe et, si vous le souhaitez, le montant de la succession.'],
       ['Ajoutez la famille proche', 'Indiquez conjoint, parents et enfants avec de simples réponses ou nombres.'],
       ['Répondez aux suites nécessaires', 'Le parcours affiche seulement les questions qui changent réellement le calcul.'],
       ['Vérifiez les parts et les raisons', 'Voyez qui hérite, quelle part revient à chacun, qui est exclu et pourquoi.'],
     ],
-    scenariosHeading: 'Scénarios courants expliqués simplement',
+    scenariosHeading: 'Qui hérite au décès d’un père, d’un mari ou d’une épouse : cas courants',
     conceptsHeading: 'Notions clés des Faraid',
     concepts: [
       ['Hajb', 'Certains proches empêchent d’autres proches d’hériter ; nous expliquons qui exclut qui, et pourquoi.'],
@@ -180,7 +180,7 @@ export const FR_TRANSLATIONS = {
     radd: 'Aucun héritier résiduaire n’a absorbé le reste de la succession : l’excédent a été restitué proportionnellement aux héritiers à part fixe (hors conjoint).',
     umariyyatayn: 'Umariyyatayn appliqué : le tiers de la mère est calculé sur le reliquat après la part du conjoint, et non sur toute la succession.',
     spouseOnlySurplus:
-      'Le conjoint est le seul héritier dans ce cas. L’excédent n’est pas réparti dans cette version ; il reviendrait aux parents éloignés (dhawil-arham) ou au Bayt al-Mal.',
+      'Le conjoint est le seul héritier dans ce cas. Le calculateur ne répartit pas l’excédent ; il reviendrait aux parents éloignés (dhawil-arham) ou au Bayt al-Mal.',
   },
   heir: {
     husband: { singular: 'Mari', plural: 'Mari' },
@@ -475,16 +475,18 @@ export const FR_TRANSLATIONS = {
     ruleExplanation: 'Explication de la règle',
     tryScenario: 'Essayer ce scénario dans le calculateur',
   },
-  glossaryPage: { eyebrow: 'GLOSSAIRE', heading: 'Glossaire des Faraid', body: 'Les termes clés utilisés dans Miraath Guide, avec translittération lorsque c’est utile.' },
+  glossaryPage: { eyebrow: 'GLOSSAIRE', heading: 'Glossaire des Faraid : les termes de l’héritage islamique expliqués', body: 'Les termes clés de l’héritage islamique (Faraid), chacun avec son orthographe arabe, un sens simple et, lorsqu’elle existe, la leçon qui l’explique en détail.',
+    lessonLink: 'Leçon : {{ title }}',
+    categories: { basics: 'Termes de base', heirs: 'Types d’héritiers', blocking: 'Exclusion (hajb)', calculation: 'Calcul des parts', special: 'Cas particuliers nommés', estate: 'Avant le partage de la succession' } },
   staticPages: {
     about: {
       eyebrow: 'À PROPOS',
-      heading: 'Une façon plus calme d’apprendre et de calculer les Faraid',
+      heading: 'À propos de Miraath Guide : une façon plus calme d’apprendre et de calculer les Faraid',
       body: 'Miraath Guide rend l’héritage islamique abordable sans transformer une science précise en boîte noire ou en mur de texte juridique.',
     },
     methodology: {
       eyebrow: 'MÉTHODE',
-      heading: 'Comment Miraath Guide calcule l’héritage',
+      heading: 'Comment fonctionne le calcul des Faraid dans Miraath Guide',
       body: 'Miraath Guide suit une méthode hanafite documentée, pose seulement les questions pertinentes et explique les parts avec sources.',
     },
     privacy: {
@@ -512,7 +514,7 @@ export const FR_TRANSLATIONS = {
       explainHeading: 'Expliquer les résultats',
       explainBody: 'Vous voyez les parts exactes avec les motifs et les références.',
     },
-    principlesHeading: '1. Les principes de notre méthodologie',
+    principlesHeading: 'Les principes de notre méthodologie',
     principles: {
       questionsHeading: 'Uniquement les questions utiles',
       questionsBody: 'L’assistant n’interroge que sur les proches pouvant influer sur le résultat.',
@@ -523,7 +525,7 @@ export const FR_TRANSLATIONS = {
       explanationsHeading: 'Explications transparentes',
       explanationsBody: 'Chaque résultat indique pourquoi l’héritier hérite, sa fraction et la logique source.',
     },
-    calculationHeading: '2. Comment le calcul fonctionne',
+    calculationHeading: 'Comment se fait le calcul des Faraid, étape par étape',
     calculation: {
       captureHeading: 'Recueillir les faits familiaux',
       captureBody: 'Vous ne répondez qu’aux questions pertinentes sur le défunt et ses proches.',
@@ -539,10 +541,10 @@ export const FR_TRANSLATIONS = {
     routingHeading: 'Enchaînement des questions',
     routingBody:
       'Si le père est vivant, les questions sur la fratrie sont ignorées ou posées uniquement si nécessaire (par exemple pour déterminer la part de la mère). L’assistant reste ainsi court et pertinent.',
-    includedHeading: '3. Ce que contient cette version initiale',
+    includedHeading: 'Ce que comprend le calculateur',
     included: [
       'Mode de calcul hanafite',
-      'Structure d’interface en anglais et en ourdou',
+      'Disponible en anglais, ourdou, hindi, arabe et français',
       'Assistant conditionnel à une question',
       'Parts fixes et Asabah',
       'Explications de l’exclusion (hajb)',
@@ -554,8 +556,8 @@ export const FR_TRANSLATIONS = {
       'Pages d’apprentissage essentielles',
       'Scénarios courants',
     ],
-    sourcesHeading: '4. Sources et références',
-    examplesHeading: '5. Comment les résultats sont expliqués',
+    sourcesHeading: 'Sources et références',
+    examplesHeading: 'Comment les résultats sont expliqués',
     examples: {
       motherLabel: 'Mère',
       motherReason: 'Part fixe - le défunt laisse des enfants, la mère reçoit donc un sixième.',
@@ -567,7 +569,7 @@ export const FR_TRANSLATIONS = {
       blockedLabel: 'Héritier exclu',
       blockedReason: 'N’hérite pas - exclu par un héritier plus proche (hajb).',
     },
-    scopeHeading: '6. Portée et clarté',
+    scopeHeading: 'Portée et clarté',
     scope: {
       educationalHeading: 'Éducatif et pratique',
       educationalBody:
@@ -627,7 +629,7 @@ export const FR_TRANSLATIONS = {
       'L’assistant s’adapte à vos réponses. Si le père est vivant, nous ne demandons jamais rien sur le grand-père paternel. S’il y a un fils, les questions sur la fratrie sont entièrement ignorées, car un fils exclut tous les frères et sœurs de l’héritage. Le parcours reste ainsi court pour les cas simples et n’entre dans le détail que si votre structure familiale l’exige.',
     scopeHeading: 'Portée hanafite',
     scopeBody:
-      'Cette version initiale n’implémente que le madhhab hanafite. D’autres écoles de droit islamique aboutissent à des conclusions différentes sur plusieurs questions - les Umariyyatayn, le traitement du grand-père paternel face à la fratrie, ou encore le Radd - et mélanger des positions de différentes écoles dans un même calcul les trahirait toutes. La prise en charge d’autres madhhabs est une évolution possible, pas un élément de cette version.',
+      'Le calculateur n’implémente que le madhhab hanafite. D’autres écoles de droit islamique aboutissent à des conclusions différentes sur plusieurs questions - les Umariyyatayn, le traitement du grand-père paternel face à la fratrie, ou encore le Radd - et mélanger des positions de différentes écoles dans un même calcul les trahirait toutes. La prise en charge d’autres madhhabs est une évolution possible et n’est pas disponible actuellement.',
     educationalHeading: 'Objectif pédagogique',
     educationalBefore:
       'Miraath Guide est conçu pour apprendre et pour aboutir à un point de départ éclairé, non pour émettre un avis religieux (fatwa) ni un document juridique. Consultez la page',
@@ -638,7 +640,7 @@ export const FR_TRANSLATIONS = {
     privacyAfter: 'pour les détails.',
     reviewStrong: 'Révision savante.',
     reviewBody:
-      'Le jeu de règles de cette version initiale a été vérifié par implémentation de référence face à des exemples classiques résolus, mais n’a pas encore fait l’objet d’une révision formelle par des savants nommés. Nous n’indiquons ni noms ni qualifications de relecteurs tant que cette révision n’a pas réellement eu lieu - cette section sera mise à jour une fois que ce sera le cas.',
+      'Le jeu de règles du calculateur est testé sur 20 cas classiques résolus et vérifié face à une implémentation de référence indépendante, mais il n’a pas encore fait l’objet d’une révision formelle par un savant nommé. Nous n’indiquons ni noms ni qualifications de relecteurs tant que cette révision n’a pas réellement eu lieu - cette section sera mise à jour une fois que ce sera le cas.',
     disclaimerHeading: 'Avertissement',
     disclaimerBefore:
       'Miraath Guide est une aide au calcul à visée éducative fondée sur la méthodologie hanafite implémentée. Les cas complexes, les faits contestés, le droit local, la propriété des biens, les dettes, les legs, les personnes disparues, les héritiers à naître et autres circonstances particulières doivent être examinés par un savant qualifié et un professionnel du droit compétent. Lisez l’intégralité de l’',
@@ -647,6 +649,11 @@ export const FR_TRANSLATIONS = {
     contactBody: 'Questions, corrections ou remarques sur un calcul sont les bienvenues. Écrivez à l’adresse ci-dessous ou envoyez un message sur Instagram.',
     disclaimerLink: 'Avertissement',
     privacyLink: 'Confidentialité',
+    authorHeading: 'Qui rédige Miraath Guide',
+    authorBody:
+      'Miraath Guide est rédigé et développé par Momin Imtiaz, le développeur du calculateur, de ses leçons de Faraid et de ses cas détaillés. Chaque règle appliquée par le calculateur provient de la position hanafite documentée et est vérifiée sur des exemples classiques résolus, et chaque leçon cite le verset coranique ou le hadith sur lequel elle repose. Momin n’est pas mufti et le site ne délivre pas de fatwas : le but est de rendre les règles établies assez claires pour qu’une famille puisse suivre son propre cas et savoir quand le soumettre à un savant.',
+    authorVideos:
+      'Momin développe Miraath Guide depuis juillet 2026 et a publié plus de 25 courtes vidéos, en ourdou et en hindi, qui analysent de vrais cas d’héritage familial sur YouTube et Instagram.',
   },
   disclaimerPage: {
     ...EN_TRANSLATIONS.disclaimerPage,
@@ -664,18 +671,18 @@ export const FR_TRANSLATIONS = {
     limitationsHeading: 'Limites connues',
     limitations: [
       'L’admissibilité des grands-mères est simplifiée à un nombre confirmé plutôt que de modéliser chaque ligne de filiation.',
-      'Les demi-sœurs consanguines n’agissent pas comme asabah ma’a al-ghayr aux côtés des filles dans cette version (cas rare).',
+      'Les demi-sœurs consanguines n’agissent pas comme asabah ma’a al-ghayr aux côtés des filles dans ce calculateur (cas rare).',
       'Les parents éloignés (dhawil al-arham) ne sont pas servis ; un tel excédent est signalé mais non réparti.',
       'Les déductions successorales - dettes, frais funéraires et legs - ne sont pas calculées ; saisissez vous-même la succession nette à partager.',
-      'Seule l’école hanafite est modélisée dans cette version.',
+      'Seule l’école hanafite est modélisée dans ce calculateur.',
     ],
   },
   inheritanceGuide: {
     eyebrow: 'CAHIER FAMILIAL GRATUIT',
-    heading: 'Kit de démarrage pour l’héritage familial',
+    heading: 'Guide PDF de l’héritage islamique : kit de démarrage familial',
     tagline: 'Comprendre les droits. Organiser les faits. Avancer plus clairement.',
-    body: 'Un cahier pratique pour aider votre famille à recenser la succession, comprendre des exemples détaillés, préparer des questions utiles et organiser la prochaine discussion.',
-    downloadCta: 'Télécharger le cahier gratuit',
+    body: 'Un guide et cahier gratuit de 36 pages sur l’héritage islamique (hanafite) pour aider votre famille à recenser la succession, suivre des exemples détaillés, préparer des questions utiles et organiser la prochaine discussion.',
+    downloadCta: 'Télécharger le guide PDF gratuit',
     viewPdf: 'Voir le PDF',
     opensNewTab: '(s’ouvre dans un nouvel onglet)',
     downloadNote: 'PDF gratuit · Édition en anglais · Sans inscription',
@@ -769,6 +776,18 @@ export const FR_TRANSLATIONS = {
       [
         'Puis-je remplir les fiches en privé ?',
         'Oui. Vous pouvez saisir vos réponses dans le PDF sur votre appareil ou l’imprimer et écrire à la main. Le PDF n’a pas de bouton d’envoi et ne transmet vos saisies nulle part. Gardez les copies remplies privées.',
+      ],
+      [
+        'Quelle école de droit islamique le guide suit-il ?',
+        'Les exemples détaillés suivent l’école sunnite hanafite, comme le calculateur Miraath Guide. D’autres écoles et certaines lois nationales peuvent donner des résultats différents dans des cas particuliers.',
+      ],
+      [
+        'Le guide explique-t-il étape par étape comment partager l’héritage en islam ?',
+        'Oui. Les pages 3 à 5 en donnent l’ordre : la propriété, les frais funéraires, les dettes et le mahr impayé, tout legs valide dans la limite d’un tiers, puis les parts des héritiers. Sept exemples détaillés, pages 13 à 19, montrent tout le calcul.',
+      ],
+      [
+        'Puis-je imprimer le PDF ?',
+        'Oui. Il est conçu pour une impression A4, et chaque fiche peut être remplie à la main ou à l’écran.',
       ],
     ],
     scopeStrong: 'Édition pédagogique.',

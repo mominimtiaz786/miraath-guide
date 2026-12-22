@@ -2,10 +2,16 @@ import { SeoDictionary } from './seo.types';
 
 export const EN_SEO: SeoDictionary = {
   home: {
-    title: 'Islamic Inheritance Calculator (Hanafi) – Shares Explained',
+    title: 'Islamic Inheritance Calculator (Hanafi) – Free, With Amounts',
     description:
-      'Calculate Islamic inheritance shares for eligible heirs with Miraath Guide, an educational Sharia inheritance calculator based on the principles of Ilm al-Faraid.',
-    keywords: ['islamic inheritance calculator', 'muslim inheritance calculator', 'sharia inheritance calculator'],
+      'Free Islamic inheritance calculator (Hanafi Faraid). Add the surviving heirs and the estate value to see each share as a fraction, percentage and amount.',
+    keywords: [
+      'islamic inheritance calculator',
+      'islamic inheritance calculator hanafi',
+      'sharia inheritance calculator',
+      'muslim inheritance calculator',
+      'islamic law of inheritance calculator',
+    ],
     ogDescription: 'Calculate Islamic inheritance shares with an educational calculator based on Ilm al-Faraid.',
     twitterDescription: 'Calculate Islamic inheritance shares and understand the principles of Ilm al-Faraid.',
   },
@@ -14,6 +20,8 @@ export const EN_SEO: SeoDictionary = {
     description:
       'Use the Miraath Guide Sharia inheritance calculator to estimate the shares of eligible heirs and understand how the calculation was determined.',
     keywords: ['sharia inheritance calculator', 'islamic inheritance law calculator', 'inheritance islamic calculator'],
+    // The homepage owns "islamic inheritance calculator"; this page is a step into the wizard (decided Dec 22, 2026).
+    robots: 'noindex, follow',
   },
   calculatorWizard: {
     title: 'Inheritance Calculator Wizard | Miraath Guide',
@@ -31,8 +39,9 @@ export const EN_SEO: SeoDictionary = {
     robots: 'noindex, follow',
   },
   commonCases: {
-    title: 'Common Islamic Inheritance Cases and Shares | Miraath Guide',
-    description: 'Explore common Islamic inheritance scenarios involving spouses, parents, sons, daughters and other eligible heirs.',
+    title: 'Islamic Inheritance Examples: Worked Family Cases | Miraath Guide',
+    description:
+      'Worked Islamic inheritance examples for common families: when a father, husband or wife dies, only daughters, no children, Awl and Radd, with amounts.',
   },
   learn: {
     title: 'Learn Islamic Inheritance and Ilm al-Faraid | Miraath Guide',
@@ -40,23 +49,33 @@ export const EN_SEO: SeoDictionary = {
       'Learn the foundations of Islamic inheritance, Quranic shares, eligible heirs, exclusion rules, Awl, Radd and other principles of Ilm al-Faraid.',
   },
   methodology: {
-    title: 'Islamic Inheritance Calculation Methodology | Miraath Guide',
+    title: 'How Faraid Calculation Works (Hanafi) | Miraath Guide',
     description:
-      'Review the methodology, assumptions, inheritance rules and educational limitations used by the Miraath Guide Islamic inheritance calculator.',
+      'The Hanafi rules behind the Miraath Guide calculator: blocking, fixed shares, residue, Awl and Radd, the calculation formula and 20 classical test cases.',
+    keywords: ['how faraid calculation works', 'hanafi inheritance rules', 'hanafi law of inheritance', 'islamic inheritance calculation formula'],
   },
   about: {
-    title: 'About Miraath Guide | Islamic Inheritance Calculator',
-    description: 'Learn about Miraath Guide, an educational Islamic inheritance calculator built to make understanding Faraid clearer and calmer.',
+    title: "About Miraath Guide – Who Builds It and How It's Checked",
+    description:
+      'Who builds Miraath Guide, the free Hanafi Islamic inheritance calculator, how its rules are sourced and tested, and how to report an error.',
   },
   glossary: {
-    title: 'Faraid Glossary - Islamic Inheritance Terms | Miraath Guide',
-    description: 'A glossary of key Islamic inheritance terms including Hajb, Kalalah, Awl, Radd and other concepts used throughout Miraath Guide.',
+    title: 'Faraid Terms Glossary – Asabah, Ashab al-Furud, Hajb and More',
+    description:
+      'Islamic inheritance terms explained in plain English, with Arabic: Faraid, Mirath, Asabah, Ashab al-Furud, Hajb, Kalalah, Awl, Radd and 21 more.',
+    keywords: ['faraid terms', 'asabah meaning', 'ashab al furud', 'dhawil furud', 'mirath meaning in islam', 'what is faraid in islam'],
   },
   inheritanceGuide: {
-    title: 'Free Family Inheritance Starter Kit PDF | Miraath Guide',
+    title: 'Islamic Inheritance Guide PDF – Free 36-Page Family Workbook',
     description:
-      "Download Miraath Guide's free family inheritance workbook with Hanafi examples, estate checklists and practical worksheets to prepare your next step.",
-    keywords: ['islamic inheritance workbook', 'family inheritance checklist', 'hanafi inheritance examples', 'inheritance worksheets pdf'],
+      'Free Islamic inheritance guide PDF (Hanafi): 7 worked examples with exact shares, 9 fillable worksheets and a step-by-step estate checklist. No sign-up.',
+    keywords: [
+      'islamic inheritance guide pdf',
+      'inheritance in islam pdf',
+      'how to divide inheritance in islam pdf',
+      'faraid guide',
+      'islamic inheritance workbook',
+    ],
     ogImage: '/images/inheritance-guide/starter-kit-cover.jpg',
   },
   privacy: {

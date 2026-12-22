@@ -188,3 +188,8 @@ tbody tr:last-child td {
   font-weight: 600;
   --icon-color: var(--color-primary);
 }
+
+.guide-section a {
+  color: var(--color-primary);
+  font-weight: 600;
+}

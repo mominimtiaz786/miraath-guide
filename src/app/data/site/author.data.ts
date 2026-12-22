@@ -9,7 +9,7 @@ export interface SocialProfile {
 export const AUTHOR = {
   name: 'Momin Imtiaz',
   role: 'Founder and author, Miraath Guide',
-  email: 'contact@mominimtiaz.tech',
+  email: 'contact@miraathguide.com',
   profilePath: '/about#author',
   /** 400px, used in structured data. */
   photo: '/images/author/momin-imtiaz.webp',

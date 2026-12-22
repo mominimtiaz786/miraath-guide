@@ -11,7 +11,7 @@ export const HI_GLOSSARY_TERMS = localizeGlossary(GLOSSARY_TERMS, {
   awl: { term: 'Awl', romanUrdu: 'Awl', definition: 'जब fixed shares estate से अधिक हों तो सभी हिस्सों को proportional घटाना।' },
   radd: { term: 'Radd', romanUrdu: 'Radd', definition: 'कोई Asabah न हो तो surplus को पात्र fixed-share heirs को लौटाना।' },
   umariyyatayn: { term: 'Umariyyatayn', romanUrdu: 'Umariyyatayn', definition: 'दो प्रसिद्ध मामले जहाँ मां का एक-तिहाई spouse के हिस्से के बाद बचे से लिया जाता है।' },
-  'dhawil-al-arham': { term: 'Dhawil al-Arham', romanUrdu: 'Zawil Arham', definition: 'दूर के रिश्तेदार जो fixed-share heir या Asabah नहीं; यह MVP उन्हें distribute नहीं करता।' },
+  'dhawil-al-arham': { term: 'Dhawil al-Arham', romanUrdu: 'Zawil Arham', definition: 'दूर के रिश्तेदार जो न fixed-share heir हैं न Asabah, जैसे बेटी के बच्चे या मामा। वे तभी वारिस बनते हैं जब ऐसे वारिस न हों; कैलकुलेटर उन्हें हिस्सा नहीं बाँटता।' },
   wasiyyah: { term: 'Wasiyyah', romanUrdu: 'Wasiyyah', definition: 'गैर-वारिस के लिए एक-तिहाई तक वैध bequest, जो वितरण से पहले निपटाई जाती है।' },
   'asabah-maa-al-ghayr': { term: "Asabah ma'a al-ghayr", romanUrdu: "Asabah ma'a al-ghayr", definition: 'वह बहन जो बेटी या बेटे की बेटी की मौजूदगी से residuary बन जाती है।' },
 });

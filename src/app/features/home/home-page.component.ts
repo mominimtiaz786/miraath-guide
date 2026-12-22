@@ -19,8 +19,10 @@ import { LocaleUrlService } from '../../i18n/locale-url.service';
 import { TranslationService } from '../../i18n/translation.service';
 import { FaqListComponent } from '../../shared/components/faq-list/faq-list.component';
 import { GUIDES } from '../../data/guides/guides.data';
-import { HOME_FAQS, HOME_SHARE_TABLE } from '../../data/site/home-content';
+import { HOME_FAQS, HOME_SHARE_TABLE, HOME_WORKED_EXAMPLE } from '../../data/site/home-content';
+import { AuthorBylineComponent } from '../../shared/components/author-byline/author-byline.component';
 import { ORGANIZATION_ID, faqSchema, organizationSchema } from '../../data/site/author.data';
+import { NISA_4_11_OPENING } from '../../data/sources/quran-text';
 
 @Component({
   selector: 'app-home-page',
@@ -39,12 +41,15 @@ import { ORGANIZATION_ID, faqSchema, organizationSchema } from '../../data/site/
     LessonCardComponent,
     AppIconComponent,
     FaqListComponent,
+    AuthorBylineComponent,
   ],
   templateUrl: './home-page.component.html',
   styleUrl: './home-page.component.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class HomePageComponent implements OnDestroy {
+  /** Qur'an 4:11 in Arabic, exact text from quran-text.ts. */
+  protected readonly quranOpening = NISA_4_11_OPENING;
   private readonly structuredData = inject(StructuredDataService);
   private readonly commonCases = inject(CommonCaseRepository);
   private readonly lessons = inject(LessonRepository);
@@ -96,6 +101,7 @@ export class HomePageComponent implements OnDestroy {
   /** The long-form overview and FAQs are written in English only. */
   protected readonly isEnglish = () => this.i18n.locale() === 'en';
   protected readonly shareTable = HOME_SHARE_TABLE;
+  protected readonly workedExample = HOME_WORKED_EXAMPLE;
   protected readonly homeFaqs = HOME_FAQS;
   protected readonly guides = GUIDES;
 

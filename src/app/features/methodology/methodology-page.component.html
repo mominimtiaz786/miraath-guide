@@ -72,6 +72,97 @@
   </div>
 </section>
 
+@if (isEnglish()) {
+  <section class="section method-detail" aria-labelledby="formula-heading">
+    <div class="method-detail-inner">
+      <h2 id="formula-heading">The Islamic inheritance calculation formula</h2>
+      <p>
+        Every heir's share is a fraction of one base number. The calculator finds the smallest number that all the fixed
+        shares divide into (2, 3, 4, 6, 8, 12 or 24), gives each heir their parts of it, and then works out:
+      </p>
+      <p class="formula"><strong>heir's amount = heir's parts ÷ base number × net estate</strong></p>
+      <p>
+        If the parts add up to less than the base, the residuary heir takes the rest. If they add up to more, the base is
+        raised to the total (Awl). Take a woman who leaves her husband, her mother and two full sisters, and a net estate of
+        PKR 2,400,000. Their Qur'anic shares are 1/2, 1/6 and 2/3, so the base is 6 and the parts are 3, 1 and 4. They add
+        up to 8, so the base becomes 8:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <caption>Awl in practice: base 6 raised to 8</caption>
+          <thead>
+            <tr>
+              <th scope="col">Heir</th>
+              <th scope="col">Qur'anic share</th>
+              <th scope="col">Parts</th>
+              <th scope="col">Final share</th>
+              <th scope="col">PKR 2,400,000</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (row of formulaExample; track row.heir) {
+              <tr>
+                <td>{{ row.heir }}</td>
+                <td class="numeric">{{ row.quranicShare }}</td>
+                <td class="numeric">{{ row.parts }}</td>
+                <td class="numeric">{{ row.final }}</td>
+                <td class="numeric">{{ row.amount }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The calculator works in exact fractions throughout and only rounds the percentages and amounts it shows you, so the
+        shares always add up to the whole estate.
+      </p>
+
+      <h2>Hanafi inheritance rules where the schools differ</h2>
+      <p>
+        Most cases give the same result in all four Sunni schools. Where they differ, the calculator applies the Hanafi
+        position below, which is the school most Muslims in Pakistan, India and Bangladesh follow.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <caption>Positions applied by the calculator</caption>
+          <thead>
+            <tr><th scope="col">Situation</th><th scope="col">Hanafi position applied</th><th scope="col">Other views</th></tr>
+          </thead>
+          <tbody>
+            @for (row of positions; track row.question) {
+              <tr><td>{{ row.question }}</td><td>{{ row.applied }}</td><td>{{ row.otherViews }}</td></tr>
+            }
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Tested against 20 classical cases</h2>
+      <p>
+        Every change to the calculator is checked automatically against these cases. Each one has known, exact shares taken
+        from classical worked examples and confirmed by an independent reference implementation of the rules. They have not
+        yet been signed off by a named scholar; that review is planned.
+      </p>
+      <ol class="test-cases">
+        @for (testCase of testCases; track testCase) {
+          <li>{{ testCase }}</li>
+        }
+      </ol>
+
+      <h2>What the calculator does not handle</h2>
+      <ul class="not-covered">
+        @for (item of notCovered; track item) {
+          <li>{{ item }}</li>
+        }
+      </ul>
+      <p>
+        For any of these, use the calculator to understand the main shares, then take the full facts to a qualified scholar.
+        The <a [routerLink]="localeUrl.localize('/sources')">sources page</a> lists the Qur'anic verses, hadith and fiqh
+        references behind each rule.
+      </p>
+    </div>
+  </section>
+}
+
 <section class="section">
   <app-section-heading [heading]="i18n.t('methodologyPage.includedHeading')" [centered]="true" />
   <ul class="checklist">

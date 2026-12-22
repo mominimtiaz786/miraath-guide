@@ -117,11 +117,19 @@
 
 <section class="section">
   <h2 class="centered-heading">{{ i18n.t('learnPage.termsHeading') }}</h2>
-  <div class="glossary-grid">
-    @for (term of glossaryPreview(); track term.term) {
-      <app-glossary-term-card [term]="term" />
+  <!-- Term names only: the definitions live on /glossary, so they are not repeated here. -->
+  <ul class="term-chips">
+    @for (term of glossaryPreview(); track term.id) {
+      <li>
+        <a class="term-chip" [routerLink]="localeUrl.localize('/glossary')" [fragment]="term.id">
+          {{ term.term }}
+          @if (term.arabic) {
+            <bdi lang="ar" class="term-arabic">{{ term.arabic }}</bdi>
+          }
+        </a>
+      </li>
     }
-  </div>
+  </ul>
   <div class="glossary-cta">
     <a [routerLink]="localeUrl.localize('/glossary')" class="text-link">{{ i18n.t('learnPage.fullGlossary') }} <app-icon name="ArrowRight" [size]="16" /></a>
   </div>
@@ -129,7 +137,7 @@
 
 <section class="section">
   <app-quran-reference-card
-    arabic="يُوصِيكُمُ اللَّهُ فِي أَوْلَادِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنثَيَيْنِ ۚ وَإِن كَانَتْ وَاحِدَةً فَلَهَا النِّصْفُ"
+    [arabic]="quranChildren"
     [translation]="i18n.t('quran.nisa411Long')"
     [reference]="i18n.t('quran.nisa411Ref')"
   />

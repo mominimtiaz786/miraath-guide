@@ -55,7 +55,6 @@ const feature = (path) => `src/app/features/${path}`;
 
 const staticFamilies = [
   ['/', feature('home'), 'src/app/i18n/locales/en.ts'],
-  ['/calculator', feature('calculator/pages/calculator-intro-page.component.html')],
   ['/common-cases', feature('common-cases/pages/common-cases-list-page.component.html')],
   ['/learn', feature('learn/pages/learn-landing-page.component.html')],
   ['/about', feature('about'), 'src/app/data/site'],

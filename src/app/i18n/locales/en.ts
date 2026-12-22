@@ -58,14 +58,14 @@ export const EN_TRANSLATIONS = {
   },
   footer: {
     summary: 'A trusted guide to Islamic inheritance. Clear. Accurate. Guided.',
-    quranTranslation: 'Allah commands you concerning your children: to the male, a share equal to that of two females.',
+    quranTranslation: 'Allah instructs you concerning your children: for a male, the like of the share of two females.',
     copyright: 'All rights reserved.',
     disclaimerNote: 'Educational tool - not a substitute for a qualified scholar or legal professional.',
   },
   quran: {
-    nisa411Short: 'Allah commands you concerning your children: to the male, a share equal to that of two females.',
+    nisa411Short: 'Allah instructs you concerning your children: for a male, the like of the share of two females.',
     nisa411Long:
-      'Allah commands you concerning your children: to the male, a share equal to that of two females. And if there is only one daughter, she gets half.',
+      'Allah instructs you concerning your children: for a male, the like of the share of two females. If there are only daughters, two or more, they receive two-thirds of what he leaves; if there is only one, she receives half.',
     nisa411Ref: 'Surah An-Nisa (4:11)',
   },
   home: {
@@ -77,26 +77,26 @@ export const EN_TRANSLATIONS = {
     secondaryCta: 'Learn how it works',
     chips: ['Hanafi method', 'No login required', 'Available in 5 languages'],
     seoNote:
-      'Use Miraath Guide as a clear Islamic inheritance calculator for understanding Faraid shares, blocked heirs, and estate distribution.',
+      "Free, no sign-up. Every share is shown as a fraction, a percentage and an amount, with its Qur'anic basis.",
     previewStep: 'Step 2 of 7',
     previewQuestion: 'What is the gender of the deceased?',
     previewComplete: 'Calculation complete',
     whyEyebrow: 'Why us',
-    whyHeading: 'Why this calculator is different',
+    whyHeading: 'What makes this Sharia inheritance calculator different',
     whyIntro: 'Try the Islamic inheritance calculator to see exactly who inherits, who is blocked, and why - grounded in a documented Hanafi methodology.',
     features: [
       ['Only relevant questions', "We ask only what's needed. Irrelevant and blocked relatives are skipped automatically."],
       ['Every share explained', 'See the rule, reason, and source reference behind each share.'],
       ['Built for learning and real cases', 'Plain-language explanations grounded in a documented Hanafi methodology.'],
     ],
-    howHeading: 'How it works',
+    howHeading: 'How the Islamic inheritance calculator works',
     steps: [
       ['Tell us about the deceased', 'Start with basic details like gender and estate information.'],
       ['Add immediate family', 'Add spouse, parents, and children with simple yes/no or counts.'],
       ['Answer only necessary follow-ups', 'We guide you with smart, one-by-one questions that matter.'],
       ['Review shares and reasoning', 'See who inherits, their shares, who is blocked, and why.'],
     ],
-    scenariosHeading: 'Most common scenarios, explained simply',
+    scenariosHeading: 'Who inherits when a father, husband or wife dies: common cases',
     conceptsHeading: 'Key concepts in Faraid',
     concepts: [
       ['Hajb', 'Some relatives block others from inheriting - we explain who blocks whom, and why.'],
@@ -355,7 +355,7 @@ export const EN_TRANSLATIONS = {
     radd: 'No residuary heir absorbed the remaining estate, so the surplus was returned proportionally to the fixed-share heirs (excluding the spouse).',
     umariyyatayn: "Umariyyatayn applied: the mother's third is calculated on the remainder after the spouse's share, not the whole estate.",
     spouseOnlySurplus:
-      'The spouse is the only heir in this case. The surplus is not distributed under this MVP; it would pass to distant kindred (dhawil-arham) or Bayt al-Mal.',
+      'The spouse is the only heir in this case. The calculator does not distribute the surplus; it would pass to distant kindred (dhawil-arham) or Bayt al-Mal.',
   },
   heir: {
     husband: { singular: 'Husband', plural: 'Husband' },
@@ -483,8 +483,17 @@ export const EN_TRANSLATIONS = {
   },
   glossaryPage: {
     eyebrow: 'GLOSSARY',
-    heading: 'Faraid glossary',
-    body: 'Key terms used throughout Miraath Guide, with transliteration where helpful.',
+    heading: 'Faraid glossary: Islamic inheritance terms explained',
+    body: 'The key terms of Islamic inheritance (Faraid), each with its Arabic spelling, a plain-English meaning and, where there is one, the lesson that explains it in depth.',
+    lessonLink: 'Lesson: {{ title }}',
+    categories: {
+      basics: 'Basic terms',
+      heirs: 'Types of heirs',
+      blocking: 'Blocking and exclusion',
+      calculation: 'Calculating the shares',
+      special: 'Named special cases',
+      estate: 'Before the estate is divided',
+    },
   },
   methodologyPage: {
     chips: ['Hanafi methodology', 'Reference-implementation verified', 'Clear reasoning', 'No login required'],
@@ -500,7 +509,7 @@ export const EN_TRANSLATIONS = {
       explainHeading: 'Explain results',
       explainBody: 'You see exact shares with reasons and source references.',
     },
-    principlesHeading: '1. Our methodology principles',
+    principlesHeading: 'Our methodology principles',
     principles: {
       questionsHeading: 'Only relevant questions',
       questionsBody: 'The wizard asks only about relatives who can affect the result.',
@@ -511,7 +520,7 @@ export const EN_TRANSLATIONS = {
       explanationsHeading: 'Transparent explanations',
       explanationsBody: 'Every result includes why the heir inherits, their fraction, and the source logic.',
     },
-    calculationHeading: '2. How the calculation works',
+    calculationHeading: 'How Faraid calculation works, step by step',
     calculation: {
       captureHeading: 'Capture family facts',
       captureBody: 'You answer only relevant questions about the deceased and relatives.',
@@ -527,10 +536,10 @@ export const EN_TRANSLATIONS = {
     routingHeading: 'Question routing',
     routingBody:
       "If the father is alive, sibling questions are skipped or only asked when needed (for example, to determine the mother's share). This keeps the wizard short and relevant.",
-    includedHeading: '3. What is included in this MVP',
+    includedHeading: 'What the calculator includes',
     included: [
       'Hanafi calculation mode',
-      'English and Urdu UI structure',
+      'Available in English, Urdu, Hindi, Arabic and French',
       'Conditional one-question wizard',
       'Fixed shares and Asabah',
       'Blocking explanations (hajb)',
@@ -542,8 +551,8 @@ export const EN_TRANSLATIONS = {
       'Core learning pages',
       'Common scenarios',
     ],
-    sourcesHeading: '4. Sources and references',
-    examplesHeading: '5. How results are explained',
+    sourcesHeading: 'Sources and references',
+    examplesHeading: 'How results are explained',
     examples: {
       motherLabel: 'Mother',
       motherReason: 'Fixed share - the deceased left children, so the mother receives one-sixth.',
@@ -555,7 +564,7 @@ export const EN_TRANSLATIONS = {
       blockedLabel: 'Blocked heir',
       blockedReason: 'Does not inherit - excluded by a closer heir (hajb).',
     },
-    scopeHeading: '6. Scope and clarity',
+    scopeHeading: 'Scope and clarity',
     scope: {
       educationalHeading: 'Educational and practical',
       educationalBody:
@@ -571,13 +580,13 @@ export const EN_TRANSLATIONS = {
   staticPages: {
     about: {
       eyebrow: 'ABOUT',
-      heading: 'A calmer way to learn and calculate Faraid',
+      heading: 'About Miraath Guide: a calmer way to learn and calculate Faraid',
       body:
         'Miraath Guide exists to make Islamic inheritance approachable - without turning a sacred, precise science into either a black box or a wall of legal text.',
     },
     methodology: {
       eyebrow: 'METHODOLOGY',
-      heading: 'How Miraath Guide calculates inheritance',
+      heading: 'How Faraid calculation works in Miraath Guide',
       body:
         'Miraath Guide follows a documented Hanafi methodology. We ask only relevant questions, identify who inherits and who is blocked, and calculate exact shares with clear explanations and sources.',
     },
@@ -606,7 +615,7 @@ export const EN_TRANSLATIONS = {
       'The wizard adapts as you answer. If the father is alive, we never ask about the paternal grandfather. If there is a son, sibling questions are skipped entirely, because a son blocks every sibling from inheriting. This keeps the process short for simple cases and only goes deep when your family structure requires it.',
     scopeHeading: 'Hanafi scope',
     scopeBody:
-      'This MVP implements the Hanafi madhhab only. Other schools of Islamic law reach different conclusions on a number of questions - Umariyyatayn, the treatment of the paternal grandfather alongside siblings, and Radd among others - and mixing positions from different schools within a single calculation would misrepresent all of them. Supporting additional madhhabs is a possible future direction, not part of this MVP.',
+      'The calculator implements the Hanafi madhhab only. Other schools of Islamic law reach different conclusions on a number of questions - Umariyyatayn, the treatment of the paternal grandfather alongside siblings, and Radd among others - and mixing positions from different schools within a single calculation would misrepresent all of them. Supporting other madhhabs is a possible future direction and is not currently available.',
     educationalHeading: 'Educational purpose',
     educationalBefore:
       'Miraath Guide is built for learning and for arriving at a well-informed starting point, not for issuing a religious ruling (fatwa) or a legal document. See the',
@@ -617,7 +626,7 @@ export const EN_TRANSLATIONS = {
     privacyAfter: 'page for details.',
     reviewStrong: 'Scholarly review.',
     reviewBody:
-      "This MVP's rule set has been reference-implementation verified against classical worked examples, but has not yet been formally reviewed by named scholars. We are not listing reviewer names or credentials until that review has actually taken place - this section will be updated once it has.",
+      "The calculator's rule set is tested against 20 classical worked cases and checked against an independent reference implementation, but it has not yet been formally reviewed by a named scholar. We are not listing reviewer names or credentials until that review has actually taken place - this section will be updated once it has.",
     disclaimerHeading: 'Disclaimer',
     disclaimerBefore:
       'Miraath Guide is an educational calculation aid based on the implemented Hanafi methodology. Complex cases, disputed facts, local law, estate ownership, debts, bequests, missing persons, unborn heirs, and other special circumstances should be reviewed by a qualified scholar and relevant legal professional. Read the full',
@@ -629,7 +638,7 @@ export const EN_TRANSLATIONS = {
     authorHeading: 'Who writes Miraath Guide',
     authorBody:
       "Miraath Guide is written and built by Momin Imtiaz, the developer behind the calculator, its Faraid lessons and its worked cases. Every rule the calculator applies is taken from the documented Hanafi position and checked against classical worked examples, and each lesson cites the Qur'anic verse or hadith it rests on. Momin is not a mufti, and the site does not issue fatwas: the goal is to make the established rules clear enough that a family can follow their own case and know when to take it to a scholar.",
-    authorVideos: 'Short videos explaining real inheritance cases are published on Instagram and YouTube.',
+    authorVideos: 'Momin has been building Miraath Guide since July 2026 and has published more than 25 short videos, in Urdu and Hindi, that work through real family inheritance cases on YouTube and Instagram.',
     emailLabel: 'Email',
   },
   disclaimerPage: {
@@ -647,18 +656,18 @@ export const EN_TRANSLATIONS = {
     limitationsHeading: 'Known limitations',
     limitations: [
       'Grandmother eligibility is simplified to a confirmed count rather than modelling every line of descent.',
-      "Paternal half-sisters do not act as asabah ma'a al-ghayr alongside daughters in this MVP (a rare case).",
+      "Paternal half-sisters do not act as asabah ma'a al-ghayr alongside daughters in this calculator (a rare case).",
       'Distant kindred (dhawil al-arham) are not distributed; any such surplus is labelled but not divided.',
       'Estate deductions - debts, funeral expenses, and bequests - are not calculated; enter the net distributable estate yourself.',
-      'Only the Hanafi school is modelled in this MVP.',
+      'Only the Hanafi school is modelled in this calculator.',
     ],
   },
   inheritanceGuide: {
     eyebrow: 'FREE FAMILY WORKBOOK',
-    heading: 'Family Inheritance Starter Kit',
+    heading: 'Islamic Inheritance Guide PDF: Family Starter Kit',
     tagline: 'Understand the rights. Organize the facts. Take a clearer next step.',
-    body: 'A practical workbook to help your family record the estate, understand worked examples, prepare useful questions, and plan the next conversation.',
-    downloadCta: 'Download the free workbook',
+    body: 'A free 36-page Islamic inheritance guide and workbook (Hanafi) to help your family record the estate, follow worked examples, prepare useful questions and plan the next conversation.',
+    downloadCta: 'Download the free PDF guide',
     viewPdf: 'View PDF',
     opensNewTab: '(opens in a new tab)',
     downloadNote: 'Free PDF · English edition · No signup required',
@@ -752,6 +761,18 @@ export const EN_TRANSLATIONS = {
       [
         'Can I fill in the worksheets privately?',
         'Yes. You can type into the PDF on your own device or print it and write by hand. The PDF has no submit button and does not send your entries anywhere. Keep completed copies private.',
+      ],
+      [
+        'Which school of Islamic law does the guide follow?',
+        'The worked examples follow the Sunni Hanafi school, the same as the Miraath Guide calculator. Other schools and some national laws can give different results in particular cases.',
+      ],
+      [
+        'Does the guide explain how to divide inheritance in Islam step by step?',
+        'Yes. Pages 3 to 5 set out the order: ownership, funeral costs, debts and unpaid mahr, any valid bequest up to one-third, and then the heirs\' shares. Seven worked examples on pages 13 to 19 show the full arithmetic.',
+      ],
+      [
+        'Can I print the PDF?',
+        'Yes. It is designed for A4 printing, and every worksheet can be filled in by hand or on screen.',
       ],
     ],
     scopeStrong: 'Educational edition.',

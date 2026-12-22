@@ -6,7 +6,8 @@ import { AuthorBylineComponent } from '../../shared/components/author-byline/aut
 import { SeoService } from '../../core/seo/seo.service';
 import { StructuredDataService } from '../../core/seo/structured-data.service';
 import { SOURCE_REFERENCES } from '../../data/sources/sources.data';
-import { CONTENT_PUBLISHED_ON, articleSchema } from '../../data/site/author.data';
+import { CONTENT_PUBLISHED_ON, Faq, articleSchema, faqSchema } from '../../data/site/author.data';
+import { FaqListComponent } from '../../shared/components/faq-list/faq-list.component';
 import { LocaleUrlService } from '../../i18n/locale-url.service';
 
 interface ReferenceEntry {
@@ -19,7 +20,7 @@ interface ReferenceEntry {
 @Component({
   selector: 'app-sources-page',
   standalone: true,
-  imports: [PageHeroComponent, QuranReferenceCardComponent, AuthorBylineComponent, RouterLink],
+  imports: [PageHeroComponent, QuranReferenceCardComponent, AuthorBylineComponent, RouterLink, FaqListComponent],
   templateUrl: './sources-page.component.html',
   styleUrl: '../misc/misc-page.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -38,6 +39,12 @@ export class SourcesPageComponent implements OnDestroy {
       usedFor: 'The principle that women inherit as a right, which is why the calculator never treats a daughter, wife, mother or sister as optional.',
     },
     {
+      title: "Qur'an 4:8",
+      url: 'https://quran.com/4/8',
+      detail: 'When relatives, orphans and the needy are present at the division, give them something from it and speak to them kindly.',
+      usedFor: 'A reminder that the heirs may voluntarily give something to relatives who do not inherit. It does not change anyone\'s fixed share.',
+    },
+    {
       title: "Qur'an 4:13-14",
       url: 'https://quran.com/4/13-14',
       detail: 'The verses that close the inheritance passage, calling the shares the limits set by Allah.',
@@ -48,6 +55,40 @@ export class SourcesPageComponent implements OnDestroy {
       url: 'https://quran.com/33/4-5',
       detail: 'Adopted children are to be called by the names of their biological fathers.',
       usedFor: 'Why an adopted child is not an heir. A person may still leave an adopted child up to one-third of the estate by bequest.',
+    },
+  ];
+
+  /** Quick reference: which verse or hadith sets each share. Keep in step with HOME_SHARE_TABLE. */
+  protected readonly shareSources: { heir: string; share: string; source: string }[] = [
+    { heir: 'Sons and daughters together', share: 'Remainder, a son taking twice a daughter', source: "Qur'an 4:11" },
+    { heir: 'Daughter with no son', share: '1/2 alone, 2/3 for two or more', source: "Qur'an 4:11" },
+    { heir: 'Father', share: '1/6 with a son; 1/6 plus the remainder with only daughters; the remainder with no child', source: "Qur'an 4:11 and Bukhari 6732" },
+    { heir: 'Mother', share: '1/6 with a child or two or more siblings; otherwise 1/3 (of the remainder, with a spouse and the father)', source: "Qur'an 4:11" },
+    { heir: 'Husband', share: '1/2, or 1/4 with a child', source: "Qur'an 4:12" },
+    { heir: 'Wife or wives', share: '1/4, or 1/8 with a child', source: "Qur'an 4:12" },
+    { heir: 'Maternal half-siblings', share: '1/6 for one, 1/3 shared equally by two or more', source: "Qur'an 4:12" },
+    { heir: 'Full or paternal sisters', share: '1/2 alone, 2/3 for two or more', source: "Qur'an 4:176" },
+    { heir: 'Brothers and sisters together', share: 'Remainder, a brother taking twice a sister', source: "Qur'an 4:176" },
+    { heir: 'Nearest male relative (asabah)', share: 'Whatever remains after the fixed shares', source: 'Bukhari 6732' },
+    { heir: 'Grandmother', share: '1/6', source: 'Abu Dawud, report of al-Mughirah' },
+    { heir: 'Bequest (wasiyyah)', share: 'Up to 1/3, not to an heir', source: "Bukhari (Sa'd ibn Abi Waqqas); Abu Dawud and Tirmidhi" },
+  ];
+
+  protected readonly faqs: Faq[] = [
+    {
+      question: 'Which surah of the Quran is about inheritance?',
+      answer:
+        "Surah An-Nisa (chapter 4). Verses 11, 12 and 176 set the shares, and verses 7, 8, 13 and 14 set the principles: women inherit in their own right, and the shares are limits set by Allah.",
+    },
+    {
+      question: 'How many verses about inheritance are in the Quran?',
+      answer:
+        'Three verses set almost every share: An-Nisa 4:11, 4:12 and 4:176. A few more verses, such as 4:7, 4:8 and 4:13-14, give the principles behind them. The remaining details come from the hadith.',
+    },
+    {
+      question: 'What does the Quran say about a son and a daughter inheriting?',
+      answer:
+        "Qur'an 4:11 says a son receives the share of two daughters. With no son, one daughter receives half, and two or more daughters share two-thirds.",
     },
   ];
 
@@ -101,9 +142,9 @@ export class SourcesPageComponent implements OnDestroy {
   constructor() {
     const seo = inject(SeoService);
     const description =
-      "The Qur'anic verses, hadith and classical Hanafi works behind Miraath Guide's inheritance rules, and what each one is used for in the calculator.";
+      "The Quran's inheritance verses (An-Nisa 4:11, 4:12, 4:176) with Arabic and translation, a share-by-verse table, and the key hadith behind Faraid.";
     seo.update({
-      title: 'Sources for Islamic Inheritance Rules | Miraath Guide',
+      title: 'Inheritance Verses in the Quran (4:11, 4:12, 4:176) and Hadith',
       description,
       canonicalPath: '/sources',
       englishOnly: true,
@@ -111,15 +152,17 @@ export class SourcesPageComponent implements OnDestroy {
     this.structuredData.set(
       'sources-article',
       articleSchema({
-        headline: 'Sources behind the Miraath Guide inheritance rules',
+        headline: 'Inheritance verses in the Quran and hadith',
         description,
         path: '/sources',
         datePublished: CONTENT_PUBLISHED_ON.guides,
       }),
     );
+    this.structuredData.set('sources-faq', faqSchema(this.faqs));
   }
 
   ngOnDestroy(): void {
     this.structuredData.remove('sources-article');
+    this.structuredData.remove('sources-faq');
   }
 }

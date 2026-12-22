@@ -11,7 +11,7 @@ export const AR_GLOSSARY_TERMS = localizeGlossary(GLOSSARY_TERMS, {
   awl: { term: 'العول', romanUrdu: 'Awl', definition: 'نقصان الفروض بنسبة واحدة عندما يزيد مجموعها على التركة.' },
   radd: { term: 'الرد', romanUrdu: 'Radd', definition: 'إرجاع الفائض إلى أصحاب الفروض المستحقين عند عدم وجود عصبة.' },
   umariyyatayn: { term: 'العمريتان', romanUrdu: 'Umariyyatayn', definition: 'مسألتان تأخذ فيهما الأم ثلث الباقي بعد نصيب الزوج أو الزوجة.' },
-  'dhawil-al-arham': { term: 'ذوو الأرحام', romanUrdu: 'Zawil Arham', definition: 'أقارب بعيدون ليسوا أصحاب فروض ولا عصبة؛ لا يوزع عليهم هذا النموذج.' },
+  'dhawil-al-arham': { term: 'ذوو الأرحام', romanUrdu: 'Zawil Arham', definition: 'أقارب ليسوا أصحاب فروض ولا عصبة، كأولاد البنت والخال. يرثون عند عدم هؤلاء الورثة؛ والحاسبة لا توزع عليهم.' },
   wasiyyah: { term: 'الوصية', romanUrdu: 'Wasiyyah', definition: 'وصية صحيحة لغير وارث في حدود الثلث، تنفذ قبل قسمة الفرائض.' },
   'asabah-maa-al-ghayr': { term: 'العصبة مع الغير', romanUrdu: "Asabah ma'a al-ghayr", definition: 'أخت تصير عصبة بسبب وجود بنت أو بنت ابن، فتأخذ الباقي.' },
 });
