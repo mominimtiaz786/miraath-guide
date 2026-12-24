@@ -23,6 +23,11 @@ export const EN_TRANSLATIONS = {
     free: '100% free',
     noDataStored: 'No data stored',
     learnMore: 'Learn how it works',
+    faqHeading: 'Frequently asked questions',
+    shortAnswer: 'Short answer',
+    breadcrumb: 'Breadcrumb',
+    decreaseCount: 'Decrease count',
+    increaseCount: 'Increase count',
   },
   language: {
     label: 'Language',
@@ -444,6 +449,20 @@ export const EN_TRANSLATIONS = {
     backToLearn: 'Back to Learn Faraid',
   },
   commonCasesPage: {
+    relatedLessons: 'Related lessons',
+    relatedGuides: 'Related guides',
+    hubIntro: {
+      heading: 'Islamic inheritance examples for common families',
+      body: 'Each case below takes one real family, works out every share as a fraction and an amount, names anyone who is blocked and why, and shows how the answer changes if one relative is added or missing. Pick the case closest to your own family:',
+      items: [
+        ['A father dies:', 'with a wife, a son and a daughter; with a wife, an only daughter and his brother; or with two or more daughters and his parents.'],
+        ['A husband dies with no children:', 'with his wife and both parents (the Umariyyatayn case).'],
+        ['A wife dies:', 'with her husband, her mother and two sisters, where the shares exceed the estate (Awl).'],
+        ['No child and no father:', 'a brother and sister, the mother and sisters, or a sister alongside a daughter.'],
+        ['Only a wife and a daughter:', 'the surplus returned to the daughter (Radd).'],
+      ],
+      after: 'If no case matches exactly, the [Islamic inheritance calculator](/) works out any combination of relatives in the same way.',
+    },
     eyebrow: 'COMMON CASES',
     heading: 'Understand inheritance through real-life examples',
     body: 'Explore common family situations and see how shares are determined. Each case includes eligible heirs, blocked relatives, exact shares, and clear explanations.',
@@ -601,6 +620,13 @@ export const EN_TRANSLATIONS = {
     },
   },
   aboutPage: {
+    checkedHeading: "How Miraath Guide's content is checked",
+    checkedItems: [
+      "Every rule comes from a Qur'anic verse, a hadith or the documented Hanafi position in works such as al-Sirajiyyah. The [sources page](/sources) lists each one and what it is used for.",
+      'The calculator is tested automatically against 20 classical worked cases, including Umariyyatayn, Minbariyya and Mushtaraka, every time it changes. The [methodology page](/methodology) lists them, along with the cases it does not handle.',
+      'Lessons, guides and worked cases cite the verse or hadith behind each share and show the date they were last reviewed.',
+      'Reported errors are checked against the rule set, and corrections are published on the page they affect.',
+    ],
     whatHeading: 'What Miraath Guide is',
     whatBody:
       "Miraath Guide is a free, guided calculator and learning resource for Islamic inheritance (Faraid) according to the Hanafi school. It walks you through a short series of questions about a deceased person's surviving family, then shows exactly who inherits, who does not, and why - with fractions, percentages, and plain-language reasoning for every share.",
@@ -829,5 +855,52 @@ export const EN_TRANSLATIONS = {
     heading: 'Page not found',
     body: "The page you're looking for may have moved or no longer exists.",
     cta: 'Go home',
+  },
+  guidesPage: {
+    eyebrow: 'INHERITANCE GUIDES',
+    heading: 'Islamic inheritance guides',
+    body: "Clear answers to the questions families ask most, with the Qur'anic basis and worked examples in real amounts.",
+    introHeading: 'Inheritance in Islam for women',
+    introWomen:
+      "The Qur'an gives women a fixed share in their own right (An-Nisa 4:7). A wife inherits 1/8 of her husband's estate if he leaves children and 1/4 if he does not. A daughter alone inherits 1/2, two or more daughters share 2/3, and with a son each daughter takes half of each son's share. A mother takes 1/6 or 1/3, a full sister 1/2 or 2/3 when there is no closer heir, and maternal sisters share equally with maternal brothers.",
+    introGuides:
+      "Each guide below answers one of the questions families ask most, with the Qur'anic basis, worked examples in real amounts and the cases that need a scholar. To work out the shares for your own family, use the [Islamic inheritance calculator](/); for unfamiliar terms, see the [Faraid glossary](/glossary).",
+    introLessons:
+      'The guides assume the basic rules. If Faraid is new to you, start with the lesson on the [rules of inheritance in Islam](/learn/foundations-of-inheritance): it explains who can inherit, what is paid from the estate before anyone else, and why some relatives take a fixed fraction while others take what is left. The other [Faraid lessons](/learn) then take each step in turn.',
+    introCases:
+      'The guides answer a question across every family situation. If you would rather see one family worked through from start to finish, with each step and amount, the [worked inheritance cases](/common-cases) do that.',
+    readGuide: 'Read the guide',
+    breadcrumb: 'Inheritance guides',
+    guideLabel: 'Inheritance guide',
+    ctaBody: 'Every family is different. Enter yours and see each share with the rule behind it.',
+    ctaButton: 'Calculate your shares',
+    workedCases: 'Worked cases',
+    lessons: 'Lessons',
+    disclaimer:
+      'This guide explains the Hanafi rules for learning purposes. For a disputed or unusual case, consult a qualified scholar. [Read the disclaimer](/disclaimer).',
+    notFound: "This guide couldn't be found.",
+    browseAll: 'Browse all guides',
+  },
+  contactPage: {
+    eyebrow: 'CONTACT',
+    heading: 'Contact Miraath Guide',
+    body: 'Found a result that looks wrong, or have a question about a lesson? Get in touch. Every message is read.',
+    emailHeading: 'Email',
+    emailBody: 'The quickest way to reach us is by email:',
+    socialHeading: 'Social media',
+    socialBody: 'Short videos on Instagram and YouTube walk through real inheritance cases step by step.',
+    reportHeading: 'What to include when reporting a calculation',
+    reportItems: [
+      'The gender of the deceased.',
+      'Every surviving relative you entered, with counts (for example "wife, 2 sons, 1 daughter, mother").',
+      'The shares the calculator gave, and the shares you expected with the source for them if you have one.',
+    ],
+    reportNote: "Please don't send names, ID numbers or documents. The relationships alone are enough to check a calculation.",
+    scholarsHeading: 'Scholars and teachers',
+    scholarsBody:
+      'If you teach Faraid or have formal training in Hanafi fiqh and are willing to review the rule set, please email. A named scholarly review is the most valuable improvement the site can make. See the [methodology](/methodology) and [sources](/sources) pages for what the calculator currently implements.',
+    rulingsHeading: 'Personal rulings',
+    rulingsBody:
+      "Miraath Guide can't issue a fatwa or give legal advice about a specific estate. For a disputed or complex case, please consult a qualified mufti and, where property must be transferred, a lawyer in your country. Read the [disclaimer](/disclaimer) for details.",
   },
 } as const satisfies TranslationTree;

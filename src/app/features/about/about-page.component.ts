@@ -7,11 +7,12 @@ import { SITE_URL } from '../../core/seo/seo.constants';
 import { AUTHOR, organizationSchema, personSchema } from '../../data/site/author.data';
 import { LocaleUrlService } from '../../i18n/locale-url.service';
 import { TranslationService } from '../../i18n/translation.service';
+import { RichTextComponent } from '../../shared/components/rich-text/rich-text.component';
 
 @Component({
   selector: 'app-about-page',
   standalone: true,
-  imports: [PageHeroComponent, InfoBannerComponent, RouterLink],
+  imports: [PageHeroComponent, InfoBannerComponent, RouterLink, RichTextComponent],
   templateUrl: './about-page.component.html',
   styleUrl: '../misc/misc-page.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -23,6 +24,7 @@ export class AboutPageComponent implements OnDestroy {
   protected readonly author = AUTHOR;
   /** The "how content is checked" section is written in English only, like the homepage overview. */
   protected readonly isEnglish = () => this.i18n.locale() === 'en';
+  protected readonly checkedItems = () => this.i18n.value<string[]>('aboutPage.checkedItems');
 
   constructor() {
     this.structuredData.set('about-page', {

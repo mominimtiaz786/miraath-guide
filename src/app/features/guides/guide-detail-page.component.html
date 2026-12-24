@@ -3,20 +3,20 @@
     <app-breadcrumbs [items]="crumbs()" [currentPath]="currentPath()" />
 
     <header class="guide-header">
-      <p class="eyebrow">Inheritance guide</p>
+      <p class="eyebrow">{{ i18n.t('guidesPage.guideLabel') }}</p>
       <h1>{{ g.title }}</h1>
       <app-author-byline />
     </header>
 
     <app-quick-answer [text]="g.quickAnswer" />
 
-    @for (section of g.sections; track section.heading) {
+    @for (section of g.sections; track $index) {
       <section class="guide-section">
         <h2>{{ section.heading }}</h2>
         <app-rich-text [body]="section.body" />
         @if (section.bullets) {
           <ul>
-            @for (bullet of section.bullets; track bullet) {
+            @for (bullet of section.bullets; track $index) {
               <li>{{ bullet }}</li>
             }
           </ul>
@@ -29,7 +29,7 @@
               }
               <thead>
                 <tr>
-                  @for (header of table.headers; track header) {
+                  @for (header of table.headers; track $index) {
                     <th scope="col">{{ header }}</th>
                   }
                 </tr>
@@ -50,8 +50,8 @@
     }
 
     <div class="cta-box">
-      <p>Every family is different. Enter yours and see each share with the rule behind it.</p>
-      <app-primary-button [routerLink]="localeUrl.localize('/calculator/wizard')">Calculate your shares</app-primary-button>
+      <p>{{ i18n.t('guidesPage.ctaBody') }}</p>
+      <app-primary-button [routerLink]="localeUrl.localize('/calculator/wizard')">{{ i18n.t('guidesPage.ctaButton') }}</app-primary-button>
     </div>
 
     <app-faq-list [faqs]="g.faqs" />
@@ -59,7 +59,7 @@
     <section class="related-grid">
       @if (relatedCases().length > 0) {
         <div>
-          <h2>Worked cases</h2>
+          <h2>{{ i18n.t('guidesPage.workedCases') }}</h2>
           <ul class="related-links">
             @for (c of relatedCases(); track c.slug) {
               <li><a [routerLink]="localeUrl.localize('/common-cases/' + c.slug)">{{ c.title }}</a></li>
@@ -69,7 +69,7 @@
       }
       @if (relatedLessons().length > 0) {
         <div>
-          <h2>Lessons</h2>
+          <h2>{{ i18n.t('guidesPage.lessons') }}</h2>
           <ul class="related-links">
             @for (l of relatedLessons(); track l.slug) {
               <li><a [routerLink]="localeUrl.localize('/learn/' + l.slug)">{{ l.title }}</a></li>
@@ -79,14 +79,11 @@
       }
     </section>
 
-    <p class="disclaimer">
-      This guide explains the Hanafi rules for learning purposes. For a disputed or unusual case, consult a qualified scholar.
-      <a [routerLink]="localeUrl.localize('/disclaimer')">Read the disclaimer</a>.
-    </p>
+    <p class="disclaimer"><app-rich-text [inline]="true" [body]="i18n.t('guidesPage.disclaimer')" /></p>
   </article>
 } @else {
   <div class="not-found">
-    <p>This guide couldn't be found.</p>
-    <a [routerLink]="localeUrl.localize('/guides')" class="text-link-inline">Browse all guides</a>
+    <p>{{ i18n.t('guidesPage.notFound') }}</p>
+    <a [routerLink]="localeUrl.localize('/guides')" class="text-link-inline">{{ i18n.t('guidesPage.browseAll') }}</a>
   </div>
 }

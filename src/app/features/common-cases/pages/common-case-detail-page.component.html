@@ -48,7 +48,7 @@
     <section>
       <h2><app-icon name="ChartPie" [size]="18" /> {{ i18n.t('commonCasesPage.calculationSteps') }}</h2>
       <ol class="steps-list">
-        @for (step of c.calculationSteps; track step) {
+        @for (step of c.calculationSteps; track $index) {
           <li>{{ step }}</li>
         }
       </ol>
@@ -76,7 +76,7 @@
     </section>
 
     @if (extras(); as x) {
-      @for (section of x.sections; track section.heading) {
+      @for (section of x.sections; track $index) {
         <section class="extra-section">
           <h2>{{ section.heading }}</h2>
           <app-rich-text [body]="section.body" />
@@ -86,7 +86,7 @@
       <section class="related-links">
         @if (relatedLessons().length > 0) {
           <div>
-            <h2>Related lessons</h2>
+            <h2>{{ i18n.t('commonCasesPage.relatedLessons') }}</h2>
             <ul>
               @for (l of relatedLessons(); track l.slug) {
                 <li><a [routerLink]="localeUrl.localize('/learn/' + l.slug)">{{ l.title }}</a></li>
@@ -96,10 +96,10 @@
         }
         @if (relatedGuides().length > 0) {
           <div>
-            <h2>Related guides</h2>
+            <h2>{{ i18n.t('commonCasesPage.relatedGuides') }}</h2>
             <ul>
               @for (g of relatedGuides(); track g.slug) {
-                <li><a [routerLink]="'/guides/' + g.slug">{{ g.title }}</a></li>
+                <li><a [routerLink]="localeUrl.localize('/guides/' + g.slug)">{{ g.title }}</a></li>
               }
             </ul>
           </div>

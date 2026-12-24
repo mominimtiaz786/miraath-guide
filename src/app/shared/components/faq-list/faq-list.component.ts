@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
+import { TranslationService } from '../../../i18n/translation.service';
 import { Faq } from '../../../data/site/author.data';
 
 @Component({
@@ -6,7 +7,7 @@ import { Faq } from '../../../data/site/author.data';
   standalone: true,
   template: `
     <section class="faq" [attr.aria-labelledby]="headingId()">
-      <h2 [id]="headingId()">{{ heading() }}</h2>
+      <h2 [id]="headingId()">{{ headingText() }}</h2>
       @for (faq of faqs(); track faq.question) {
         <div class="faq-item">
           <h3>{{ faq.question }}</h3>
@@ -44,7 +45,10 @@ import { Faq } from '../../../data/site/author.data';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class FaqListComponent {
+  private readonly i18n = inject(TranslationService);
   readonly faqs = input.required<readonly Faq[]>();
-  readonly heading = input('Frequently asked questions');
+  /** Defaults to the localized "Frequently asked questions". */
+  readonly heading = input<string>('');
   readonly headingId = input('faq-heading');
+  protected readonly headingText = computed(() => this.heading() || this.i18n.t('common.faqHeading'));
 }

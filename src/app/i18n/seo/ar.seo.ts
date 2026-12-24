@@ -1,3 +1,4 @@
+import { EN_SEO } from './en.seo';
 import { SeoDictionary } from './seo.types';
 
 export const AR_SEO: SeoDictionary = {
@@ -24,4 +25,9 @@ export const AR_SEO: SeoDictionary = {
   privacy: { title: 'سياسة الخصوصية | Miraath Guide', description: 'اعرف كيف يتعامل Miraath Guide مع بياناتك: لا حسابات ولا رفع لبيانات الحساب.', robots: 'noindex, follow' },
   disclaimer: { title: 'إخلاء المسؤولية | Miraath Guide', description: 'حدود مهمة يجب قراءتها قبل الاعتماد على نتيجة حساب في Miraath Guide.', robots: 'noindex, follow' },
   notFound: { title: 'الصفحة غير موجودة | Miraath Guide', description: 'الصفحة التي تبحث عنها ربما نُقلت أو لم تعد موجودة.', robots: 'noindex, follow' },
+  // Placeholders until translated: scripts/check-translations.mjs fails while these equal English.
+  guides: EN_SEO.guides,
+  guideNotFound: EN_SEO.guideNotFound,
+  sources: EN_SEO.sources,
+  contact: EN_SEO.contact,
 };

@@ -17,9 +17,10 @@ import { RichTextComponent } from '../../../shared/components/rich-text/rich-tex
 import { BreadcrumbsComponent, Crumb } from '../../../shared/components/breadcrumbs/breadcrumbs.component';
 import { QuickAnswerComponent } from '../../../shared/components/quick-answer/quick-answer.component';
 import { StructuredDataService } from '../../../core/seo/structured-data.service';
-import { COMMON_CASE_EXTRAS } from '../../../data/common-cases/common-cases.extras';
+import { COMMON_CASE_EXTRAS_BY_LOCALE } from '../../../data/common-cases/common-cases.extras.locales';
+import { pickLocale } from '../../../data/localized-content';
 import { LessonRepository } from '../../../data/lessons/lesson.repository';
-import { GUIDES } from '../../../data/guides/guides.data';
+import { GuideRepository } from '../../../data/guides/guide.repository';
 import { CONTENT_PUBLISHED_ON, articleSchema, faqSchema } from '../../../data/site/author.data';
 import { getLocaleDefinition } from '../../../i18n/config/locale.config';
 
@@ -37,6 +38,7 @@ export class CommonCaseDetailPageComponent implements OnDestroy {
   private readonly commonCases = inject(CommonCaseRepository);
   private readonly glossary = inject(GlossaryRepository);
   private readonly lessons = inject(LessonRepository);
+  private readonly guides = inject(GuideRepository);
   private readonly structuredData = inject(StructuredDataService);
   protected readonly i18n = inject(TranslationService);
   protected readonly localeUrl = inject(LocaleUrlService);
@@ -55,16 +57,17 @@ export class CommonCaseDetailPageComponent implements OnDestroy {
   ]);
   protected readonly currentPath = computed(() => `/common-cases/${this.slug() ?? ''}`);
 
-  /** The English-only depth (variations, FAQs) is shown on the English page only. */
+  /** The long-form depth (quick answer, variations, FAQs) in the page's locale. */
   protected readonly extras = computed(() => {
     const current = this.case();
-    return current && this.i18n.locale() === 'en' ? (COMMON_CASE_EXTRAS[current.id] ?? null) : null;
+    const locale = this.i18n.locale();
+    return current && locale === 'en' ? (pickLocale(COMMON_CASE_EXTRAS_BY_LOCALE, locale)[current.id] ?? null) : null;
   });
   protected readonly relatedLessons = computed(
     () => this.extras()?.relatedLessons.map((slug) => this.lessons.findBySlug(slug)).filter((l) => l !== null) ?? [],
   );
   protected readonly relatedGuides = computed(
-    () => this.extras()?.relatedGuides.map((slug) => GUIDES.find((g) => g.slug === slug)).filter((g) => g !== undefined) ?? [],
+    () => this.extras()?.relatedGuides.map((slug) => this.guides.findBySlug(slug)).filter((g) => g !== null) ?? [],
   );
 
   /** Each key share applied to the example estate, e.g. 1/8 of 2,400,000 = 300,000. */
@@ -83,12 +86,12 @@ export class CommonCaseDetailPageComponent implements OnDestroy {
   constructor() {
     effect(() => {
       const current = this.case();
-      const englishExtras = this.extras();
+      const extras = this.extras();
       const title = current
-        ? (englishExtras?.metaTitle ?? `${current.title} | Miraath Guide`)
+        ? (extras?.metaTitle ?? `${current.title} | Miraath Guide`)
         : this.i18n.t('commonCasesPage.notFound');
       const description = current
-        ? (englishExtras?.metaDescription ?? current.summary)
+        ? (extras?.metaDescription ?? current.summary)
         : this.i18n.t('commonCasesPage.notFound');
       const path = `/common-cases/${this.slug() ?? ''}`;
       this.seo.update({
@@ -114,8 +117,8 @@ export class CommonCaseDetailPageComponent implements OnDestroy {
           inLanguage: getLocaleDefinition(locale).htmlLang,
         }),
       );
-      const extras = this.extras();
-      if (extras) {
+      // FAQ schema describes the indexed English page only.
+      if (extras && locale === 'en') {
         this.structuredData.set('case-faq', faqSchema(extras.faqs));
       } else {
         this.structuredData.remove('case-faq');

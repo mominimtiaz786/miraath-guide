@@ -1,5 +1,5 @@
 /**
- * English-only long-form content for /methodology. Describes what the engine actually does:
+ * Long-form content for /methodology (English source; translations in methodology-content.<locale>.ts). Describes what the engine actually does:
  * keep it in step with src/app/features/calculator/engine (blocking, fixed shares, Awl, Radd)
  * and with GOLDEN_FIXTURES in golden-fixtures.data.ts.
  */
@@ -72,3 +72,60 @@ export const METHODOLOGY_NOT_COVERED: string[] = [
   'Debts, funeral costs and bequests: deduct them first and enter the net estate',
   'Shia (Jafari) inheritance rules',
 ];
+
+export interface MethodologyContent {
+  formulaHeading: string;
+  formulaIntro: string;
+  formula: string;
+  formulaAfter: string;
+  formulaCaption: string;
+  /** Heir, Qur'anic share, Parts, Final share, PKR amount. */
+  formulaHeaders: string[];
+  formulaRows: typeof METHODOLOGY_FORMULA_EXAMPLE;
+  exactNote: string;
+  positionsHeading: string;
+  positionsIntro: string;
+  positionsCaption: string;
+  /** Situation, Hanafi position applied, Other views. */
+  positionsHeaders: string[];
+  positions: typeof METHODOLOGY_POSITIONS;
+  testsHeading: string;
+  testsIntro: string;
+  testCases: string[];
+  notCoveredHeading: string;
+  notCovered: string[];
+  /** May hold [label](/path) links. */
+  notCoveredAfter: string;
+  /** Shown once the foundations lesson is released. */
+  lessonLink: string;
+}
+
+export const METHODOLOGY_CONTENT_EN: MethodologyContent = {
+  formulaHeading: 'The Islamic inheritance calculation formula',
+  formulaIntro:
+    "Every heir's share is a fraction of one base number. The calculator finds the smallest number that all the fixed shares divide into (2, 3, 4, 6, 8, 12 or 24), gives each heir their parts of it, and then works out:",
+  formula: "heir's amount = heir's parts ÷ base number × net estate",
+  formulaAfter:
+    "If the parts add up to less than the base, the residuary heir takes the rest. If they add up to more, the base is raised to the total (Awl). Take a woman who leaves her husband, her mother and two full sisters, and a net estate of PKR 2,400,000. Their Qur'anic shares are 1/2, 1/6 and 2/3, so the base is 6 and the parts are 3, 1 and 4. They add up to 8, so the base becomes 8:",
+  formulaCaption: 'Awl in practice: base 6 raised to 8',
+  formulaHeaders: ['Heir', "Qur'anic share", 'Parts', 'Final share', 'PKR 2,400,000'],
+  formulaRows: METHODOLOGY_FORMULA_EXAMPLE,
+  exactNote:
+    'The calculator works in exact fractions throughout and only rounds the percentages and amounts it shows you, so the shares always add up to the whole estate.',
+  positionsHeading: 'Hanafi inheritance rules where the schools differ',
+  positionsIntro:
+    'Most cases give the same result in all four Sunni schools. Where they differ, the calculator applies the Hanafi position below, which is the school most Muslims in Pakistan, India and Bangladesh follow.',
+  positionsCaption: 'Positions applied by the calculator',
+  positionsHeaders: ['Situation', 'Hanafi position applied', 'Other views'],
+  positions: METHODOLOGY_POSITIONS,
+  testsHeading: 'Tested against 20 classical cases',
+  testsIntro:
+    'Every change to the calculator is checked automatically against these cases. Each one has known, exact shares taken from classical worked examples and confirmed by an independent reference implementation of the rules. They have not yet been signed off by a named scholar; that review is planned.',
+  testCases: METHODOLOGY_TEST_CASES,
+  notCoveredHeading: 'What the calculator does not handle',
+  notCovered: METHODOLOGY_NOT_COVERED,
+  notCoveredAfter:
+    "For any of these, use the calculator to understand the main shares, then take the full facts to a qualified scholar. The [sources page](/sources) lists the Qur'anic verses, hadith and fiqh references behind each rule.",
+  lessonLink:
+    'For a plain-language walk through the same rules, from the conditions for inheriting to the impediments that exclude an heir, read the lesson on the [rules of inheritance in Islam](/learn/foundations-of-inheritance).',
+};

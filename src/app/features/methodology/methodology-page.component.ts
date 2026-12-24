@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
 import { PageHeroComponent } from '../../shared/components/page-hero/page-hero.component';
 import { SectionHeadingComponent } from '../../shared/components/section-heading/section-heading.component';
 import { ProcessStepComponent } from '../../shared/components/process-step/process-step.component';
@@ -10,12 +10,9 @@ import { LocaleUrlService } from '../../i18n/locale-url.service';
 import { TranslationService } from '../../i18n/translation.service';
 import { RouterLink } from '@angular/router';
 import { isPathReleased } from '../../data/release/release';
-import {
-  METHODOLOGY_FORMULA_EXAMPLE,
-  METHODOLOGY_NOT_COVERED,
-  METHODOLOGY_POSITIONS,
-  METHODOLOGY_TEST_CASES,
-} from '../../data/site/methodology-content';
+import { METHODOLOGY_CONTENT } from '../../data/site/methodology-content.locales';
+import { pickLocale } from '../../data/localized-content';
+import { RichTextComponent } from '../../shared/components/rich-text/rich-text.component';
 
 @Component({
   selector: 'app-methodology-page',
@@ -28,6 +25,7 @@ import {
     PrimaryButtonComponent,
     AppIconComponent,
     RouterLink,
+    RichTextComponent,
   ],
   templateUrl: './methodology-page.component.html',
   styleUrl: './methodology-page.component.css',
@@ -44,8 +42,5 @@ export class MethodologyPageComponent {
 
   /** The formula, positions and test cases are written in English only, like the homepage overview. */
   protected readonly isEnglish = () => this.i18n.locale() === 'en';
-  protected readonly formulaExample = METHODOLOGY_FORMULA_EXAMPLE;
-  protected readonly positions = METHODOLOGY_POSITIONS;
-  protected readonly testCases = METHODOLOGY_TEST_CASES;
-  protected readonly notCovered = METHODOLOGY_NOT_COVERED;
+  protected readonly content = computed(() => pickLocale(METHODOLOGY_CONTENT, this.i18n.locale()));
 }

@@ -14,6 +14,10 @@ export type SeoKey =
   | 'inheritanceGuide'
   | 'privacy'
   | 'disclaimer'
-  | 'notFound';
+  | 'notFound'
+  | 'guides'
+  | 'guideNotFound'
+  | 'sources'
+  | 'contact';
 
 export type SeoDictionary = Record<SeoKey, Omit<SeoData, 'canonicalPath'>>;

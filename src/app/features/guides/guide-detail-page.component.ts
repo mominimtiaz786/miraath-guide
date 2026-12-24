@@ -10,11 +10,12 @@ import { BreadcrumbsComponent, Crumb } from '../../shared/components/breadcrumbs
 import { QuickAnswerComponent } from '../../shared/components/quick-answer/quick-answer.component';
 import { SeoService } from '../../core/seo/seo.service';
 import { StructuredDataService } from '../../core/seo/structured-data.service';
-import { findGuide } from '../../data/guides/guide.repository';
+import { GuideRepository } from '../../data/guides/guide.repository';
 import { CommonCaseRepository } from '../../data/common-cases/common-case.repository';
 import { LessonRepository } from '../../data/lessons/lesson.repository';
 import { CONTENT_PUBLISHED_ON, articleSchema, faqSchema } from '../../data/site/author.data';
 import { LocaleUrlService } from '../../i18n/locale-url.service';
+import { TranslationService } from '../../i18n/translation.service';
 
 @Component({
   selector: 'app-guide-detail-page',
@@ -30,14 +31,16 @@ export class GuideDetailPageComponent implements OnDestroy {
   private readonly structuredData = inject(StructuredDataService);
   private readonly cases = inject(CommonCaseRepository);
   private readonly lessons = inject(LessonRepository);
+  private readonly guides = inject(GuideRepository);
+  protected readonly i18n = inject(TranslationService);
   protected readonly localeUrl = inject(LocaleUrlService);
 
   private readonly slug = toSignal(this.route.paramMap.pipe(map((params) => params.get('slug'))), { initialValue: null });
 
-  protected readonly guide = computed(() => findGuide(this.slug()));
+  protected readonly guide = computed(() => this.guides.findBySlug(this.slug()));
   protected readonly crumbs = computed<Crumb[]>(() => [
-    { label: 'Home', path: '/' },
-    { label: 'Inheritance guides', path: '/guides' },
+    { label: this.i18n.t('nav.home'), path: '/' },
+    { label: this.i18n.t('guidesPage.breadcrumb'), path: '/guides' },
     { label: this.guide()?.title ?? '' },
   ]);
   protected readonly currentPath = computed(() => `/guides/${this.slug() ?? ''}`);
@@ -53,13 +56,7 @@ export class GuideDetailPageComponent implements OnDestroy {
       const guide = this.guide();
       const path = `/guides/${this.slug() ?? ''}`;
       if (!guide) {
-        this.seo.update({
-          title: 'Guide Not Found | Miraath Guide',
-          description: "This guide couldn't be found. Browse the Islamic inheritance guides on Miraath Guide.",
-          canonicalPath: path,
-          robots: 'noindex, follow',
-          englishOnly: true,
-        });
+        this.seo.apply({ seoKey: 'guideNotFound', canonicalPath: path, data: { englishOnly: true } });
         this.structuredData.remove('guide-article');
         this.structuredData.remove('guide-faq');
         return;
@@ -72,6 +69,12 @@ export class GuideDetailPageComponent implements OnDestroy {
         ogImage: '/favicon.png',
         englishOnly: true,
       });
+      // Article and FAQ schema describe the indexed English page only.
+      if (this.i18n.locale() !== 'en') {
+        this.structuredData.remove('guide-article');
+        this.structuredData.remove('guide-faq');
+        return;
+      }
       this.structuredData.set(
         'guide-article',
         articleSchema({

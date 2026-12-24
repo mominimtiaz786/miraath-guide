@@ -1,5 +1,6 @@
 /**
- * English-only long-form content for the starter kit page (/inheritance-guide).
+ * Long-form content for the starter kit page (/inheritance-guide). English is the source;
+ * translations live in starter-kit-content.<locale>.ts. The PDF itself is English only.
  * Page numbers and example titles follow the PDF, version 1.0 (2 November 2026). Update both together.
  */
 
@@ -33,3 +34,43 @@ export const STARTER_KIT_EXAMPLES: { title: string; point: string; caseSlug?: st
   { title: 'When something is left over', point: 'How Radd returns the remainder to blood relatives.', caseSlug: 'radd-example', caseLabel: 'Radd worked example' },
   { title: 'A co-owned family house', point: "Why the shares apply only to the deceased's part of the house." },
 ];
+
+export interface StarterKitContent {
+  contentsHeading: string;
+  contentsIntro: string;
+  contentsCaption: string;
+  /** Part, Pages, What it covers. */
+  contentsHeaders: string[];
+  contents: typeof STARTER_KIT_CONTENTS;
+  stagesHeading: string;
+  stagesIntro: string;
+  stages: typeof STARTER_KIT_STAGES;
+  stagesAfter: string;
+  examplesHeading: string;
+  examplesIntro: string;
+  examples: typeof STARTER_KIT_EXAMPLES;
+  audienceHeading: string;
+  audienceBody: string;
+}
+
+export const STARTER_KIT_CONTENT_EN: StarterKitContent = {
+  contentsHeading: "What's inside the Islamic inheritance guide PDF",
+  contentsIntro:
+    "The guide is a 36-page A4 workbook in plain English. Read pages 3 to 5 first, fill in the case snapshot on page 26, then go straight to the part that matches your situation. You don't need to learn every rule before you start gathering the right facts.",
+  contentsCaption: 'Contents of the Family Inheritance Starter Kit',
+  contentsHeaders: ['Part', 'Pages', 'What it covers'],
+  contents: STARTER_KIT_CONTENTS,
+  stagesHeading: 'How to divide inheritance in Islam: the five stages in the guide',
+  stagesIntro:
+    'Shares are worked out only after the estate itself is clear. The guide follows this order, which is the order Hanafi scholars apply to every estate:',
+  stages: STARTER_KIT_STAGES,
+  stagesAfter:
+    'If the debts may be larger than the assets, or the ownership of a property is disputed, the guide tells you to stop and get advice before anything is distributed.',
+  examplesHeading: 'The seven worked examples',
+  examplesIntro:
+    'Each example states the family, the net estate in PKR and every share as a fraction and an amount, so you can check the arithmetic yourself.',
+  examples: STARTER_KIT_EXAMPLES,
+  audienceHeading: 'Who the guide is for',
+  audienceBody:
+    'Families who have just lost someone and need to know what to do first, heirs who want to understand their share before a family discussion, and anyone preparing questions for a scholar or a lawyer. It is especially useful when the estate includes a family house, land, rental income or a business, because pages 20 to 23 explain the options for dividing them fairly.',
+};

@@ -4,6 +4,7 @@ import {
   ElementRef,
   OnDestroy,
   afterNextRender,
+  computed,
   effect,
   inject,
   signal,
@@ -33,7 +34,8 @@ import {
   sanitizeAttribution,
 } from './lead-signup.contract';
 import { LeadSignupService } from './lead-signup.service';
-import { STARTER_KIT_CONTENTS, STARTER_KIT_EXAMPLES, STARTER_KIT_STAGES } from '../../data/site/starter-kit-content';
+import { STARTER_KIT_CONTENT } from '../../data/site/starter-kit-content.locales';
+import { pickLocale } from '../../data/localized-content';
 import { faqSchema } from '../../data/site/author.data';
 import { isPathReleased } from '../../data/release/release';
 
@@ -85,9 +87,7 @@ export class InheritanceGuidePageComponent implements OnDestroy {
 
   /** The contents, stages and examples are written in English only, like the homepage overview. */
   protected readonly isEnglish = () => this.i18n.locale() === 'en';
-  protected readonly contents = STARTER_KIT_CONTENTS;
-  protected readonly stages = STARTER_KIT_STAGES;
-  protected readonly examples = STARTER_KIT_EXAMPLES;
+  protected readonly content = computed(() => pickLocale(STARTER_KIT_CONTENT, this.i18n.locale()));
   protected readonly exampleLetters = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
 
   /** False in prerendered HTML so the form can't natively submit before hydration. */

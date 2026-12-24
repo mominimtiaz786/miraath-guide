@@ -11,30 +11,14 @@
 
 @if (isEnglish()) {
   <section class="hub-intro" aria-labelledby="hub-intro-heading">
-    <h2 id="hub-intro-heading">Islamic inheritance examples for common families</h2>
-    <p>
-      Each case below takes one real family, works out every share as a fraction and an amount, names anyone who is blocked
-      and why, and shows how the answer changes if one relative is added or missing. Pick the case closest to your own family:
-    </p>
+    <h2 id="hub-intro-heading">{{ i18n.t('commonCasesPage.hubIntro.heading') }}</h2>
+    <p>{{ i18n.t('commonCasesPage.hubIntro.body') }}</p>
     <ul>
-      <li>
-        <strong>A father dies:</strong> with a wife, a son and a daughter; with a wife, an only daughter and his brother; or
-        with two or more daughters and his parents.
-      </li>
-      <li><strong>A husband dies with no children:</strong> with his wife and both parents (the Umariyyatayn case).</li>
-      <li>
-        <strong>A wife dies:</strong> with her husband, her mother and two sisters, where the shares exceed the estate (Awl).
-      </li>
-      <li>
-        <strong>No child and no father:</strong> a brother and sister, the mother and sisters, or a sister alongside a
-        daughter.
-      </li>
-      <li><strong>Only a wife and a daughter:</strong> the surplus returned to the daughter (Radd).</li>
+      @for (item of hubIntroItems(); track $index) {
+        <li><strong>{{ item[0] }}</strong> {{ item[1] }}</li>
+      }
     </ul>
-    <p>
-      If no case matches exactly, the <a [routerLink]="localeUrl.localize('/')">Islamic inheritance calculator</a> works
-      out any combination of relatives in the same way.
-    </p>
+    <p><app-rich-text [inline]="true" [body]="i18n.t('commonCasesPage.hubIntro.after')" /></p>
   </section>
 }
 

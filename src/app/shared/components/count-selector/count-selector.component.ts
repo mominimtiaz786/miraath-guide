@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component, input, output } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject, input, output } from '@angular/core';
+import { TranslationService } from '../../../i18n/translation.service';
 import { AppIconComponent } from '../../icons/app-icon.component';
 
 @Component({
@@ -12,7 +13,7 @@ import { AppIconComponent } from '../../icons/app-icon.component';
         class="step-btn"
         (click)="decrement()"
         [disabled]="value() <= min()"
-        aria-label="Decrease count"
+        [attr.aria-label]="i18n.t('common.decreaseCount')"
       >
         <app-icon name="Minus" [size]="18" />
       </button>
@@ -22,7 +23,7 @@ import { AppIconComponent } from '../../icons/app-icon.component';
         class="step-btn"
         (click)="increment()"
         [disabled]="value() >= max()"
-        aria-label="Increase count"
+        [attr.aria-label]="i18n.t('common.increaseCount')"
       >
         <app-icon name="Plus" [size]="18" />
       </button>
@@ -71,6 +72,7 @@ import { AppIconComponent } from '../../icons/app-icon.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class CountSelectorComponent {
+  protected readonly i18n = inject(TranslationService);
   readonly value = input.required<number>();
   readonly min = input<number>(0);
   readonly max = input<number>(20);

@@ -24,23 +24,38 @@ const LINK_PATTERN = /\[([^\]]+)\]\(([^)\s]+)\)/g;
   // Whitespace-only text nodes are dropped at compile time; every visible
   // string is an interpolation, so the formatting below adds no spaces.
   template: `
+    @if (inline()) {
+      @for (segment of inlineSegments(); track $index) {
+        @if (segment.href && segment.internal) {
+          <a [routerLink]="segment.href" [attr.class]="linkClass() || null">{{ segment.text }}</a>
+        } @else if (segment.href) {
+          <a [href]="segment.href" target="_blank" rel="noopener" [attr.class]="linkClass() || null">{{ segment.text }}</a>
+        } @else {
+          <ng-container>{{ segment.text }}</ng-container>
+        }
+      }
+    } @else {
     @for (paragraph of paragraphs(); track $index) {
       <p>
         @for (segment of paragraph; track $index) {
           @if (segment.href && segment.internal) {
-            <a [routerLink]="segment.href">{{ segment.text }}</a>
+            <a [routerLink]="segment.href" [attr.class]="linkClass() || null">{{ segment.text }}</a>
           } @else if (segment.href) {
-            <a [href]="segment.href" target="_blank" rel="noopener">{{ segment.text }}</a>
+            <a [href]="segment.href" target="_blank" rel="noopener" [attr.class]="linkClass() || null">{{ segment.text }}</a>
           } @else {
             <ng-container>{{ segment.text }}</ng-container>
           }
         }
       </p>
     }
+    }
   `,
   styles: `
     :host {
       display: block;
+    }
+    :host(.inline) {
+      display: inline;
     }
     p {
       margin: 0;
@@ -55,11 +70,18 @@ const LINK_PATTERN = /\[([^\]]+)\]\(([^)\s]+)\)/g;
       font-weight: 600;
     }
   `,
+  host: { '[class.inline]': 'inline()' },
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class RichTextComponent {
   private readonly localeUrl = inject(LocaleUrlService);
   readonly body = input<string>('');
+  /** Renders one run of text with links and no paragraph, inside the parent's own element. */
+  readonly inline = input<boolean>(false);
+  /** Optional class for every link, to match the surrounding page's link style. */
+  readonly linkClass = input<string>('');
+
+  protected readonly inlineSegments = computed(() => this.segments(this.body().replace(/\s+/g, ' ').trim()));
 
   protected readonly paragraphs = computed(() =>
     this.body()

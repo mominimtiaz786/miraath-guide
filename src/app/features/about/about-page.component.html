@@ -67,21 +67,11 @@
 
   @if (isEnglish()) {
     <section>
-      <h2>How Miraath Guide's content is checked</h2>
+      <h2>{{ i18n.t('aboutPage.checkedHeading') }}</h2>
       <ul>
-        <li>
-          Every rule comes from a Qur'anic verse, a hadith or the documented Hanafi position in works such as al-Sirajiyyah.
-          The <a class="text-link-inline" [routerLink]="localeUrl.localize('/sources')">sources page</a> lists each one and
-          what it is used for.
-        </li>
-        <li>
-          The calculator is tested automatically against 20 classical worked cases, including Umariyyatayn, Minbariyya and
-          Mushtaraka, every time it changes. The
-          <a class="text-link-inline" [routerLink]="localeUrl.localize('/methodology')">methodology page</a> lists them,
-          along with the cases it does not handle.
-        </li>
-        <li>Lessons, guides and worked cases cite the verse or hadith behind each share and show the date they were last reviewed.</li>
-        <li>Reported errors are checked against the rule set, and corrections are published on the page they affect.</li>
+        @for (item of checkedItems(); track $index) {
+          <li><app-rich-text [inline]="true" linkClass="text-link-inline" [body]="item" /></li>
+        }
       </ul>
     </section>
   }

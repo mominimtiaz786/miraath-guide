@@ -1,3 +1,4 @@
+import { EN_SEO } from './en.seo';
 import { SeoDictionary } from './seo.types';
 
 export const UR_SEO: SeoDictionary = {
@@ -28,4 +29,9 @@ export const UR_SEO: SeoDictionary = {
   privacy: { title: 'رازداری پالیسی | Miraath Guide', description: 'جانیں کہ Miraath Guide آپ کے ڈیٹا کو کیسے سنبھالتا ہے: حساب آپ کے براؤزر میں رہتا ہے۔', robots: 'noindex, follow' },
   disclaimer: { title: 'دستبرداری | Miraath Guide', description: 'Miraath Guide کے نتیجے پر اعتماد سے پہلے اہم حدود پڑھیں۔', robots: 'noindex, follow' },
   notFound: { title: 'صفحہ نہیں ملا | Miraath Guide', description: 'یہ صفحہ منتقل ہو چکا یا موجود نہیں۔', robots: 'noindex, follow' },
+  // Placeholders until translated: scripts/check-translations.mjs fails while these equal English.
+  guides: EN_SEO.guides,
+  guideNotFound: EN_SEO.guideNotFound,
+  sources: EN_SEO.sources,
+  contact: EN_SEO.contact,
 };

@@ -110,82 +110,56 @@
 }
 
 @if (isEnglish()) {
+  @let o = content().overview;
   <section class="section overview" aria-labelledby="overview-heading">
     <div class="overview-inner">
       <app-author-byline />
-      <h2 id="overview-heading">How inheritance is divided in Islam</h2>
-      <p>
-        Islamic inheritance (Faraid) divides what a Muslim leaves behind according to shares fixed in the Qur'an, in Surah
-        An-Nisa
-        <a href="https://quran.com/4/11-12" target="_blank" rel="noopener">verses 11 and 12</a> and
-        <a href="https://quran.com/4/176" target="_blank" rel="noopener">verse 176</a>, and explained in the Sunnah. Spouses,
-        parents and daughters receive fixed fractions such as 1/8, 1/6 or 1/2. What is left goes to the nearest male
-        relative, usually a son, and each daughter receives half of what each son receives.
-      </p>
+      <h2 id="overview-heading">{{ o.heading }}</h2>
+      <p><app-rich-text [inline]="true" [body]="o.intro" /></p>
 
-      <h3>What is paid before the estate is divided</h3>
+      <h3>{{ o.paidHeading }}</h3>
       <ol>
-        <li>The cost of the funeral and burial, at a moderate level.</li>
-        <li>Every debt, including a wife's unpaid mahr, loans and unpaid bills.</li>
-        <li>
-          Any bequest (wasiyyah) the deceased made, up to one-third of what remains. A bequest to an heir, or anything above
-          one-third, stands only if the other adult heirs agree after the death.
-        </li>
+        @for (step of o.paidSteps; track $index) {
+          <li>{{ step }}</li>
+        }
       </ol>
-      <p>
-        Only the amount left after these three steps is inherited. Enter that net figure in the calculator, or leave it out to
-        see fractions and percentages only.
-      </p>
+      <p>{{ o.paidAfter }}</p>
 
-      <h3>Who receives a fixed share and who takes the rest</h3>
-      <p>
-        Close relatives such as the spouse, parents and daughters receive fixed fractions. What is left goes to the nearest
-        male relative through the father's line, usually a son, with each daughter receiving half of each son's share. Nearer
-        relatives block more distant ones: a son, for example, excludes the deceased's brothers and sisters, and a father
-        excludes the grandfather.
-      </p>
+      <h3>{{ o.sharesHeading }}</h3>
+      <p>{{ o.sharesBody }}</p>
       <div class="table-wrap">
         <table>
-          <caption>The main shares in Islamic inheritance (Hanafi)</caption>
+          <caption>{{ o.shareTableCaption }}</caption>
           <thead>
-            <tr><th scope="col">Heir</th><th scope="col">Share</th><th scope="col">When</th></tr>
+            <tr>
+              @for (header of o.shareTableHeaders; track $index) {
+                <th scope="col">{{ header }}</th>
+              }
+            </tr>
           </thead>
           <tbody>
-            @for (row of shareTable; track row.heir) {
+            @for (row of content().shareTable; track $index) {
               <tr><td>{{ row.heir }}</td><td class="numeric">{{ row.share }}</td><td>{{ row.when }}</td></tr>
             }
           </tbody>
         </table>
       </div>
-      <h3>When the fractions don't add up</h3>
-      <p>
-        Because each share is set independently, they sometimes add up to more than the whole estate. Then every fixed share is
-        reduced in proportion, a rule called
-        @if (released('/learn/awl')) {<a [routerLink]="localeUrl.localize('/learn/awl')">Awl</a>} @else {Awl}. When they add up to
-        less and no residuary heir exists, the surplus is returned to the blood relatives, a rule called
-        @if (released('/learn/radd')) {<a [routerLink]="localeUrl.localize('/learn/radd')">Radd</a>} @else {Radd}. The calculator applies both automatically and shows the
-        working.
-      </p>
-      <h2>Worked example: a husband leaves a wife, a son and a daughter</h2>
-      <p>
-        The wife receives 1/8 because her husband left children. The remaining 7/8 goes to the children, with the son taking
-        two parts for each part the daughter takes. That makes the son's share 7/12 and the daughter's 7/24. The fractions
-        add up to exactly the whole estate.
-      </p>
+      <h3>{{ o.adjustHeading }}</h3>
+      <p><app-rich-text [inline]="true" [body]="o.adjustBody" /></p>
+      <h2>{{ o.exampleHeading }}</h2>
+      <p>{{ o.exampleBody }}</p>
       <div class="table-wrap">
         <table>
-          <caption>Shares of a net estate of PKR 12,000,000 (or £240,000)</caption>
+          <caption>{{ o.exampleCaption }}</caption>
           <thead>
             <tr>
-              <th scope="col">Heir</th>
-              <th scope="col">Share</th>
-              <th scope="col">Percentage</th>
-              <th scope="col">PKR 12,000,000</th>
-              <th scope="col">£240,000</th>
+              @for (header of o.exampleHeaders; track $index) {
+                <th scope="col">{{ header }}</th>
+              }
             </tr>
           </thead>
           <tbody>
-            @for (row of workedExample; track row.heir) {
+            @for (row of content().workedExample; track $index) {
               <tr>
                 <td>{{ row.heir }}</td>
                 <td class="numeric">{{ row.fraction }}</td>
@@ -198,46 +172,27 @@
         </table>
       </div>
       <p>
-        If the husband's mother were also alive, she would take 1/6 and the children would share what is left after the wife
-        and mother.
+        {{ o.exampleAfter }}
         @if (released('/common-cases/wife-son-daughter')) {
-          The
-          <a [routerLink]="localeUrl.localize('/common-cases/wife-son-daughter')">wife, son and daughter case</a> walks through
-          the steps.
+          <app-rich-text [inline]="true" [body]="o.exampleCaseLink" />
         }
       </p>
 
-      <h2>How to use the calculator</h2>
-      <p>
-        Enter the gender of the deceased, then answer yes or no and give counts for the surviving relatives. The questions
-        adapt as you go: if you say the father is alive, you won't be asked about the grandfather or siblings, because he
-        blocks them. Add the net estate value if you want amounts as well as fractions. At the end you see each heir's
-        fraction, percentage and amount, who is blocked and why, and the Qur'anic or hadith basis for every share. You can
-        download the result as a PDF.
-      </p>
+      <h2>{{ o.howToHeading }}</h2>
+      <p>{{ o.howToBody }}</p>
 
-      <h2>What this Sharia inheritance calculator covers</h2>
-      <p>
-        The calculator follows the Hanafi school, which most Muslims in Pakistan, India, Bangladesh, Turkey and Central Asia
-        follow. Most results are the same in all four Sunni schools; they differ in a few cases, such as a grandfather
-        alongside brothers and sisters. Shia (Jafari) rules differ more widely and are not covered. It handles spouses
-        (including up to four wives), children and grandchildren through sons, parents and grandparents, full, paternal and
-        maternal siblings, nephews, uncles and cousins, and applies blocking, Awl and Radd automatically.
-      </p>
-      <h3>Cases to take to a scholar</h3>
-      <p>
-        An unborn child, a missing heir, relatives who died together with no clear order of death, a disputed marriage or
-        divorce, or heirs of a different religion all need a scholar's ruling. Use the calculator to understand the shares,
-        then confirm any real division with a qualified scholar.
-      </p>
+      <h2>{{ o.coversHeading }}</h2>
+      <p>{{ o.coversBody }}</p>
+      <h3>{{ o.scholarHeading }}</h3>
+      <p>{{ o.scholarBody }}</p>
 
-      <h3>Guides to common questions</h3>
+      <h3>{{ o.guidesHeading }}</h3>
       <ul class="guide-links">
-        @for (guide of guides; track guide.slug) {
-          <li><a [routerLink]="'/guides/' + guide.slug">{{ guide.title }}</a></li>
+        @for (guide of guides(); track guide.slug) {
+          <li><a [routerLink]="localeUrl.localize('/guides/' + guide.slug)">{{ guide.title }}</a></li>
         }
       </ul>
-      <app-faq-list [faqs]="homeFaqs" heading="Frequently asked questions" headingId="home-faq" />
+      <app-faq-list [faqs]="content().faqs" headingId="home-faq" />
     </div>
   </section>
 }

@@ -73,34 +73,25 @@
 </section>
 
 @if (isEnglish()) {
+  @let m = content();
   <section class="section method-detail" aria-labelledby="formula-heading">
     <div class="method-detail-inner">
-      <h2 id="formula-heading">The Islamic inheritance calculation formula</h2>
-      <p>
-        Every heir's share is a fraction of one base number. The calculator finds the smallest number that all the fixed
-        shares divide into (2, 3, 4, 6, 8, 12 or 24), gives each heir their parts of it, and then works out:
-      </p>
-      <p class="formula"><strong>heir's amount = heir's parts ÷ base number × net estate</strong></p>
-      <p>
-        If the parts add up to less than the base, the residuary heir takes the rest. If they add up to more, the base is
-        raised to the total (Awl). Take a woman who leaves her husband, her mother and two full sisters, and a net estate of
-        PKR 2,400,000. Their Qur'anic shares are 1/2, 1/6 and 2/3, so the base is 6 and the parts are 3, 1 and 4. They add
-        up to 8, so the base becomes 8:
-      </p>
+      <h2 id="formula-heading">{{ m.formulaHeading }}</h2>
+      <p>{{ m.formulaIntro }}</p>
+      <p class="formula"><strong>{{ m.formula }}</strong></p>
+      <p>{{ m.formulaAfter }}</p>
       <div class="table-wrap">
         <table>
-          <caption>Awl in practice: base 6 raised to 8</caption>
+          <caption>{{ m.formulaCaption }}</caption>
           <thead>
             <tr>
-              <th scope="col">Heir</th>
-              <th scope="col">Qur'anic share</th>
-              <th scope="col">Parts</th>
-              <th scope="col">Final share</th>
-              <th scope="col">PKR 2,400,000</th>
+              @for (header of m.formulaHeaders; track $index) {
+                <th scope="col">{{ header }}</th>
+              }
             </tr>
           </thead>
           <tbody>
-            @for (row of formulaExample; track row.heir) {
+            @for (row of m.formulaRows; track $index) {
               <tr>
                 <td>{{ row.heir }}</td>
                 <td class="numeric">{{ row.quranicShare }}</td>
@@ -112,59 +103,45 @@
           </tbody>
         </table>
       </div>
-      <p>
-        The calculator works in exact fractions throughout and only rounds the percentages and amounts it shows you, so the
-        shares always add up to the whole estate.
-      </p>
+      <p>{{ m.exactNote }}</p>
 
-      <h2>Hanafi inheritance rules where the schools differ</h2>
-      <p>
-        Most cases give the same result in all four Sunni schools. Where they differ, the calculator applies the Hanafi
-        position below, which is the school most Muslims in Pakistan, India and Bangladesh follow.
-      </p>
+      <h2>{{ m.positionsHeading }}</h2>
+      <p>{{ m.positionsIntro }}</p>
       <div class="table-wrap">
         <table>
-          <caption>Positions applied by the calculator</caption>
+          <caption>{{ m.positionsCaption }}</caption>
           <thead>
-            <tr><th scope="col">Situation</th><th scope="col">Hanafi position applied</th><th scope="col">Other views</th></tr>
+            <tr>
+              @for (header of m.positionsHeaders; track $index) {
+                <th scope="col">{{ header }}</th>
+              }
+            </tr>
           </thead>
           <tbody>
-            @for (row of positions; track row.question) {
+            @for (row of m.positions; track $index) {
               <tr><td>{{ row.question }}</td><td>{{ row.applied }}</td><td>{{ row.otherViews }}</td></tr>
             }
           </tbody>
         </table>
       </div>
 
-      <h2>Tested against 20 classical cases</h2>
-      <p>
-        Every change to the calculator is checked automatically against these cases. Each one has known, exact shares taken
-        from classical worked examples and confirmed by an independent reference implementation of the rules. They have not
-        yet been signed off by a named scholar; that review is planned.
-      </p>
+      <h2>{{ m.testsHeading }}</h2>
+      <p>{{ m.testsIntro }}</p>
       <ol class="test-cases">
-        @for (testCase of testCases; track testCase) {
+        @for (testCase of m.testCases; track $index) {
           <li>{{ testCase }}</li>
         }
       </ol>
 
-      <h2>What the calculator does not handle</h2>
+      <h2>{{ m.notCoveredHeading }}</h2>
       <ul class="not-covered">
-        @for (item of notCovered; track item) {
+        @for (item of m.notCovered; track $index) {
           <li>{{ item }}</li>
         }
       </ul>
-      <p>
-        For any of these, use the calculator to understand the main shares, then take the full facts to a qualified scholar.
-        The <a [routerLink]="localeUrl.localize('/sources')">sources page</a> lists the Qur'anic verses, hadith and fiqh
-        references behind each rule.
-      </p>
+      <p><app-rich-text [inline]="true" [body]="m.notCoveredAfter" /></p>
       @if (released('/learn/foundations-of-inheritance')) {
-        <p>
-          For a plain-language walk through the same rules, from the conditions for inheriting to the impediments that
-          exclude an heir, read the lesson on the
-          <a [routerLink]="localeUrl.localize('/learn/foundations-of-inheritance')">rules of inheritance in Islam</a>.
-        </p>
+        <p><app-rich-text [inline]="true" [body]="m.lessonLink" /></p>
       }
     </div>
   </section>

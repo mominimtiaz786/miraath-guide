@@ -11,6 +11,7 @@ import { CommonCaseCategory } from '../../../data/common-cases/common-case.model
 import { CommonCaseRepository } from '../../../data/common-cases/common-case.repository';
 import { LocaleUrlService } from '../../../i18n/locale-url.service';
 import { TranslationService } from '../../../i18n/translation.service';
+import { RichTextComponent } from '../../../shared/components/rich-text/rich-text.component';
 
 interface CategoryTab {
   id: CommonCaseCategory | 'all';
@@ -29,7 +30,7 @@ const TABS: CategoryTab[] = [
 @Component({
   selector: 'app-common-cases-list-page',
   standalone: true,
-  imports: [PageHeroComponent, InfoBannerComponent, CaseCardComponent, IconFeatureCardComponent, PrimaryButtonComponent, AppIconComponent, RouterLink],
+  imports: [PageHeroComponent, InfoBannerComponent, CaseCardComponent, IconFeatureCardComponent, PrimaryButtonComponent, AppIconComponent, RouterLink, RichTextComponent],
   templateUrl: './common-cases-list-page.component.html',
   styleUrl: './common-cases-list-page.component.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -43,6 +44,7 @@ export class CommonCasesListPageComponent {
   protected readonly tabs = TABS;
   protected readonly activeTab = signal<CategoryTab['id']>('all');
   protected readonly allCases = this.caseRepository.cases;
+  protected readonly hubIntroItems = () => this.i18n.value<string[][]>('commonCasesPage.hubIntro.items');
   protected readonly outcomeCards = () => this.i18n.value<string[][]>('commonCasesPage.outcomesCards');
 
   protected readonly visibleCases = computed(() => {

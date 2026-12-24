@@ -1,3 +1,4 @@
+import { EN_SEO } from './en.seo';
 import { SeoDictionary } from './seo.types';
 
 export const HI_SEO: SeoDictionary = {
@@ -24,4 +25,9 @@ export const HI_SEO: SeoDictionary = {
   privacy: { title: 'गोपनीयता नीति | Miraath Guide', description: 'जानें Miraath Guide आपका डेटा कैसे संभालता है: कोई खाता नहीं और गणना ब्राउज़र में रहती है।', robots: 'noindex, follow' },
   disclaimer: { title: 'अस्वीकरण | Miraath Guide', description: 'Miraath Guide के परिणाम पर निर्भर करने से पहले महत्वपूर्ण सीमाएँ पढ़ें।', robots: 'noindex, follow' },
   notFound: { title: 'पृष्ठ नहीं मिला | Miraath Guide', description: 'आप जिस पृष्ठ को खोज रहे हैं वह मौजूद नहीं है।', robots: 'noindex, follow' },
+  // Placeholders until translated: scripts/check-translations.mjs fails while these equal English.
+  guides: EN_SEO.guides,
+  guideNotFound: EN_SEO.guideNotFound,
+  sources: EN_SEO.sources,
+  contact: EN_SEO.contact,
 };

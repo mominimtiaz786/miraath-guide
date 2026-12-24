@@ -19,8 +19,10 @@ import { LessonRepository } from '../../data/lessons/lesson.repository';
 import { LocaleUrlService } from '../../i18n/locale-url.service';
 import { TranslationService } from '../../i18n/translation.service';
 import { FaqListComponent } from '../../shared/components/faq-list/faq-list.component';
-import { GUIDES } from '../../data/guides/guides.data';
-import { HOME_FAQS, HOME_SHARE_TABLE, HOME_WORKED_EXAMPLE } from '../../data/site/home-content';
+import { GuideRepository } from '../../data/guides/guide.repository';
+import { HOME_CONTENT } from '../../data/site/home-content.locales';
+import { pickLocale } from '../../data/localized-content';
+import { RichTextComponent } from '../../shared/components/rich-text/rich-text.component';
 import { AuthorBylineComponent } from '../../shared/components/author-byline/author-byline.component';
 import { ORGANIZATION_ID, faqSchema, organizationSchema } from '../../data/site/author.data';
 import { NISA_4_11_OPENING } from '../../data/sources/quran-text';
@@ -44,6 +46,7 @@ import { isPathReleased } from '../../data/release/release';
     AppIconComponent,
     FaqListComponent,
     AuthorBylineComponent,
+    RichTextComponent,
   ],
   templateUrl: './home-page.component.html',
   styleUrl: './home-page.component.css',
@@ -74,7 +77,7 @@ export class HomePageComponent implements OnDestroy {
       });
       this.structuredData.set('organization', { '@context': 'https://schema.org', ...organizationSchema() });
       if (this.isEnglish()) {
-        this.structuredData.set('home-faq', faqSchema(HOME_FAQS));
+        this.structuredData.set('home-faq', faqSchema(this.content().faqs));
       } else {
         this.structuredData.remove('home-faq');
       }
@@ -104,10 +107,8 @@ export class HomePageComponent implements OnDestroy {
 
   /** The long-form overview and FAQs are written in English only. */
   protected readonly isEnglish = () => this.i18n.locale() === 'en';
-  protected readonly shareTable = HOME_SHARE_TABLE;
-  protected readonly workedExample = HOME_WORKED_EXAMPLE;
-  protected readonly homeFaqs = HOME_FAQS;
-  protected readonly guides = GUIDES;
+  protected readonly content = computed(() => pickLocale(HOME_CONTENT, this.i18n.locale()));
+  protected readonly guides = inject(GuideRepository).guides;
 
   // Matches the "Wife, one son and one daughter" common case exactly (1/8 + 7/12 + 7/24 = 1).
   protected readonly previewChart = computed(() => [

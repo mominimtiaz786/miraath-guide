@@ -1,6 +1,87 @@
 import { Faq } from './author.data';
 
-/** English-only explanatory content shown on the homepage below the calculator introduction. */
+/**
+ * Long-form homepage overview. English is the source; each locale has its own
+ * copy with the same shape in home-content.<locale>.ts (see home-content.locales.ts).
+ * Body strings may hold [label](/path) links, rendered by app-rich-text.
+ */
+export interface HomeOverview {
+  heading: string;
+  intro: string;
+  paidHeading: string;
+  paidSteps: string[];
+  paidAfter: string;
+  sharesHeading: string;
+  sharesBody: string;
+  shareTableCaption: string;
+  /** Heir, Share, When. */
+  shareTableHeaders: string[];
+  adjustHeading: string;
+  adjustBody: string;
+  exampleHeading: string;
+  exampleBody: string;
+  exampleCaption: string;
+  /** Heir, Share, Percentage, PKR amount, GBP amount. */
+  exampleHeaders: string[];
+  exampleAfter: string;
+  /** Shown after exampleAfter once the wife-son-daughter case is released. */
+  exampleCaseLink: string;
+  howToHeading: string;
+  howToBody: string;
+  coversHeading: string;
+  coversBody: string;
+  scholarHeading: string;
+  scholarBody: string;
+  guidesHeading: string;
+}
+
+export interface HomeContent {
+  overview: HomeOverview;
+  shareTable: { heir: string; share: string; when: string }[];
+  workedExample: { heir: string; fraction: string; percent: string; pkr: string; gbp: string }[];
+  faqs: Faq[];
+}
+
+export const HOME_OVERVIEW: HomeOverview = {
+  heading: 'How inheritance is divided in Islam',
+  intro:
+    "Islamic inheritance (Faraid) divides what a Muslim leaves behind according to shares fixed in the Qur'an, in Surah An-Nisa [verses 11 and 12](https://quran.com/4/11-12) and [verse 176](https://quran.com/4/176), and explained in the Sunnah. Spouses, parents and daughters receive fixed fractions such as 1/8, 1/6 or 1/2. What is left goes to the nearest male relative, usually a son, and each daughter receives half of what each son receives.",
+  paidHeading: 'What is paid before the estate is divided',
+  paidSteps: [
+    'The cost of the funeral and burial, at a moderate level.',
+    "Every debt, including a wife's unpaid mahr, loans and unpaid bills.",
+    'Any bequest (wasiyyah) the deceased made, up to one-third of what remains. A bequest to an heir, or anything above one-third, stands only if the other adult heirs agree after the death.',
+  ],
+  paidAfter:
+    'Only the amount left after these three steps is inherited. Enter that net figure in the calculator, or leave it out to see fractions and percentages only.',
+  sharesHeading: 'Who receives a fixed share and who takes the rest',
+  sharesBody:
+    "Close relatives such as the spouse, parents and daughters receive fixed fractions. What is left goes to the nearest male relative through the father's line, usually a son, with each daughter receiving half of each son's share. Nearer relatives block more distant ones: a son, for example, excludes the deceased's brothers and sisters, and a father excludes the grandfather.",
+  shareTableCaption: 'The main shares in Islamic inheritance (Hanafi)',
+  shareTableHeaders: ['Heir', 'Share', 'When'],
+  adjustHeading: "When the fractions don't add up",
+  adjustBody:
+    'Because each share is set independently, they sometimes add up to more than the whole estate. Then every fixed share is reduced in proportion, a rule called [Awl](/learn/awl). When they add up to less and no residuary heir exists, the surplus is returned to the blood relatives, a rule called [Radd](/learn/radd). The calculator applies both automatically and shows the working.',
+  exampleHeading: 'Worked example: a husband leaves a wife, a son and a daughter',
+  exampleBody:
+    "The wife receives 1/8 because her husband left children. The remaining 7/8 goes to the children, with the son taking two parts for each part the daughter takes. That makes the son's share 7/12 and the daughter's 7/24. The fractions add up to exactly the whole estate.",
+  exampleCaption: 'Shares of a net estate of PKR 12,000,000 (or £240,000)',
+  exampleHeaders: ['Heir', 'Share', 'Percentage', 'PKR 12,000,000', '£240,000'],
+  exampleAfter:
+    "If the husband's mother were also alive, she would take 1/6 and the children would share what is left after the wife and mother.",
+  exampleCaseLink: 'The [wife, son and daughter case](/common-cases/wife-son-daughter) walks through the steps.',
+  howToHeading: 'How to use the calculator',
+  howToBody:
+    "Enter the gender of the deceased, then answer yes or no and give counts for the surviving relatives. The questions adapt as you go: if you say the father is alive, you won't be asked about the grandfather or siblings, because he blocks them. Add the net estate value if you want amounts as well as fractions. At the end you see each heir's fraction, percentage and amount, who is blocked and why, and the Qur'anic or hadith basis for every share. You can download the result as a PDF.",
+  coversHeading: 'What this Sharia inheritance calculator covers',
+  coversBody:
+    'The calculator follows the Hanafi school, which most Muslims in Pakistan, India, Bangladesh, Turkey and Central Asia follow. Most results are the same in all four Sunni schools; they differ in a few cases, such as a grandfather alongside brothers and sisters. Shia (Jafari) rules differ more widely and are not covered. It handles spouses (including up to four wives), children and grandchildren through sons, parents and grandparents, full, paternal and maternal siblings, nephews, uncles and cousins, and applies blocking, Awl and Radd automatically.',
+  scholarHeading: 'Cases to take to a scholar',
+  scholarBody:
+    "An unborn child, a missing heir, relatives who died together with no clear order of death, a disputed marriage or divorce, or heirs of a different religion all need a scholar's ruling. Use the calculator to understand the shares, then confirm any real division with a qualified scholar.",
+  guidesHeading: 'Guides to common questions',
+};
+
 export const HOME_SHARE_TABLE: { heir: string; share: string; when: string }[] = [
   { heir: 'Husband', share: '1/2 or 1/4', when: '1/4 if the wife left a child or a son\'s child' },
   { heir: 'Wife (or wives together)', share: '1/4 or 1/8', when: "1/8 if the husband left a child or a son's child; co-wives share one portion" },
@@ -87,3 +168,10 @@ export const HOME_FAQS: Faq[] = [
     answer: 'No. The calculator runs in your browser, needs no account, and does not send your answers to a server.',
   },
 ];
+
+export const HOME_CONTENT_EN: HomeContent = {
+  overview: HOME_OVERVIEW,
+  shareTable: HOME_SHARE_TABLE,
+  workedExample: HOME_WORKED_EXAMPLE,
+  faqs: HOME_FAQS,
+};
