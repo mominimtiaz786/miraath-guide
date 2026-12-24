@@ -22,7 +22,7 @@ export const ALL_GUIDES: Guide[] = [
       {
         heading: "The Qur'anic rule",
         body:
-          "The wife's share is set out in [Surah An-Nisa, verse 12](https://quran.com/4/12): \"And for the wives is one-fourth of what you leave if you have no child. But if you have a child, then for them is one-eighth of what you leave, after any bequest you make or debt.\"\n\nTwo things in the verse decide the whole calculation. First, the only question that matters is whether the husband left a child. Her share does not change because his parents, brothers or sisters are alive. Second, the share is taken from what remains after debts and any valid bequest, not from the gross estate.",
+          "The wife's share is set out in [Surah An-Nisa, verse 12](https://quran.com/4/12): \"And for the wives is one-fourth of what you leave if you have no child. But if you have a child, then for them is one-eighth of what you leave, after any bequest you make or debt.\"\n\nTwo things in the verse decide the whole calculation. First, the only question that matters is whether the husband left a child. Her share does not change because his parents, brothers or sisters are alive. Second, the share is taken from what remains after debts and any valid bequest, not from the gross estate. Both points follow the general [rules of inheritance in Islam](/learn/foundations-of-inheritance): the Qur'an fixes the fraction, and every fraction is taken from the net estate.",
       },
       {
         heading: 'Which children reduce her share to 1/8',
@@ -132,7 +132,7 @@ export const ALL_GUIDES: Guide[] = [
       },
     ],
     relatedCases: ['wife-son-daughter', 'wife-and-both-parents', 'radd-example'],
-    relatedLessons: ['spouses-in-faraid', 'awl', 'radd'],
+    relatedLessons: ['foundations-of-inheritance', 'spouses-in-faraid', 'awl', 'radd'],
   },
   {
     slug: 'daughter-share-in-inheritance',
@@ -147,7 +147,7 @@ export const ALL_GUIDES: Guide[] = [
       {
         heading: "The Qur'anic rule",
         body:
-          "[Surah An-Nisa, verse 11](https://quran.com/4/11) opens the inheritance verses with children: \"Allah instructs you concerning your children: for the male, what is equal to the share of two females. But if there are only daughters, two or more, for them is two-thirds of what is left; and if there is only one, for her is half.\"\n\nThe same rule applies whether the parent who died is the father or the mother, and whether the daughter is married or unmarried.",
+          "[Surah An-Nisa, verse 11](https://quran.com/4/11) opens the inheritance verses with children: \"Allah instructs you concerning your children: for the male, what is equal to the share of two females. But if there are only daughters, two or more, for them is two-thirds of what is left; and if there is only one, for her is half.\"\n\nThe same rule applies whether the parent who died is the father or the mother, and whether the daughter is married or unmarried. Daughters are among the fixed-share heirs the Qur'an names; the lesson on [how fixed shares and the remainder fit together](/learn/foundations-of-inheritance) shows where that places them among the other heirs.",
       },
       {
         heading: "The daughter's share at a glance",
@@ -248,7 +248,7 @@ export const ALL_GUIDES: Guide[] = [
       },
     ],
     relatedCases: ['two-daughters-with-parents', 'wife-daughter-and-brother', 'parents-one-daughter', 'radd-example'],
-    relatedLessons: ['children-and-grandchildren', 'radd', 'hajb'],
+    relatedLessons: ['foundations-of-inheritance', 'children-and-grandchildren', 'radd', 'hajb'],
   },
   {
     slug: 'inheritance-without-children',

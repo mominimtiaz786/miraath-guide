@@ -9,6 +9,7 @@ import { SourceRepository } from '../../data/sources/source.repository';
 import { LocaleUrlService } from '../../i18n/locale-url.service';
 import { TranslationService } from '../../i18n/translation.service';
 import { RouterLink } from '@angular/router';
+import { isPathReleased } from '../../data/release/release';
 import {
   METHODOLOGY_FORMULA_EXAMPLE,
   METHODOLOGY_NOT_COVERED,
@@ -35,6 +36,7 @@ import {
 export class MethodologyPageComponent {
   protected readonly i18n = inject(TranslationService);
   protected readonly localeUrl = inject(LocaleUrlService);
+  protected readonly released = isPathReleased;
   private readonly sourceRepository = inject(SourceRepository);
   protected readonly sources = this.sourceRepository.all;
   protected readonly methodologyChips = () => this.i18n.value<string[]>('methodologyPage.chips');
