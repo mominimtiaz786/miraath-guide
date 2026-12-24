@@ -1,33 +1,118 @@
-import { EN_SEO } from './en.seo';
 import { SeoDictionary } from './seo.types';
 
 export const HI_SEO: SeoDictionary = {
   home: {
-    title: 'इस्लामी विरासत कैलकुलेटर | Miraath Guide',
-    description: 'Ilm al-Faraid के सिद्धांतों के अनुसार पात्र वारिसों के हिस्से निकालें और हनफ़ी नियमों की स्पष्ट व्याख्या पढ़ें।',
-    keywords: ['इस्लामी विरासत कैलकुलेटर', 'शरिया विरासत', 'मुस्लिम विरासत गणना'],
-  },
-  calculator: { title: 'शरिया विरासत कैलकुलेटर - वारिसों के हिस्से निकालें | Miraath Guide', description: 'पात्र वारिसों के हिस्से अनुमानित करें और जानें कि गणना कैसे हुई।' },
-  calculatorWizard: { title: 'विरासत कैलकुलेटर विज़ार्ड | Miraath Guide', description: 'अपने पारिवारिक मामले के लिए निर्देशित प्रश्नों का उत्तर दें।', robots: 'noindex, follow' },
-  calculatorReview: { title: 'अपने उत्तर जाँचें | Miraath Guide', description: 'इस्लामी विरासत हिस्से निकालने से पहले परिवार विवरण देखें।', robots: 'noindex, follow' },
-  calculatorResults: { title: 'आपके विरासत गणना परिणाम | Miraath Guide', description: 'देखें कौन वारिस है, कौन रोका गया है और हिस्से क्या हैं।', robots: 'noindex, follow' },
-  commonCases: { title: 'सामान्य इस्लामी विरासत मामले | Miraath Guide', description: 'पति-पत्नी, माता-पिता, बेटे, बेटियों और अन्य वारिसों से जुड़े सामान्य मामले देखें।' },
-  learn: { title: 'इस्लामी विरासत और Ilm al-Faraid सीखें | Miraath Guide', description: 'कुरआनी हिस्से, पात्र वारिस, Hajb, Awl, Radd और Faraid के सिद्धांत सीखें।' },
-  methodology: { title: 'इस्लामी विरासत गणना पद्धति | Miraath Guide', description: 'Miraath Guide की हनफ़ी कार्यप्रणाली, मान्यताओं और शैक्षिक सीमाओं को समझें।' },
-  about: { title: 'Miraath Guide के बारे में | इस्लामी विरासत कैलकुलेटर', description: 'Faraid को स्पष्ट और शांत ढंग से समझाने वाले शैक्षिक कैलकुलेटर के बारे में जानें।' },
-  glossary: { title: 'Faraid शब्दावली | Miraath Guide', description: 'Hajb, Kalalah, Awl, Radd और इस्लामी विरासत की अन्य प्रमुख अवधारणाएँ।' },
-  inheritanceGuide: {
-    title: 'मुफ़्त पारिवारिक विरासत स्टार्टर किट (अंग्रेज़ी PDF) | Miraath Guide',
+    title: 'इस्लामी विरासत कैलकुलेटर (हनफ़ी) – मुफ़्त, रक़म के साथ',
     description:
-      'Miraath Guide की मुफ़्त पारिवारिक विरासत वर्कबुक डाउनलोड करें: हनफ़ी उदाहरण, संपत्ति चेकलिस्ट और व्यावहारिक वर्कशीट, ताकि आप अगले कदम की तैयारी कर सकें। PDF अंग्रेज़ी में है।',
+      'मुफ़्त इस्लामी विरासत कैलकुलेटर (हनफ़ी फ़राइज़)। जीवित वारिस और तरके की क़ीमत डालें और हर हिस्सा भिन्न, प्रतिशत और रक़म में देखें।',
+    keywords: [
+      'इस्लामी विरासत कैलकुलेटर',
+      'इस्लामी विरासत कैलकुलेटर हनफ़ी',
+      'शरिया विरासत कैलकुलेटर',
+      'मुस्लिम विरासत कैलकुलेटर',
+      'इस्लामी विरासत क़ानून कैलकुलेटर',
+    ],
+    ogDescription: 'इल्म-उल-फ़राइज़ पर आधारित शैक्षिक कैलकुलेटर से इस्लामी विरासत के हिस्से निकालें।',
+    twitterDescription: 'इस्लामी विरासत के हिस्से निकालें और इल्म-उल-फ़राइज़ के उसूल समझें।',
+  },
+  calculator: {
+    title: 'फ़राइज़ कैलकुलेटर – क़दम-ब-क़दम वारिसों के हिस्से | Miraath Guide',
+    description:
+      'Miraath Guide के शरिया विरासत कैलकुलेटर से हक़दार वारिसों के हिस्सों का अनुमान लगाएँ और समझें कि हिसाब कैसे तय हुआ।',
+    keywords: ['शरिया विरासत कैलकुलेटर', 'इस्लामी विरासत क़ानून कैलकुलेटर', 'विरासत इस्लामी कैलकुलेटर'],
+    // The homepage owns "islamic inheritance calculator"; this page is a step into the wizard (decided Dec 22, 2026).
+    robots: 'noindex, follow',
+  },
+  calculatorWizard: {
+    title: 'विरासत कैलकुलेटर – सवालों के ज़रिए | Miraath Guide',
+    description: 'अपने परिवार की स्थिति के लिए इस्लामी विरासत के हिस्से निकालने के लिए क़दम-ब-क़दम सवालों के जवाब दें।',
+    robots: 'noindex, follow',
+  },
+  calculatorReview: {
+    title: 'अपने जवाब जाँचें | Miraath Guide',
+    description: 'इस्लामी विरासत के हिस्से निकालने से पहले अपने भरे हुए पारिवारिक विवरण जाँच लें।',
+    robots: 'noindex, follow',
+  },
+  calculatorResults: {
+    title: 'आपके विरासत हिसाब के नतीजे | Miraath Guide',
+    description: 'देखें कौन वारिस बनता है, कौन वंचित (महरूम) है, और आपके परिवार की स्थिति के लिए निकाले गए सटीक हिस्से।',
+    robots: 'noindex, follow',
+  },
+  commonCases: {
+    title: 'इस्लामी विरासत के उदाहरण: हल किए पारिवारिक मामले | Miraath Guide',
+    description:
+      'आम परिवारों के लिए इस्लामी विरासत के हल किए हुए उदाहरण: पिता, पति या पत्नी की मौत, सिर्फ़ बेटियाँ, कोई संतान नहीं, औल और रद्द, रक़म के साथ।',
+  },
+  learn: {
+    title: 'इस्लामी विरासत और इल्म-उल-फ़राइज़ सीखें | Miraath Guide',
+    description:
+      'इस्लामी विरासत की बुनियाद, क़ुरआनी हिस्से, हक़दार वारिस, हज्ब (रोक) के नियम, औल, रद्द और इल्म-उल-फ़राइज़ के दूसरे उसूल सीखें।',
+  },
+  methodology: {
+    title: 'फ़राइज़ का हिसाब कैसे होता है (हनफ़ी) | Miraath Guide',
+    description:
+      'Miraath Guide कैलकुलेटर के पीछे के हनफ़ी नियम: हज्ब, निर्धारित हिस्से, बाक़ी बचा तरका, औल और रद्द, हिसाब का फ़ॉर्मूला और 20 क्लासिकी जाँच मामले।',
+    keywords: ['फ़राइज़ का हिसाब कैसे होता है', 'हनफ़ी विरासत के नियम', 'हनफ़ी विरासत क़ानून', 'इस्लामी विरासत हिसाब का फ़ॉर्मूला'],
+  },
+  about: {
+    title: 'Miraath Guide के बारे में – कौन बनाता है और कैसे जाँचा जाता है',
+    description:
+      'मुफ़्त हनफ़ी इस्लामी विरासत कैलकुलेटर Miraath Guide को कौन बनाता है, इसके नियम कहाँ से लिए और कैसे परखे जाते हैं, और ग़लती कैसे बताएँ।',
+  },
+  glossary: {
+    title: 'फ़राइज़ की शब्दावली – असबा, असहाब-उल-फ़ुरूज़, हज्ब और भी',
+    description:
+      'इस्लामी विरासत के शब्द आसान भाषा में, अरबी के साथ: फ़राइज़, मीरास, असबा, असहाब-उल-फ़ुरूज़, हज्ब, कलाला, औल, रद्द और 21 और।',
+    keywords: ['फ़राइज़ के शब्द', 'असबा का मतलब', 'असहाब-उल-फ़ुरूज़', 'ज़विल-फ़ुरूज़', 'इस्लाम में मीरास का मतलब', 'इस्लाम में फ़राइज़ क्या है'],
+  },
+  inheritanceGuide: {
+    title: 'इस्लामी विरासत गाइड PDF – मुफ़्त 36 पन्नों की पारिवारिक पुस्तिका',
+    description:
+      'मुफ़्त इस्लामी विरासत गाइड PDF (हनफ़ी): सटीक हिस्सों के साथ 7 हल किए हुए उदाहरण, भरने लायक़ 9 अभ्यास पन्ने और तरके की क़दम-ब-क़दम जाँच-सूची। बिना पंजीकरण।',
+    keywords: [
+      'इस्लामी विरासत गाइड PDF',
+      'इस्लाम में विरासत PDF',
+      'इस्लाम में विरासत कैसे बाँटें PDF',
+      'फ़राइज़ गाइड',
+      'इस्लामी विरासत अभ्यास पुस्तिका',
+    ],
     ogImage: '/images/inheritance-guide/starter-kit-cover.jpg',
   },
-  privacy: { title: 'गोपनीयता नीति | Miraath Guide', description: 'जानें Miraath Guide आपका डेटा कैसे संभालता है: कोई खाता नहीं और गणना ब्राउज़र में रहती है।', robots: 'noindex, follow' },
-  disclaimer: { title: 'अस्वीकरण | Miraath Guide', description: 'Miraath Guide के परिणाम पर निर्भर करने से पहले महत्वपूर्ण सीमाएँ पढ़ें।', robots: 'noindex, follow' },
-  notFound: { title: 'पृष्ठ नहीं मिला | Miraath Guide', description: 'आप जिस पृष्ठ को खोज रहे हैं वह मौजूद नहीं है।', robots: 'noindex, follow' },
-  // Placeholders until translated: scripts/check-translations.mjs fails while these equal English.
-  guides: EN_SEO.guides,
-  guideNotFound: EN_SEO.guideNotFound,
-  sources: EN_SEO.sources,
-  contact: EN_SEO.contact,
+  privacy: {
+    title: 'गोपनीयता नीति | Miraath Guide',
+    description:
+      'पढ़ें कि Miraath Guide आपका डेटा कैसे संभालता है: कोई खाता नहीं, हिसाब का कोई डेटा अपलोड नहीं, और विरासत के आँकड़े आपके ब्राउज़र में ही निकाले जाते हैं।',
+    robots: 'noindex, follow',
+  },
+  disclaimer: {
+    title: 'अस्वीकरण | Miraath Guide',
+    description: 'Miraath Guide के विरासत हिसाब के नतीजे पर भरोसा करने से पहले पढ़ने वाली ज़रूरी सीमाएँ।',
+    robots: 'noindex, follow',
+  },
+  notFound: {
+    title: 'पन्ना नहीं मिला | Miraath Guide',
+    description: 'आप जो पन्ना ढूँढ रहे हैं, वह शायद कहीं और चला गया है या अब मौजूद नहीं है।',
+    robots: 'noindex, follow',
+  },
+  guides: {
+    title: 'औरतों और परिवारों के लिए इस्लामी विरासत गाइड | Miraath Guide',
+    description:
+      'इस्लाम में विरासत पर आसान भाषा में गाइड: पत्नी और बेटी के हिस्से, औरतों के हक़, बिना संतान के विरासत, और हल किए हुए उदाहरण।',
+  },
+  guideNotFound: {
+    title: 'गाइड नहीं मिली | Miraath Guide',
+    description: 'यह गाइड नहीं मिल सकी। Miraath Guide पर इस्लामी विरासत की गाइड देखें।',
+    robots: 'noindex, follow',
+  },
+  sources: {
+    title: 'क़ुरआन में विरासत की आयतें (4:11, 4:12, 4:176) और हदीस',
+    description:
+      'क़ुरआन की विरासत वाली आयतें (अन-निसा 4:11, 4:12, 4:176) अरबी और अनुवाद के साथ, आयत के हिसाब से हिस्सों की तालिका, और फ़राइज़ की बुनियादी हदीस।',
+  },
+  contact: {
+    title: 'Miraath Guide से संपर्क करें',
+    description:
+      'हिसाब की ग़लती बताने, किसी पाठ के बारे में पूछने या आलिम के तौर पर समीक्षा की पेशकश के लिए ईमेल या इंस्टाग्राम पर Miraath Guide से संपर्क करें।',
+    robots: 'noindex, follow',
+  },
 };

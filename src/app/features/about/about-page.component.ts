@@ -22,8 +22,6 @@ export class AboutPageComponent implements OnDestroy {
   protected readonly localeUrl = inject(LocaleUrlService);
   private readonly structuredData = inject(StructuredDataService);
   protected readonly author = AUTHOR;
-  /** The "how content is checked" section is written in English only, like the homepage overview. */
-  protected readonly isEnglish = () => this.i18n.locale() === 'en';
   protected readonly checkedItems = () => this.i18n.value<string[]>('aboutPage.checkedItems');
 
   constructor() {

@@ -11,17 +11,17 @@
   <section id="author" class="author-section">
     <h2>{{ i18n.t('aboutPage.authorHeading') }}</h2>
     <div class="author-card">
-      <img [src]="author.avatar" [alt]="author.name" width="96" height="96" loading="lazy" decoding="async" />
+      <img [src]="author.avatar" [alt]="i18n.t('byline.authorName')" width="96" height="96" loading="lazy" decoding="async" />
       <div>
-        <p class="author-name">{{ author.name }}</p>
-        <p class="author-role">{{ author.role }}</p>
+        <p class="author-name">{{ i18n.t('byline.authorName') }}</p>
+        <p class="author-role">{{ i18n.t('byline.authorRole') }}</p>
       </div>
     </div>
     <p>{{ i18n.t('aboutPage.authorBody') }}</p>
     <p>{{ i18n.t('aboutPage.authorVideos') }}</p>
     <ul class="link-list">
       @for (social of author.socials; track social.url) {
-        <li><a class="text-link-inline" [href]="social.url" target="_blank" rel="noopener me">{{ social.label }}: {{ social.handle }}</a></li>
+        <li><a class="text-link-inline" [href]="social.url" target="_blank" rel="noopener me">{{ i18n.t('socialLabels.' + social.label) }}: {{ social.handle }}</a></li>
       }
       <li>{{ i18n.t('aboutPage.emailLabel') }}: <a class="text-link-inline" [href]="'mailto:' + author.email">{{ author.email }}</a></li>
     </ul>
@@ -65,16 +65,14 @@
     </p>
   </section>
 
-  @if (isEnglish()) {
-    <section>
-      <h2>{{ i18n.t('aboutPage.checkedHeading') }}</h2>
-      <ul>
-        @for (item of checkedItems(); track $index) {
-          <li><app-rich-text [inline]="true" linkClass="text-link-inline" [body]="item" /></li>
-        }
-      </ul>
-    </section>
-  }
+  <section>
+    <h2>{{ i18n.t('aboutPage.checkedHeading') }}</h2>
+    <ul>
+      @for (item of checkedItems(); track $index) {
+        <li><app-rich-text [inline]="true" linkClass="text-link-inline" [body]="item" /></li>
+      }
+    </ul>
+  </section>
 
   <app-info-banner icon="GraduationCap" tone="gold">
     <p>

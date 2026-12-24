@@ -39,8 +39,6 @@ export class CommonCasesListPageComponent {
   private readonly caseRepository = inject(CommonCaseRepository);
   protected readonly i18n = inject(TranslationService);
   protected readonly localeUrl = inject(LocaleUrlService);
-  /** The intro is written in English only, like the homepage overview. */
-  protected readonly isEnglish = () => this.i18n.locale() === 'en';
   protected readonly tabs = TABS;
   protected readonly activeTab = signal<CategoryTab['id']>('all');
   protected readonly allCases = this.caseRepository.cases;

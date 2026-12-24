@@ -78,57 +78,55 @@
   </ol>
 </section>
 
-@if (isEnglish()) {
-  @let k = content();
-  <section class="section guide-detail" aria-labelledby="contents-heading">
-    <div class="guide-detail-inner">
-      <h2 id="contents-heading">{{ k.contentsHeading }}</h2>
-      <p>{{ k.contentsIntro }}</p>
-      <div class="table-wrap">
-        <table>
-          <caption>{{ k.contentsCaption }}</caption>
-          <thead>
-            <tr>
-              @for (header of k.contentsHeaders; track $index) {
-                <th scope="col">{{ header }}</th>
-              }
-            </tr>
-          </thead>
-          <tbody>
-            @for (row of k.contents; track $index) {
-              <tr><td>{{ row.part }}</td><td class="numeric">{{ row.pages }}</td><td>{{ row.covers }}</td></tr>
+@let k = content();
+<section class="section guide-detail" aria-labelledby="contents-heading">
+  <div class="guide-detail-inner">
+    <h2 id="contents-heading">{{ k.contentsHeading }}</h2>
+    <p>{{ k.contentsIntro }}</p>
+    <div class="table-wrap">
+      <table>
+        <caption>{{ k.contentsCaption }}</caption>
+        <thead>
+          <tr>
+            @for (header of k.contentsHeaders; track $index) {
+              <th scope="col">{{ header }}</th>
             }
-          </tbody>
-        </table>
-      </div>
-
-      <h2>{{ k.stagesHeading }}</h2>
-      <p>{{ k.stagesIntro }}</p>
-      <ol class="stages">
-        @for (item of k.stages; track $index) {
-          <li><strong>{{ item.stage }}.</strong> {{ item.detail }}</li>
-        }
-      </ol>
-      <p>{{ k.stagesAfter }}</p>
-
-      <h2>{{ k.examplesHeading }}</h2>
-      <p>{{ k.examplesIntro }}</p>
-      <ul class="examples">
-        @for (example of k.examples; track $index; let i = $index) {
-          <li>
-            <strong>{{ exampleLetters[i] }}. {{ example.title }}:</strong> {{ example.point }}
-            @if (example.caseSlug && released('/common-cases/' + example.caseSlug)) {
-              <a [routerLink]="localeUrl.localize('/common-cases/' + example.caseSlug)">{{ example.caseLabel }}</a>
-            }
-          </li>
-        }
-      </ul>
-
-      <h2>{{ k.audienceHeading }}</h2>
-      <p>{{ k.audienceBody }}</p>
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of k.contents; track $index) {
+            <tr><td>{{ row.part }}</td><td class="numeric">{{ row.pages }}</td><td>{{ row.covers }}</td></tr>
+          }
+        </tbody>
+      </table>
     </div>
-  </section>
-}
+
+    <h2>{{ k.stagesHeading }}</h2>
+    <p>{{ k.stagesIntro }}</p>
+    <ol class="stages">
+      @for (item of k.stages; track $index) {
+        <li><strong>{{ item.stage }}.</strong> {{ item.detail }}</li>
+      }
+    </ol>
+    <p>{{ k.stagesAfter }}</p>
+
+    <h2>{{ k.examplesHeading }}</h2>
+    <p>{{ k.examplesIntro }}</p>
+    <ul class="examples">
+      @for (example of k.examples; track $index; let i = $index) {
+        <li>
+          <strong>{{ exampleLetters[i] }}. {{ example.title }}:</strong> {{ example.point }}
+          @if (example.caseSlug && released('/common-cases/' + example.caseSlug)) {
+            <a [routerLink]="localeUrl.localize('/common-cases/' + example.caseSlug)">{{ example.caseLabel }}</a>
+          }
+        </li>
+      }
+    </ul>
+
+    <h2>{{ k.audienceHeading }}</h2>
+    <p>{{ k.audienceBody }}</p>
+  </div>
+</section>
 
 <section class="section signup-section" aria-labelledby="signup-heading">
   <div class="signup-card">

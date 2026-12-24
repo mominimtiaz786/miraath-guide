@@ -13,7 +13,7 @@ export const FR_SOURCE_REFERENCES = localizeSources(SOURCE_REFERENCES, {
     label: 'Coran 4:12',
     translation:
       'À vous la moitié de ce que laissent vos épouses, si elles n’ont pas d’enfant ; si elles ont un enfant, à vous le quart de ce qu’elles laissent, après exécution du legs qu’elles ont fait, ou paiement d’une dette. À elles le quart de ce que vous laissez, si vous n’avez pas d’enfant ; si vous avez un enfant, à elles le huitième de ce que vous laissez, après exécution du legs que vous avez fait, ou paiement d’une dette. Si un homme ou une femme meurt sans père ni enfant (kalalah) et laisse un frère ou une sœur (du côté de la mère), à chacun d’eux le sixième ; s’ils sont plus nombreux, ils se partagent le tiers, après exécution du legs ou paiement d’une dette, sans que personne ne soit lésé. Tel est l’ordre d’Allah, et Allah est Omniscient et Indulgent.',
-    note: 'Base principale des parts du conjoint et de la part fixe des frères et sœurs utérins.',
+    note: 'Base principale des parts des époux et de la part fixe des frères et sœurs utérins.',
   },
   'quran-4-176': {
     label: 'Coran 4:176',
@@ -24,7 +24,7 @@ export const FR_SOURCE_REFERENCES = localizeSources(SOURCE_REFERENCES, {
   'bukhari-6732': {
     label: 'Sahih al-Bukhari 6732',
     translation:
-      'Le Prophète (paix sur lui) a dit : « Donnez les parts d’héritage à ceux qui y ont droit, et ce qui reste revient au parent mâle le plus proche du défunt. »',
+      'Le Prophète (paix et bénédictions sur lui) a dit : « Donnez les parts de l’héritage à ceux qui y ont droit, et ce qui reste doit être donné au parent mâle le plus proche du défunt. »',
     note: 'Base principale de la chaîne des héritiers résiduaires (asabah) et de son ordre.',
   },
 });

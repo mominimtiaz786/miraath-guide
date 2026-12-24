@@ -109,93 +109,91 @@
 </section>
 }
 
-@if (isEnglish()) {
-  @let o = content().overview;
-  <section class="section overview" aria-labelledby="overview-heading">
-    <div class="overview-inner">
-      <app-author-byline />
-      <h2 id="overview-heading">{{ o.heading }}</h2>
-      <p><app-rich-text [inline]="true" [body]="o.intro" /></p>
+@let o = content().overview;
+<section class="section overview" aria-labelledby="overview-heading">
+  <div class="overview-inner">
+    <app-author-byline />
+    <h2 id="overview-heading">{{ o.heading }}</h2>
+    <p><app-rich-text [inline]="true" [body]="o.intro" /></p>
 
-      <h3>{{ o.paidHeading }}</h3>
-      <ol>
-        @for (step of o.paidSteps; track $index) {
-          <li>{{ step }}</li>
-        }
-      </ol>
-      <p>{{ o.paidAfter }}</p>
+    <h3>{{ o.paidHeading }}</h3>
+    <ol>
+      @for (step of o.paidSteps; track $index) {
+        <li>{{ step }}</li>
+      }
+    </ol>
+    <p>{{ o.paidAfter }}</p>
 
-      <h3>{{ o.sharesHeading }}</h3>
-      <p>{{ o.sharesBody }}</p>
-      <div class="table-wrap">
-        <table>
-          <caption>{{ o.shareTableCaption }}</caption>
-          <thead>
-            <tr>
-              @for (header of o.shareTableHeaders; track $index) {
-                <th scope="col">{{ header }}</th>
-              }
-            </tr>
-          </thead>
-          <tbody>
-            @for (row of content().shareTable; track $index) {
-              <tr><td>{{ row.heir }}</td><td class="numeric">{{ row.share }}</td><td>{{ row.when }}</td></tr>
+    <h3>{{ o.sharesHeading }}</h3>
+    <p>{{ o.sharesBody }}</p>
+    <div class="table-wrap">
+      <table>
+        <caption>{{ o.shareTableCaption }}</caption>
+        <thead>
+          <tr>
+            @for (header of o.shareTableHeaders; track $index) {
+              <th scope="col">{{ header }}</th>
             }
-          </tbody>
-        </table>
-      </div>
-      <h3>{{ o.adjustHeading }}</h3>
-      <p><app-rich-text [inline]="true" [body]="o.adjustBody" /></p>
-      <h2>{{ o.exampleHeading }}</h2>
-      <p>{{ o.exampleBody }}</p>
-      <div class="table-wrap">
-        <table>
-          <caption>{{ o.exampleCaption }}</caption>
-          <thead>
-            <tr>
-              @for (header of o.exampleHeaders; track $index) {
-                <th scope="col">{{ header }}</th>
-              }
-            </tr>
-          </thead>
-          <tbody>
-            @for (row of content().workedExample; track $index) {
-              <tr>
-                <td>{{ row.heir }}</td>
-                <td class="numeric">{{ row.fraction }}</td>
-                <td class="numeric">{{ row.percent }}</td>
-                <td class="numeric">{{ row.pkr }}</td>
-                <td class="numeric">{{ row.gbp }}</td>
-              </tr>
-            }
-          </tbody>
-        </table>
-      </div>
-      <p>
-        {{ o.exampleAfter }}
-        @if (released('/common-cases/wife-son-daughter')) {
-          <app-rich-text [inline]="true" [body]="o.exampleCaseLink" />
-        }
-      </p>
-
-      <h2>{{ o.howToHeading }}</h2>
-      <p>{{ o.howToBody }}</p>
-
-      <h2>{{ o.coversHeading }}</h2>
-      <p>{{ o.coversBody }}</p>
-      <h3>{{ o.scholarHeading }}</h3>
-      <p>{{ o.scholarBody }}</p>
-
-      <h3>{{ o.guidesHeading }}</h3>
-      <ul class="guide-links">
-        @for (guide of guides(); track guide.slug) {
-          <li><a [routerLink]="localeUrl.localize('/guides/' + guide.slug)">{{ guide.title }}</a></li>
-        }
-      </ul>
-      <app-faq-list [faqs]="content().faqs" headingId="home-faq" />
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of content().shareTable; track $index) {
+            <tr><td>{{ row.heir }}</td><td class="numeric">{{ row.share }}</td><td>{{ row.when }}</td></tr>
+          }
+        </tbody>
+      </table>
     </div>
-  </section>
-}
+    <h3>{{ o.adjustHeading }}</h3>
+    <p><app-rich-text [inline]="true" [body]="o.adjustBody" /></p>
+    <h2>{{ o.exampleHeading }}</h2>
+    <p>{{ o.exampleBody }}</p>
+    <div class="table-wrap">
+      <table>
+        <caption>{{ o.exampleCaption }}</caption>
+        <thead>
+          <tr>
+            @for (header of o.exampleHeaders; track $index) {
+              <th scope="col">{{ header }}</th>
+            }
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of content().workedExample; track $index) {
+            <tr>
+              <td>{{ row.heir }}</td>
+              <td class="numeric">{{ row.fraction }}</td>
+              <td class="numeric">{{ row.percent }}</td>
+              <td class="numeric">{{ row.pkr }}</td>
+              <td class="numeric">{{ row.gbp }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+    <p>
+      {{ o.exampleAfter }}
+      @if (released('/common-cases/wife-son-daughter')) {
+        <app-rich-text [inline]="true" [body]="o.exampleCaseLink" />
+      }
+    </p>
+
+    <h2>{{ o.howToHeading }}</h2>
+    <p>{{ o.howToBody }}</p>
+
+    <h2>{{ o.coversHeading }}</h2>
+    <p>{{ o.coversBody }}</p>
+    <h3>{{ o.scholarHeading }}</h3>
+    <p>{{ o.scholarBody }}</p>
+
+    <h3>{{ o.guidesHeading }}</h3>
+    <ul class="guide-links">
+      @for (guide of guides(); track guide.slug) {
+        <li><a [routerLink]="localeUrl.localize('/guides/' + guide.slug)">{{ guide.title }}</a></li>
+      }
+    </ul>
+    <app-faq-list [faqs]="content().faqs" headingId="home-faq" />
+  </div>
+</section>
 
 <section class="section trust-strip">
   <app-section-heading [heading]="i18n.t('home.trustHeading')" [centered]="true" />

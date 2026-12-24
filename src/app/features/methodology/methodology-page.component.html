@@ -72,80 +72,78 @@
   </div>
 </section>
 
-@if (isEnglish()) {
-  @let m = content();
-  <section class="section method-detail" aria-labelledby="formula-heading">
-    <div class="method-detail-inner">
-      <h2 id="formula-heading">{{ m.formulaHeading }}</h2>
-      <p>{{ m.formulaIntro }}</p>
-      <p class="formula"><strong>{{ m.formula }}</strong></p>
-      <p>{{ m.formulaAfter }}</p>
-      <div class="table-wrap">
-        <table>
-          <caption>{{ m.formulaCaption }}</caption>
-          <thead>
-            <tr>
-              @for (header of m.formulaHeaders; track $index) {
-                <th scope="col">{{ header }}</th>
-              }
-            </tr>
-          </thead>
-          <tbody>
-            @for (row of m.formulaRows; track $index) {
-              <tr>
-                <td>{{ row.heir }}</td>
-                <td class="numeric">{{ row.quranicShare }}</td>
-                <td class="numeric">{{ row.parts }}</td>
-                <td class="numeric">{{ row.final }}</td>
-                <td class="numeric">{{ row.amount }}</td>
-              </tr>
+@let m = content();
+<section class="section method-detail" aria-labelledby="formula-heading">
+  <div class="method-detail-inner">
+    <h2 id="formula-heading">{{ m.formulaHeading }}</h2>
+    <p>{{ m.formulaIntro }}</p>
+    <p class="formula"><strong>{{ m.formula }}</strong></p>
+    <p>{{ m.formulaAfter }}</p>
+    <div class="table-wrap">
+      <table>
+        <caption>{{ m.formulaCaption }}</caption>
+        <thead>
+          <tr>
+            @for (header of m.formulaHeaders; track $index) {
+              <th scope="col">{{ header }}</th>
             }
-          </tbody>
-        </table>
-      </div>
-      <p>{{ m.exactNote }}</p>
-
-      <h2>{{ m.positionsHeading }}</h2>
-      <p>{{ m.positionsIntro }}</p>
-      <div class="table-wrap">
-        <table>
-          <caption>{{ m.positionsCaption }}</caption>
-          <thead>
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of m.formulaRows; track $index) {
             <tr>
-              @for (header of m.positionsHeaders; track $index) {
-                <th scope="col">{{ header }}</th>
-              }
+              <td>{{ row.heir }}</td>
+              <td class="numeric">{{ row.quranicShare }}</td>
+              <td class="numeric">{{ row.parts }}</td>
+              <td class="numeric">{{ row.final }}</td>
+              <td class="numeric">{{ row.amount }}</td>
             </tr>
-          </thead>
-          <tbody>
-            @for (row of m.positions; track $index) {
-              <tr><td>{{ row.question }}</td><td>{{ row.applied }}</td><td>{{ row.otherViews }}</td></tr>
-            }
-          </tbody>
-        </table>
-      </div>
-
-      <h2>{{ m.testsHeading }}</h2>
-      <p>{{ m.testsIntro }}</p>
-      <ol class="test-cases">
-        @for (testCase of m.testCases; track $index) {
-          <li>{{ testCase }}</li>
-        }
-      </ol>
-
-      <h2>{{ m.notCoveredHeading }}</h2>
-      <ul class="not-covered">
-        @for (item of m.notCovered; track $index) {
-          <li>{{ item }}</li>
-        }
-      </ul>
-      <p><app-rich-text [inline]="true" [body]="m.notCoveredAfter" /></p>
-      @if (released('/learn/foundations-of-inheritance')) {
-        <p><app-rich-text [inline]="true" [body]="m.lessonLink" /></p>
-      }
+          }
+        </tbody>
+      </table>
     </div>
-  </section>
-}
+    <p>{{ m.exactNote }}</p>
+
+    <h2>{{ m.positionsHeading }}</h2>
+    <p>{{ m.positionsIntro }}</p>
+    <div class="table-wrap">
+      <table>
+        <caption>{{ m.positionsCaption }}</caption>
+        <thead>
+          <tr>
+            @for (header of m.positionsHeaders; track $index) {
+              <th scope="col">{{ header }}</th>
+            }
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of m.positions; track $index) {
+            <tr><td>{{ row.question }}</td><td>{{ row.applied }}</td><td>{{ row.otherViews }}</td></tr>
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <h2>{{ m.testsHeading }}</h2>
+    <p>{{ m.testsIntro }}</p>
+    <ol class="test-cases">
+      @for (testCase of m.testCases; track $index) {
+        <li>{{ testCase }}</li>
+      }
+    </ol>
+
+    <h2>{{ m.notCoveredHeading }}</h2>
+    <ul class="not-covered">
+      @for (item of m.notCovered; track $index) {
+        <li>{{ item }}</li>
+      }
+    </ul>
+    <p><app-rich-text [inline]="true" [body]="m.notCoveredAfter" /></p>
+    @if (released('/learn/foundations-of-inheritance')) {
+      <p><app-rich-text [inline]="true" [body]="m.lessonLink" /></p>
+    }
+  </div>
+</section>
 
 <section class="section">
   <app-section-heading [heading]="i18n.t('methodologyPage.includedHeading')" [centered]="true" />

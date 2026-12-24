@@ -61,7 +61,7 @@ export class CommonCaseDetailPageComponent implements OnDestroy {
   protected readonly extras = computed(() => {
     const current = this.case();
     const locale = this.i18n.locale();
-    return current && locale === 'en' ? (pickLocale(COMMON_CASE_EXTRAS_BY_LOCALE, locale)[current.id] ?? null) : null;
+    return current ? (pickLocale(COMMON_CASE_EXTRAS_BY_LOCALE, locale)[current.id] ?? null) : null;
   });
   protected readonly relatedLessons = computed(
     () => this.extras()?.relatedLessons.map((slug) => this.lessons.findBySlug(slug)).filter((l) => l !== null) ?? [],

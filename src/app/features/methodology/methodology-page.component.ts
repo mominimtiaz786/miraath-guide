@@ -40,7 +40,5 @@ export class MethodologyPageComponent {
   protected readonly methodologyChips = () => this.i18n.value<string[]>('methodologyPage.chips');
   protected readonly includedItems = () => this.i18n.value<string[]>('methodologyPage.included');
 
-  /** The formula, positions and test cases are written in English only, like the homepage overview. */
-  protected readonly isEnglish = () => this.i18n.locale() === 'en';
   protected readonly content = computed(() => pickLocale(METHODOLOGY_CONTENT, this.i18n.locale()));
 }

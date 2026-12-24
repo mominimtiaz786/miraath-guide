@@ -11,7 +11,7 @@ import { TranslationService } from '../../../i18n/translation.service';
   template: `
     <p class="byline">
       <img class="avatar" [src]="author.avatar" alt="" width="28" height="28" loading="lazy" decoding="async" />
-      <span>{{ i18n.t('byline.writtenBy') }} <a [routerLink]="localeUrl.localize('/about')" fragment="author">{{ author.name }}</a></span>
+      <span>{{ i18n.t('byline.writtenBy') }} <a [routerLink]="localeUrl.localize('/about')" fragment="author">{{ i18n.t('byline.authorName') }}</a></span>
       <span class="dot" aria-hidden="true">·</span>
       <span>{{ i18n.t('byline.reviewed') }} <time [attr.datetime]="reviewedOn()">{{ reviewedLabel() }}</time></span>
       <span class="dot" aria-hidden="true">·</span>
@@ -55,5 +55,5 @@ export class AuthorBylineComponent {
   protected readonly localeUrl = inject(LocaleUrlService);
   protected readonly author = AUTHOR;
   readonly reviewedOn = input<string>(CONTENT_REVIEWED_ON);
-  protected readonly reviewedLabel = computed(() => formatContentDate(this.reviewedOn()));
+  protected readonly reviewedLabel = computed(() => formatContentDate(this.reviewedOn(), this.i18n.value<string[]>('byline.months')));
 }

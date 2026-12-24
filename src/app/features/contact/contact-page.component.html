@@ -18,7 +18,7 @@
     <ul class="link-list">
       @for (social of author.socials; track social.url) {
         <li>
-          {{ social.label }}:
+          {{ i18n.t('socialLabels.' + social.label) }}:
           <a class="text-link-inline" [href]="social.url" target="_blank" rel="noopener me">{{ social.handle }}</a>
         </li>
       }

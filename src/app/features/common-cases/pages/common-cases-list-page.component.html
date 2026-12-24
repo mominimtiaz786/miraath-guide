@@ -9,18 +9,16 @@
   </app-info-banner>
 </app-page-hero>
 
-@if (isEnglish()) {
-  <section class="hub-intro" aria-labelledby="hub-intro-heading">
-    <h2 id="hub-intro-heading">{{ i18n.t('commonCasesPage.hubIntro.heading') }}</h2>
-    <p>{{ i18n.t('commonCasesPage.hubIntro.body') }}</p>
-    <ul>
-      @for (item of hubIntroItems(); track $index) {
-        <li><strong>{{ item[0] }}</strong> {{ item[1] }}</li>
-      }
-    </ul>
-    <p><app-rich-text [inline]="true" [body]="i18n.t('commonCasesPage.hubIntro.after')" /></p>
-  </section>
-}
+<section class="hub-intro" aria-labelledby="hub-intro-heading">
+  <h2 id="hub-intro-heading">{{ i18n.t('commonCasesPage.hubIntro.heading') }}</h2>
+  <p>{{ i18n.t('commonCasesPage.hubIntro.body') }}</p>
+  <ul>
+    @for (item of hubIntroItems(); track $index) {
+      <li><strong>{{ item[0] }}</strong> {{ item[1] }}</li>
+    }
+  </ul>
+  <p><app-rich-text [inline]="true" [body]="i18n.t('commonCasesPage.hubIntro.after')" /></p>
+</section>
 
 <section class="tabs-section">
   <h2 class="tabs-heading">{{ i18n.t('commonCasesPage.browse') }}</h2>

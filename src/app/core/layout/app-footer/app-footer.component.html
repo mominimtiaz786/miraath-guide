@@ -9,7 +9,7 @@
       <p class="social">
         <span>{{ i18n.t('nav.follow') }}:</span>
         @for (social of author.socials; track social.url) {
-          <a [href]="social.url" target="_blank" rel="noopener me">{{ social.label }}</a>
+          <a [href]="social.url" target="_blank" rel="noopener me">{{ i18n.t('socialLabels.' + social.label) }}</a>
         }
         <a [href]="'mailto:' + author.email">{{ author.email }}</a>
       </p>

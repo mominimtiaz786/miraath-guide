@@ -105,7 +105,7 @@ export class HomePageComponent implements OnDestroy {
     this.structuredData.remove('home-faq');
   }
 
-  /** The long-form overview and FAQs are written in English only. */
+  /** FAQ rich results are for the indexed English page only. */
   protected readonly isEnglish = () => this.i18n.locale() === 'en';
   protected readonly content = computed(() => pickLocale(HOME_CONTENT, this.i18n.locale()));
   protected readonly guides = inject(GuideRepository).guides;

@@ -6,6 +6,7 @@ export const EN_TRANSLATIONS = {
     tagline: 'Understand. Calculate. Share fairly.',
   },
   common: {
+    deceased: 'Deceased',
     skipToContent: 'Skip to main content',
     start: 'Start',
     continue: 'Continue',
@@ -56,6 +57,9 @@ export const EN_TRANSLATIONS = {
     startCalculation: 'Start Calculation',
   },
   byline: {
+    authorRole: 'Founder and author, Miraath Guide',
+    authorName: 'Momin Imtiaz',
+    months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
     writtenBy: 'Written by',
     reviewed: 'Last reviewed',
     method: 'Hanafi method',
@@ -902,5 +906,9 @@ export const EN_TRANSLATIONS = {
     rulingsHeading: 'Personal rulings',
     rulingsBody:
       "Miraath Guide can't issue a fatwa or give legal advice about a specific estate. For a disputed or complex case, please consult a qualified mufti and, where property must be transferred, a lawyer in your country. Read the [disclaimer](/disclaimer) for details.",
+  },
+  socialLabels: {
+    Instagram: 'Instagram',
+    YouTube: 'YouTube',
   },
 } as const satisfies TranslationTree;

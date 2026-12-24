@@ -85,7 +85,7 @@ export class InheritanceGuidePageComponent implements OnDestroy {
   protected readonly steps = () => this.i18n.value<string[][]>('inheritanceGuide.steps');
   protected readonly faqs = () => this.i18n.value<string[][]>('inheritanceGuide.faq');
 
-  /** The contents, stages and examples are written in English only, like the homepage overview. */
+  /** FAQ rich results are for the indexed English page only. */
   protected readonly isEnglish = () => this.i18n.locale() === 'en';
   protected readonly content = computed(() => pickLocale(STARTER_KIT_CONTENT, this.i18n.locale()));
   protected readonly exampleLetters = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];

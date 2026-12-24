@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
+import { TranslationService } from '../../../i18n/translation.service';
 import { AppIconComponent } from '../../icons/app-icon.component';
 import { AppIconName } from '../../icons/icon-registry';
 
@@ -23,7 +24,10 @@ export interface FamilyTreeMiniHeir {
 })
 export class FamilyTreeMiniComponent {
   readonly heirs = input.required<FamilyTreeMiniHeir[]>();
-  readonly rootLabel = input<string>('Deceased');
+  private readonly i18n = inject(TranslationService);
+  /** Defaults to the localized "Deceased". */
+  readonly rootLabel = input<string>('');
+  protected readonly rootText = computed(() => this.rootLabel() || this.i18n.t('common.deceased'));
 
   protected readonly ariaLabel = computed(() => {
     const labels = this.heirs()

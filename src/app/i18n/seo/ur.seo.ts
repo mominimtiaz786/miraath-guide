@@ -1,37 +1,117 @@
-import { EN_SEO } from './en.seo';
 import { SeoDictionary } from './seo.types';
 
 export const UR_SEO: SeoDictionary = {
   home: {
-    title: 'اسلامی وراثت کیلکولیٹر | Miraath Guide',
-    description: 'علم الفرائض کے اصولوں کے مطابق اہل ورثاء کے شرعی حصے حساب کریں اور واضح حنفی وضاحت پڑھیں۔',
-    keywords: ['اسلامی وراثت کیلکولیٹر', 'وراثت کی تقسیم', 'شرعی وراثت', 'وراثت کی تقسیم کا کیلکولیٹر'],
+    title: 'اسلامی وراثت کیلکولیٹر (حنفی) – مفت، رقوم کے ساتھ',
+    description:
+      'مفت اسلامی وراثت کیلکولیٹر (حنفی فرائض)۔ زندہ ورثاء اور ترکے کی مالیت درج کریں اور ہر حصہ کسر، فیصد اور رقم کی صورت میں دیکھیں۔',
+    keywords: [
+      'اسلامی وراثت کیلکولیٹر',
+      'اسلامی وراثت کیلکولیٹر حنفی',
+      'شرعی وراثت کیلکولیٹر',
+      'مسلم وراثت کیلکولیٹر',
+      'اسلامی قانون وراثت کیلکولیٹر',
+    ],
+    ogDescription: 'علم الفرائض پر مبنی ایک تعلیمی کیلکولیٹر سے اسلامی وراثت کے حصے معلوم کریں۔',
+    twitterDescription: 'اسلامی وراثت کے حصے معلوم کریں اور علم الفرائض کے اصول سمجھیں۔',
   },
   calculator: {
-    title: 'شرعی وراثت کیلکولیٹر - ورثاء کے حصے حساب کریں | Miraath Guide',
-    description: 'Miraath Guide سے اہل ورثاء کے حصے معلوم کریں اور سمجھیں کہ ہر حصہ کس قاعدے سے نکلا۔',
-    keywords: ['شرعی وراثت کیلکولیٹر', 'اسلامی میراث', 'ورثاء کے حصے'],
-  },
-  calculatorWizard: { title: 'وراثت کیلکولیٹر وزرڈ | Miraath Guide', description: 'اپنے خاندان کی صورت کے لیے رہنمائی والے سوالات کا جواب دیں۔', robots: 'noindex, follow' },
-  calculatorReview: { title: 'جوابات کا جائزہ | Miraath Guide', description: 'حصے نکالنے سے پہلے خاندانی معلومات چیک کریں۔', robots: 'noindex, follow' },
-  calculatorResults: { title: 'وراثت کے نتائج | Miraath Guide', description: 'دیکھیں کون وارث ہے، کون محروم ہے، اور حصے کیا ہیں۔', robots: 'noindex, follow' },
-  commonCases: { title: 'اسلامی وراثت کی عام مثالیں | Miraath Guide', description: 'بیوی، والدین، اولاد، بہن بھائی اور دیگر ورثاء کی عام صورتیں دیکھیں۔' },
-  learn: { title: 'اسلامی وراثت اور علم الفرائض سیکھیں | Miraath Guide', description: 'قرآنی حصے، اہل ورثاء، حجب، عول، رد اور فرائض کے بنیادی اصول سیکھیں۔' },
-  methodology: { title: 'اسلامی وراثت کے حساب کا طریقہ | Miraath Guide', description: 'Miraath Guide کے حنفی قواعد، مفروضات اور تعلیمی حدود کا جائزہ لیں۔' },
-  about: { title: 'Miraath Guide کا تعارف | اسلامی وراثت کیلکولیٹر', description: 'فرائض کو واضح اور آسان بنانے والے تعلیمی اسلامی وراثت کیلکولیٹر کے بارے میں جانیں۔' },
-  glossary: { title: 'فرائض کی اصطلاحات | Miraath Guide', description: 'حجب، کلالہ، عول، رد اور دیگر اسلامی وراثت کی اصطلاحات کی لغت۔' },
-  inheritanceGuide: {
-    title: 'مفت خاندانی وراثت اسٹارٹر کٹ (انگریزی PDF) | Miraath Guide',
+    title: 'فرائض کیلکولیٹر – ورثاء کے حصے مرحلہ وار | Miraath Guide',
     description:
-      'Miraath Guide کی مفت خاندانی وراثت ورک بک ڈاؤن لوڈ کریں: حنفی مثالیں، ترکہ کی چیک لسٹ اور عملی ورک شیٹس تاکہ آپ اگلے قدم کی تیاری کر سکیں۔ PDF انگریزی میں ہے۔',
+      'Miraath Guide کے شرعی وراثت کیلکولیٹر سے اہل ورثاء کے حصوں کا اندازہ لگائیں اور سمجھیں کہ حساب کس طرح طے ہوا۔',
+    keywords: ['شرعی وراثت کیلکولیٹر', 'اسلامی قانون وراثت کیلکولیٹر', 'اسلامی وراثت کیلکولیٹر'],
+    robots: 'noindex, follow',
+  },
+  calculatorWizard: {
+    title: 'وراثت کیلکولیٹر وزرڈ | Miraath Guide',
+    description: 'رہنمائی والے سوالات کے جواب دے کر اپنے خاندان کی صورتِ حال کے مطابق اسلامی وراثت کے حصے معلوم کریں۔',
+    robots: 'noindex, follow',
+  },
+  calculatorReview: {
+    title: 'اپنے جوابات کا جائزہ لیں | Miraath Guide',
+    description: 'اسلامی وراثت کے حصوں کا حساب کرنے سے پہلے اپنی درج کردہ خاندانی تفصیلات کا جائزہ لیں۔',
+    robots: 'noindex, follow',
+  },
+  calculatorResults: {
+    title: 'آپ کے وراثتی حساب کے نتائج | Miraath Guide',
+    description: 'دیکھیں کون وارث بنتا ہے، کون محروم ہے، اور آپ کے خاندان کی صورتِ حال کے لیے نکالے گئے درست حصے کیا ہیں۔',
+    robots: 'noindex, follow',
+  },
+  commonCases: {
+    title: 'اسلامی وراثت کی مثالیں: خاندانوں کے حل شدہ مسائل | Miraath Guide',
+    description:
+      'عام خاندانوں کے لیے اسلامی وراثت کی حل شدہ مثالیں: والد، شوہر یا بیوی کا انتقال، صرف بیٹیاں، اولاد نہ ہو، عول اور رد، رقوم کے ساتھ۔',
+  },
+  learn: {
+    title: 'اسلامی وراثت اور علم الفرائض سیکھیں | Miraath Guide',
+    description:
+      'اسلامی وراثت کی بنیادیں، قرآنی حصے، اہل ورثاء، حجب کے قواعد، عول، رد اور علم الفرائض کے دیگر اصول سیکھیں۔',
+  },
+  methodology: {
+    title: 'فرائض کا حساب کیسے ہوتا ہے (حنفی) | Miraath Guide',
+    description:
+      'Miraath Guide کیلکولیٹر کے پیچھے حنفی قواعد: حجب، مقررہ حصے، باقی ماندہ ترکہ، عول اور رد، حساب کا فارمولا اور 20 کلاسیکی آزمائشی مسائل۔',
+    keywords: ['فرائض کا حساب کیسے ہوتا ہے', 'حنفی وراثت کے قواعد', 'حنفی قانون وراثت', 'اسلامی وراثت کے حساب کا فارمولا'],
+  },
+  about: {
+    title: 'Miraath Guide کا تعارف – کون بناتا ہے اور کیسے جانچا جاتا ہے',
+    description:
+      'مفت حنفی اسلامی وراثت کیلکولیٹر Miraath Guide کون بناتا ہے، اس کے قواعد کہاں سے لیے اور کیسے جانچے جاتے ہیں، اور غلطی کی اطلاع کیسے دیں۔',
+  },
+  glossary: {
+    title: 'فرائض کی اصطلاحات کی لغت – عصبہ، اصحاب الفروض، حجب اور مزید',
+    description:
+      'اسلامی وراثت کی اصطلاحات آسان زبان میں، عربی کے ساتھ: فرائض، میراث، عصبہ، اصحاب الفروض، حجب، کلالہ، عول، رد اور 21 مزید۔',
+    keywords: ['فرائض کی اصطلاحات', 'عصبہ کا مطلب', 'اصحاب الفروض', 'ذوی الفروض', 'اسلام میں میراث کا مطلب', 'اسلام میں فرائض کیا ہے'],
+  },
+  inheritanceGuide: {
+    title: 'اسلامی وراثت گائیڈ PDF – 36 صفحات کی مفت خاندانی ورک بک',
+    description:
+      'مفت اسلامی وراثت گائیڈ PDF (حنفی): درست حصوں کے ساتھ 7 حل شدہ مثالیں، 9 قابلِ پُر ورک شیٹس اور ترکے کی مرحلہ وار چیک لسٹ۔ سائن اپ کے بغیر۔',
+    keywords: [
+      'اسلامی وراثت گائیڈ PDF',
+      'اسلام میں وراثت PDF',
+      'اسلام میں وراثت کیسے تقسیم کریں PDF',
+      'فرائض گائیڈ',
+      'اسلامی وراثت ورک بک',
+    ],
     ogImage: '/images/inheritance-guide/starter-kit-cover.jpg',
   },
-  privacy: { title: 'رازداری پالیسی | Miraath Guide', description: 'جانیں کہ Miraath Guide آپ کے ڈیٹا کو کیسے سنبھالتا ہے: حساب آپ کے براؤزر میں رہتا ہے۔', robots: 'noindex, follow' },
-  disclaimer: { title: 'دستبرداری | Miraath Guide', description: 'Miraath Guide کے نتیجے پر اعتماد سے پہلے اہم حدود پڑھیں۔', robots: 'noindex, follow' },
-  notFound: { title: 'صفحہ نہیں ملا | Miraath Guide', description: 'یہ صفحہ منتقل ہو چکا یا موجود نہیں۔', robots: 'noindex, follow' },
-  // Placeholders until translated: scripts/check-translations.mjs fails while these equal English.
-  guides: EN_SEO.guides,
-  guideNotFound: EN_SEO.guideNotFound,
-  sources: EN_SEO.sources,
-  contact: EN_SEO.contact,
+  privacy: {
+    title: 'رازداری کی پالیسی | Miraath Guide',
+    description:
+      'پڑھیں کہ Miraath Guide آپ کا ڈیٹا کیسے سنبھالتا ہے: کوئی اکاؤنٹ نہیں، حساب کا ڈیٹا اپ لوڈ نہیں ہوتا، اور وراثت کے اعداد آپ کے براؤزر ہی میں پروسیس ہوتے ہیں۔',
+    robots: 'noindex, follow',
+  },
+  disclaimer: {
+    title: 'اعلانِ دستبرداری | Miraath Guide',
+    description: 'Miraath Guide کے وراثتی حساب کے نتیجے پر انحصار کرنے سے پہلے پڑھنے کے لیے اہم حدود۔',
+    robots: 'noindex, follow',
+  },
+  notFound: {
+    title: 'صفحہ نہیں ملا | Miraath Guide',
+    description: 'آپ جو صفحہ تلاش کر رہے ہیں وہ شاید منتقل ہو چکا ہے یا اب موجود نہیں۔',
+    robots: 'noindex, follow',
+  },
+  guides: {
+    title: 'خواتین اور خاندانوں کے لیے اسلامی وراثت گائیڈز | Miraath Guide',
+    description:
+      'اسلام میں وراثت پر آسان زبان میں رہنما مضامین: بیوی اور بیٹی کے حصے، خواتین کے حقوق، اولاد نہ ہونے پر وراثت، اور حل شدہ مثالیں۔',
+  },
+  guideNotFound: {
+    title: 'رہنما مضمون نہیں ملا | Miraath Guide',
+    description: 'یہ رہنما مضمون نہیں مل سکا۔ Miraath Guide پر اسلامی وراثت کے رہنما مضامین دیکھیں۔',
+    robots: 'noindex, follow',
+  },
+  sources: {
+    title: 'قرآن میں وراثت کی آیات (4:11، 4:12، 4:176) اور حدیث',
+    description:
+      'قرآن کی آیاتِ وراثت (سورۃ النساء 4:11، 4:12، 4:176) عربی متن اور ترجمے کے ساتھ، آیت وار حصوں کا جدول، اور فرائض کی بنیادی حدیث۔',
+  },
+  contact: {
+    title: 'Miraath Guide سے رابطہ کریں',
+    description:
+      'حساب کی غلطی کی اطلاع دینے، کسی سبق کے بارے میں پوچھنے، یا علمی نظرِ ثانی کی پیشکش کے لیے ای میل یا انسٹاگرام پر Miraath Guide سے رابطہ کریں۔',
+    robots: 'noindex, follow',
+  },
 };

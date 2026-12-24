@@ -1,33 +1,117 @@
-import { EN_SEO } from './en.seo';
 import { SeoDictionary } from './seo.types';
 
 export const AR_SEO: SeoDictionary = {
   home: {
-    title: 'حاسبة المواريث الإسلامية | Miraath Guide',
-    description: 'احسب أنصبة الورثة المستحقين مع Miraath Guide، حاسبة تعليمية وفق مبادئ علم الفرائض والمنهج الحنفي.',
-    keywords: ['حاسبة المواريث', 'حساب الميراث', 'تقسيم الميراث', 'علم الفرائض'],
-  },
-  calculator: { title: 'حاسبة المواريث الشرعية - حساب أنصبة الورثة | Miraath Guide', description: 'قدّر أنصبة الورثة المستحقين وافهم سبب كل نتيجة حسابية.' },
-  calculatorWizard: { title: 'معالج حاسبة المواريث | Miraath Guide', description: 'أجب عن أسئلة موجهة لحساب أنصبة الميراث في حالتك الأسرية.', robots: 'noindex, follow' },
-  calculatorReview: { title: 'مراجعة الإجابات | Miraath Guide', description: 'راجع بيانات الأسرة قبل حساب أنصبة الميراث.', robots: 'noindex, follow' },
-  calculatorResults: { title: 'نتائج حساب الميراث | Miraath Guide', description: 'اعرف من يرث ومن يُحجب والأنصبة الدقيقة في الحالة.', robots: 'noindex, follow' },
-  commonCases: { title: 'حالات شائعة في المواريث الإسلامية | Miraath Guide', description: 'استكشف حالات مواريث تشمل الزوجين والوالدين والأبناء والبنات وغيرهم من الورثة.' },
-  learn: { title: 'تعلّم المواريث الإسلامية وعلم الفرائض | Miraath Guide', description: 'تعلّم الأسس والأنصبة القرآنية والورثة والحجب والعول والرد ومبادئ علم الفرائض.' },
-  methodology: { title: 'منهجية حساب المواريث الإسلامية | Miraath Guide', description: 'راجع المنهجية والافتراضات والقواعد والحدود التعليمية المستخدمة في Miraath Guide.' },
-  about: { title: 'عن Miraath Guide | حاسبة المواريث الإسلامية', description: 'تعرّف على Miraath Guide، أداة تعليمية تجعل فهم الفرائض أوضح وأسهل.' },
-  glossary: { title: 'مصطلحات الفرائض | Miraath Guide', description: 'مصطلحات المواريث مثل الحجب والكلالة والعول والرد وغيرها من مفاهيم علم الفرائض.' },
-  inheritanceGuide: {
-    title: 'حقيبة البداية المجانية في ميراث الأسرة (PDF بالإنجليزية) | Miraath Guide',
+    title: 'حاسبة المواريث الإسلامية (المذهب الحنفي) – مجانية وبالمبالغ',
     description:
-      'حمّل دليل العمل المجاني من Miraath Guide لميراث الأسرة: أمثلة على المذهب الحنفي وقوائم تحقق للتركة وأوراق عمل تطبيقية للاستعداد لخطوتك التالية. الملف بالإنجليزية.',
+      'حاسبة مجانية للمواريث الإسلامية (الفرائض على المذهب الحنفي). أدخل الورثة الأحياء وقيمة التركة لترى نصيب كل وارث كسرا ونسبة مئوية ومبلغا.',
+    keywords: [
+      'حاسبة المواريث الإسلامية',
+      'حاسبة المواريث على المذهب الحنفي',
+      'حاسبة الميراث الشرعي',
+      'حاسبة ميراث المسلمين',
+      'حاسبة أحكام الميراث في الإسلام',
+    ],
+    ogDescription: 'احسب أنصبة المواريث الإسلامية بحاسبة تعليمية مبنية على علم الفرائض.',
+    twitterDescription: 'احسب أنصبة المواريث الإسلامية وافهم مبادئ علم الفرائض.',
+  },
+  calculator: {
+    title: 'حاسبة الفرائض – أنصبة الورثة خطوة بخطوة | Miraath Guide',
+    description:
+      'استخدم حاسبة الميراث الشرعي في Miraath Guide لتقدير أنصبة الورثة المستحقين وفهم الطريقة التي حُدّد بها الحساب.',
+    keywords: ['حاسبة الميراث الشرعي', 'حاسبة أحكام المواريث الإسلامية', 'حاسبة الميراث الإسلامي'],
+    robots: 'noindex, follow',
+  },
+  calculatorWizard: {
+    title: 'معالج حاسبة المواريث | Miraath Guide',
+    description: 'أجب عن أسئلة موجهة لحساب أنصبة المواريث الإسلامية في حالتك الأسرية.',
+    robots: 'noindex, follow',
+  },
+  calculatorReview: {
+    title: 'مراجعة إجاباتك | Miraath Guide',
+    description: 'راجع بيانات الأسرة التي أدخلتها قبل حساب أنصبة المواريث الإسلامية.',
+    robots: 'noindex, follow',
+  },
+  calculatorResults: {
+    title: 'نتائج حساب الميراث الخاصة بك | Miraath Guide',
+    description: 'اعرف من يرث ومن يُحجب، والأنصبة الدقيقة المحسوبة لحالتك الأسرية.',
+    robots: 'noindex, follow',
+  },
+  commonCases: {
+    title: 'أمثلة على المواريث الإسلامية: مسائل أسرية محلولة | Miraath Guide',
+    description:
+      'أمثلة محلولة للمواريث الإسلامية في أسر شائعة: وفاة الأب أو الزوج أو الزوجة، وبنات فقط، وعدم الأولاد، والعول والرد، مع المبالغ.',
+  },
+  learn: {
+    title: 'تعلّم المواريث الإسلامية وعلم الفرائض | Miraath Guide',
+    description:
+      'تعلّم أسس المواريث الإسلامية، والأنصبة القرآنية، والورثة المستحقين، وقواعد الحجب، والعول والرد، وغيرها من مبادئ علم الفرائض.',
+  },
+  methodology: {
+    title: 'كيف يُحسب الميراث في الفرائض (المذهب الحنفي) | Miraath Guide',
+    description:
+      'القواعد الحنفية وراء حاسبة Miraath Guide: الحجب، والفروض، والباقي، والعول والرد، وطريقة الحساب، و20 مسألة اختبار كلاسيكية.',
+    keywords: ['كيف يحسب الميراث في الفرائض', 'أحكام الميراث في المذهب الحنفي', 'قانون الميراث الحنفي', 'طريقة حساب المواريث الإسلامية'],
+  },
+  about: {
+    title: 'عن Miraath Guide – من يبنيه وكيف يُراجَع',
+    description:
+      'من يبني Miraath Guide، الحاسبة الحنفية المجانية للمواريث الإسلامية، وكيف تُستمد قواعدها وتُختبر، وكيف تبلّغ عن خطأ.',
+  },
+  glossary: {
+    title: 'معجم مصطلحات الفرائض – العصبة وأصحاب الفروض والحجب وغيرها',
+    description:
+      'مصطلحات المواريث الإسلامية مشروحة بلغة واضحة: الفرائض، الميراث، العصبة، أصحاب الفروض، الحجب، الكلالة، العول، الرد و21 مصطلحا آخر.',
+    keywords: ['مصطلحات الفرائض', 'معنى العصبة', 'أصحاب الفروض', 'ذوو الفروض', 'معنى الميراث في الإسلام', 'ما هو علم الفرائض في الإسلام'],
+  },
+  inheritanceGuide: {
+    title: 'دليل المواريث الإسلامية PDF – دفتر عمل أسري مجاني في 36 صفحة',
+    description:
+      'دليل PDF مجاني للمواريث الإسلامية (حنفي): 7 أمثلة محلولة بأنصبة دقيقة، و9 أوراق عمل قابلة للتعبئة، وقائمة تحقق للتركة خطوة بخطوة. دون تسجيل.',
+    keywords: [
+      'دليل المواريث الإسلامية PDF',
+      'الميراث في الإسلام PDF',
+      'كيفية تقسيم الميراث في الإسلام PDF',
+      'دليل الفرائض',
+      'دفتر عمل المواريث الإسلامية',
+    ],
     ogImage: '/images/inheritance-guide/starter-kit-cover.jpg',
   },
-  privacy: { title: 'سياسة الخصوصية | Miraath Guide', description: 'اعرف كيف يتعامل Miraath Guide مع بياناتك: لا حسابات ولا رفع لبيانات الحساب.', robots: 'noindex, follow' },
-  disclaimer: { title: 'إخلاء المسؤولية | Miraath Guide', description: 'حدود مهمة يجب قراءتها قبل الاعتماد على نتيجة حساب في Miraath Guide.', robots: 'noindex, follow' },
-  notFound: { title: 'الصفحة غير موجودة | Miraath Guide', description: 'الصفحة التي تبحث عنها ربما نُقلت أو لم تعد موجودة.', robots: 'noindex, follow' },
-  // Placeholders until translated: scripts/check-translations.mjs fails while these equal English.
-  guides: EN_SEO.guides,
-  guideNotFound: EN_SEO.guideNotFound,
-  sources: EN_SEO.sources,
-  contact: EN_SEO.contact,
+  privacy: {
+    title: 'سياسة الخصوصية | Miraath Guide',
+    description:
+      'اعرف كيف يتعامل Miraath Guide مع بياناتك: لا حسابات، ولا رفع لبيانات الحساب، وتُعالج أرقام الميراث محليا في متصفحك.',
+    robots: 'noindex, follow',
+  },
+  disclaimer: {
+    title: 'إخلاء المسؤولية | Miraath Guide',
+    description: 'حدود مهمة ينبغي قراءتها قبل الاعتماد على نتيجة حساب ميراث في Miraath Guide.',
+    robots: 'noindex, follow',
+  },
+  notFound: {
+    title: 'الصفحة غير موجودة | Miraath Guide',
+    description: 'الصفحة التي تبحث عنها ربما نُقلت أو لم تعد موجودة.',
+    robots: 'noindex, follow',
+  },
+  guides: {
+    title: 'أدلة المواريث الإسلامية للنساء والأسر | Miraath Guide',
+    description:
+      'أدلة بلغة واضحة عن الميراث في الإسلام: نصيب الزوجة والبنت، وحقوق المرأة، والميراث عند عدم الأولاد، وأمثلة محلولة.',
+  },
+  guideNotFound: {
+    title: 'الدليل غير موجود | Miraath Guide',
+    description: 'تعذّر العثور على هذا الدليل. تصفّح أدلة المواريث الإسلامية في Miraath Guide.',
+    robots: 'noindex, follow',
+  },
+  sources: {
+    title: 'آيات المواريث في القرآن الكريم (4:11، 4:12، 4:176) والحديث',
+    description:
+      'آيات المواريث في القرآن الكريم (النساء 4:11، 4:12، 4:176) بالنص العربي وشرح المعنى، وجدول الأنصبة بحسب الآية، والحديث الأساسي في الفرائض.',
+  },
+  contact: {
+    title: 'تواصل مع Miraath Guide',
+    description:
+      'تواصل مع Miraath Guide عبر البريد الإلكتروني أو إنستغرام للإبلاغ عن خطأ في الحساب، أو للسؤال عن درس، أو لعرض مراجعة علمية.',
+    robots: 'noindex, follow',
+  },
 };
