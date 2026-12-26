@@ -25,6 +25,6 @@ export const AR_SOURCE_REFERENCES = localizeSources(SOURCE_REFERENCES, {
     label: 'صحيح البخاري 6732',
     translation:
       'قال النبي صلى الله عليه وسلم: "ألحقوا الفرائض بأهلها، فما بقي فهو لأولى رجل ذكر."',
-    note: 'الأصل في ترتيب العصبات (العصبة) وتسلسلها.',
+    note: 'الأصل في ترتيب العصبة وتسلسلها.',
   },
 });
