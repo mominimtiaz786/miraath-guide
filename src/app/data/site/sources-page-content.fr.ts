@@ -41,7 +41,7 @@ export const SOURCES_PAGE_CONTENT_FR: SourcesPageContent = {
       title: 'Coran 4:8',
       url: 'https://quran.com/4/8',
       detail:
-        'Ce verset indique que, lorsque des proches, des orphelins et des nécessiteux sont présents au partage, on leur en donne quelque chose et on leur adresse des paroles bienveillantes.',
+        'Ce verset indique que, lorsque des proches, des orphelins et des nécessiteux sont présents au partage, il convient de leur en donner quelque chose et de leur adresser des paroles bienveillantes.',
       usedFor: 'Un rappel que les héritiers peuvent donner volontairement quelque chose aux proches qui n’héritent pas. Cela ne modifie la part fixe de personne.',
     },
     {
@@ -96,7 +96,7 @@ export const SOURCES_PAGE_CONTENT_FR: SourcesPageContent = {
     {
       title: 'Al-Sirajiyyah (al-Faraid al-Sirajiyyah), Siraj al-Din al-Sajawandi',
       detail: 'Le manuel hanafite de référence sur l’héritage, enseigné depuis des siècles dans les madrasas d’Asie du Sud et du monde arabe.',
-      usedFor: 'L’ordre des héritiers, les règles d’exclusion (hajb), le \'awl, le radd et la structure des cas que suit le calculateur.',
+      usedFor: 'L’ordre des héritiers, les règles d’exclusion (hajb), le \'awl (réduction proportionnelle des parts), le radd (redistribution du reliquat) et la structure des cas que suit le calculateur.',
     },
     {
       title: 'Al-Sharifiyyah, al-Sayyid al-Sharif al-Jurjani',

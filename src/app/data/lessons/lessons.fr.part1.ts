@@ -15,7 +15,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         heading: 'Que sont les Faraid ?',
         body:
-          'Les Faraid sont la science islamique de l’héritage : un système fixe de répartition de la succession d’une personne décédée entre ses proches survivants. Le mot est le pluriel de faridah, « part obligatoire », car la plupart des héritiers reçoivent une part fixée par Allah et non une part choisie par la famille.\n\nLes règles proviennent principalement de trois versets de la sourate An-Nisa (4:11, 4:12 et 4:176). La Sunna du Prophète (paix et bénédictions sur lui) explique comment le reliquat est transmis et ajoute des parts que les versets ne mentionnent pas, comme celle de la grand-mère. Les décisions des Compagnons ont tranché des questions apparues après son époque, comme les deux cas d’Omar ([Umariyyatayn](/common-cases/wife-and-both-parents)) et le ’awl (réduction proportionnelle des parts), et les écoles juridiques classiques ont organisé l’ensemble en un système complet. Miraath Guide suit l’école hanafite, celle que suivent la plupart des musulmans d’Asie du Sud.',
+          'Les Faraid sont la science islamique de l’héritage : un système fixe de répartition de la succession d’une personne décédée entre ses proches survivants. Le mot est le pluriel de faridah, « part obligatoire », car la plupart des héritiers reçoivent une part fixée par Allah et non une part choisie par la famille.\n\nLes règles proviennent principalement de trois versets de la sourate An-Nisa (4:11, 4:12 et 4:176). La Sunna du Prophète (paix et bénédictions sur lui) explique comment le reliquat est transmis et ajoute des parts que les versets ne mentionnent pas, comme celle de la grand-mère. Les décisions des Compagnons ont tranché des questions apparues après son époque, comme les deux cas d’Omar ([Umariyyatayn](/common-cases/wife-and-both-parents)) et le \'awl (réduction proportionnelle des parts), et les écoles juridiques classiques ont organisé l’ensemble en un système complet. Miraath Guide suit l’école hanafite, celle que suivent la plupart des musulmans d’Asie du Sud.',
       },
       {
         heading: 'Pourquoi les parts sont fixes',
@@ -45,12 +45,12 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         heading: 'Idées reçues sur l’héritage en islam',
         body:
-          '« Une fille mariée n’a pas de part. » Elle hérite exactement comme une fille non mariée, et la dot (trousseau) qu’elle a reçue à son mariage n’est pas déduite de sa part. Voir le [guide sur la part de la fille](/guides/daughter-share-in-inheritance).\n\n« Le fils aîné décide, ou prend la maison. » Chaque fils reçoit la même part, et la maison est partagée selon les mêmes fractions que tout le reste.\n\n« Une veuve n’a rien s’il y a des fils. » L’épouse hérite toujours : 1/8 avec des enfants et 1/4 sans enfants. Voir le [guide sur la part de l’épouse](/guides/wife-share-in-inheritance).\n\n« Les biens peuvent être partagés du vivant des parents. » Ce qu’un parent donne de son vivant est une donation (hiba), et non un héritage, et l’héritage ne commence qu’au décès.\n\n« Si une sœur dit renoncer à sa part, celle-ci revient à ses frères. » On ne peut pas renoncer à une part à l’avance ni sous la pression. Elle doit d’abord connaître et recevoir sa part ; elle est ensuite libre de la donner.',
+          '« Une fille mariée n’a pas de part. » Elle hérite exactement comme une fille non mariée, et le trousseau qu’elle a reçu à son mariage n’est pas déduit de sa part. Voir le [guide sur la part de la fille](/guides/daughter-share-in-inheritance).\n\n« Le fils aîné décide, ou prend la maison. » Chaque fils reçoit la même part, et la maison est partagée selon les mêmes fractions que tout le reste.\n\n« Une veuve n’a rien s’il y a des fils. » L’épouse hérite toujours : 1/8 avec des enfants et 1/4 sans enfants. Voir le [guide sur la part de l’épouse](/guides/wife-share-in-inheritance).\n\n« Les biens peuvent être partagés du vivant des parents. » Ce qu’un parent donne de son vivant est une donation (hiba), et non un héritage, et l’héritage ne commence qu’au décès.\n\n« Si une sœur dit renoncer à sa part, celle-ci revient à ses frères. » On ne peut pas renoncer à une part à l’avance ni sous la pression. Elle doit d’abord connaître et recevoir sa part ; elle est ensuite libre de la donner.',
       },
       {
         heading: 'Comment fonctionne l’héritage en islam : les étapes de chaque calcul',
         body:
-          'Chaque cas de Faraid, simple ou complexe, se résout dans le même ordre :\n\n1. Régler la succession : payer les frais funéraires, les dettes et tout legs valide.\n\n2. Dresser la liste des proches survivants.\n\n3. Écarter toute personne exclue par un parent plus proche ([Hajb](/learn/hajb)).\n\n4. Donner à chaque héritier à part fixe sa fraction.\n\n5. Donner le reliquat à l’héritier résiduaire le plus proche.\n\n6. Si les parts fixes dépassent la succession, les réduire toutes proportionnellement ([’awl](/learn/awl)). Si elles laissent un excédent et qu’il n’existe aucun héritier résiduaire, le restituer aux parents par le sang ([radd](/learn/radd)).\n\nUn court exemple réunit ces étapes. Un homme laisse son épouse, un fils, deux filles et un frère germain, avec PKR 12,000,000 restant après ses funérailles, ses dettes et son legs. Le frère est exclu par le fils. L’épouse prend sa part fixe de 1/8 : PKR 1,500,000. Les PKR 10,500,000 restants vont aux enfants, en comptant le fils pour deux parts et chaque fille pour une : quatre parts de PKR 2,625,000, de sorte que le fils reçoit PKR 5,250,000 et chaque fille PKR 2,625,000.\n\nLes leçons suivantes examinent chaque étape tour à tour, et [le calculateur](/) les applique toutes à votre propre famille.',
+          'Chaque cas de Faraid, simple ou complexe, se résout dans le même ordre :\n\n1. Régler la succession : payer les frais funéraires, les dettes et tout legs valide.\n\n2. Dresser la liste des proches survivants.\n\n3. Écarter toute personne exclue par un parent plus proche ([Hajb](/learn/hajb)).\n\n4. Donner à chaque héritier à part fixe sa fraction.\n\n5. Donner le reliquat à l’héritier résiduaire le plus proche.\n\n6. Si les parts fixes dépassent la succession, les réduire toutes proportionnellement ([\'awl](/learn/awl)). Si elles laissent un excédent et qu’il n’existe aucun héritier résiduaire, le restituer aux parents par le sang ([radd](/learn/radd)).\n\nUn court exemple réunit ces étapes. Un homme laisse son épouse, un fils, deux filles et un frère germain, avec PKR 12,000,000 restant après ses funérailles, ses dettes et son legs. Le frère est exclu par le fils. L’épouse prend sa part fixe de 1/8 : PKR 1,500,000. Les PKR 10,500,000 restants vont aux enfants, en comptant le fils pour deux parts et chaque fille pour une : quatre parts de PKR 2,625,000, de sorte que le fils reçoit PKR 5,250,000 et chaque fille PKR 2,625,000.\n\nLes leçons suivantes examinent chaque étape tour à tour, et [le calculateur](/) les applique toutes à votre propre famille.',
       },
     ],
     faqs: [
@@ -95,7 +95,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       'Ce qui est payé avant le partage d’un héritage islamique : frais funéraires, dettes dont le mahr impayé, legs d’un tiers au plus, et héritier décédé avant.',
     difficulty: 'Sujet central',
     quickAnswer:
-      'Avant de calculer la moindre part d’héritage, payez les frais funéraires, puis toutes les dettes (y compris le mahr (dot) impayé de l’épouse), puis tout legs ne dépassant pas un tiers de ce qui reste. Seul le reliquat, l’actif net successoral, est partagé entre les héritiers.',
+      'Avant de calculer la moindre part d’héritage, payez les frais funéraires, puis toutes les dettes (y compris le mahr, ou dot, impayé de l’épouse), puis tout legs ne dépassant pas un tiers de ce qui reste. Seul le reliquat, l’actif net successoral, est partagé entre les héritiers.',
     sections: [
       {
         heading: 'Partir de ce que le défunt possédait réellement',
@@ -198,7 +198,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         heading: 'Les conjoints ne sont jamais exclus',
         body:
-          'Un mari ou une épouse ne peut jamais être exclu par un autre proche. Sa part ne fait que passer de l’une à l’autre de ses deux fractions coraniques. Quatre autres héritiers bénéficient de cette protection : le père, la mère, le fils et la fille.\n\nDeux ajustements fonctionnent différemment pour les conjoints. Le [’awl](/learn/awl), qui réduit toutes les parts fixes lorsque leur total dépasse la succession, réduit bien la part d’un conjoint. Le [radd](/learn/radd), qui restitue un excédent lorsqu’il n’y a aucun héritier résiduaire, n’augmente jamais la part d’un conjoint dans l’école hanafite, car il suit la parenté par le sang. Une veuve qui survit avec une fille [conserve 1/8](/common-cases/radd-example), et la fille prend les 7/8 restants.',
+          'Un mari ou une épouse ne peut jamais être exclu par un autre proche. Sa part ne fait que passer de l’une à l’autre de ses deux fractions coraniques. Quatre autres héritiers bénéficient de cette protection : le père, la mère, le fils et la fille.\n\nDeux ajustements fonctionnent différemment pour les conjoints. Le [\'awl](/learn/awl), qui réduit toutes les parts fixes lorsque leur total dépasse la succession, réduit bien la part d’un conjoint. Le [radd](/learn/radd), qui restitue un excédent lorsqu’il n’y a aucun héritier résiduaire, n’augmente jamais la part d’un conjoint dans l’école hanafite, car il suit la parenté par le sang. Une veuve qui survit avec une fille [conserve 1/8](/common-cases/radd-example), et la fille prend les 7/8 restants.',
       },
       {
         heading: 'Quand un conjoint hérite',
@@ -208,7 +208,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         heading: 'Séparés mais non divorcés',
         body:
-          'Un couple qui a vécu séparément pendant des années, ou qui était en plein conflit, hérite toujours l’un de l’autre si aucun divorce n’a eu lieu. L’héritage dépend de l’existence du mariage au moment du décès, et non du fait que le couple vivait ensemble. Il en va de même si le mariage n’a jamais été consommé : un nikah valide suffit à donner leurs parts aux deux conjoints.',
+          'Deux époux qui ont vécu séparément pendant des années, ou qui étaient en plein conflit, héritent toujours l’un de l’autre si aucun divorce n’a eu lieu. L’héritage dépend de l’existence du mariage au moment du décès, et non du fait que le couple vivait ensemble. Il en va de même si le mariage n’a jamais été consommé : un nikah valide suffit à donner leurs parts aux deux conjoints.',
       },
       {
         heading: 'Quand mari et épouse meurent ensemble',
@@ -218,7 +218,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         heading: 'Le mahr est distinct de l’héritage',
         body:
-          'Le mahr (dot) impayé de l’épouse est une dette payée sur la succession du mari avant le partage de l’héritage, et elle reçoit ensuite aussi sa part d’héritage. Si l’épouse meurt sans que son mahr ait été payé, le mahr fait partie de sa succession, et son mari en hérite sa part avec ses autres héritiers.',
+          'Le mahr (dot) impayé de l’épouse est une dette payée sur la succession du mari avant le partage de l’héritage, et elle reçoit ensuite aussi sa part d’héritage. Si l’épouse meurt sans que son mahr ait été payé, le mahr fait partie de sa succession, et son mari en reçoit sa part avec ses autres héritiers.',
       },
     ],
     faqs: [
@@ -265,7 +265,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         heading: 'La part de la mère',
         body:
-          'Le verset 4:11 du Coran donne à la mère l’une de trois parts :\n\n1/6 si le défunt a laissé un enfant ou un enfant de son fils, ou deux frères ou sœurs ou plus, de quelque type que ce soit. Les frères et sœurs la réduisent même lorsqu’ils sont eux-mêmes exclus par le père et n’héritent de rien.\n\n1/3 de la succession entière lorsque aucun d’eux n’est présent.\n\n1/3 de ce qui reste après la part du conjoint dans les deux cas d’Omar ([Umariyyatayn](/common-cases/wife-and-both-parents)) : lorsque les seuls héritiers sont un mari ou une épouse avec les deux parents.',
+          'Le verset 4:11 du Coran donne à la mère l’une de trois parts :\n\n1/6 si le défunt a laissé un enfant ou un enfant de son fils, ou deux frères ou sœurs ou plus, de quelque type que ce soit. Les frères et sœurs réduisent sa part même lorsqu’ils sont eux-mêmes exclus par le père et n’héritent de rien.\n\n1/3 de la succession entière lorsque aucun d’eux n’est présent.\n\n1/3 de ce qui reste après la part du conjoint dans les deux cas d’Omar ([Umariyyatayn](/common-cases/wife-and-both-parents)) : lorsque les seuls héritiers sont un mari ou une épouse avec les deux parents.',
       },
       {
         heading: 'La part de la mère : trois exemples chiffrés',
@@ -302,12 +302,12 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         question: 'Les parents héritent-ils en islam ?',
         answer:
-          'Oui. Les deux parents héritent toujours d’un enfant qui décède avant eux, et aucun d’eux ne peut être exclu par un autre proche. Chacun prend normalement au moins 1/6 ; seul le ’awl, qui réduit proportionnellement toutes les parts fixes, peut faire descendre cette part plus bas.',
+          'Oui. Les deux parents héritent toujours d’un enfant qui décède avant eux, et aucun d’eux ne peut être exclu par un autre proche. Chacun prend normalement au moins 1/6 ; seul le \'awl, qui réduit proportionnellement toutes les parts fixes, peut faire descendre cette part plus bas.',
       },
       {
         question: 'Pourquoi la mère reçoit-elle 1/6 lorsqu’il y a des frères et sœurs mais pas d’enfants ?',
         answer:
-          'Le verset 4:11 du Coran dit : « s’il a des frères et sœurs, sa mère reçoit le sixième ». Deux frères et sœurs ou plus, de quelque type que ce soit, la réduisent, même si le père les exclut.',
+          'Le verset 4:11 du Coran dit : « s’il a des frères et sœurs, sa mère reçoit le sixième ». Deux frères et sœurs ou plus, de quelque type que ce soit, réduisent sa part, même si le père les exclut.',
       },
       {
         question: 'Les grands-parents héritent-ils si les parents sont vivants ?',

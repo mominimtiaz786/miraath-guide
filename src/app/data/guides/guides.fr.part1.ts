@@ -48,10 +48,10 @@ export const FR_GUIDE_TEXT_PART1: Record<string, GuideText> = {
       {
         heading: 'La part de l’épouse en l’absence d’enfants',
         body:
-          'Lorsque le mari ne laisse ni enfant ni enfant de fils, la part de l’épouse double et passe à 1/4. Le reste revient à ses autres proches, généralement ses parents, et s’ils sont décédés, ses frères et sœurs.\n\nPar exemple, un homme laisse son épouse, sa mère et deux frères germains, avec un actif net successoral de PKR 12,000,000 (ou £240,000). L’épouse prend 1/4 : PKR 3,000,000 (£60,000). La mère prend 1/6 au lieu de 1/3, car deux frères et sœurs ou plus réduisent sa part : PKR 2,000,000 (£40,000). Les frères se partagent à parts égales les 7/12 restants : PKR 3,500,000 (£70,000) chacun.\n\nSi le mari ne laisse aucun autre parent héritier, le calculateur attribue à l’épouse son 1/4 et affiche le reste comme non attribué, car le radd (retour du surplus aux héritiers) ne rend pas d’excédent au conjoint. Les savants hanafites le donnent d’abord à des parents plus éloignés (dhawu al-arham) : soumettez donc ce cas à un savant.',
+          'Lorsque le mari ne laisse ni enfant ni enfant de fils, la part de l’épouse double et passe à 1/4. Le reste revient aux autres proches du mari, généralement ses parents, et s’ils sont décédés, ses frères et sœurs.\n\nPar exemple, un homme laisse son épouse, sa mère et deux frères germains, avec un actif net successoral de PKR 12,000,000 (ou £240,000). L’épouse prend 1/4 : PKR 3,000,000 (£60,000). La mère prend 1/6 au lieu de 1/3, car deux frères et sœurs ou plus réduisent sa part : PKR 2,000,000 (£40,000). Les frères se partagent à parts égales les 7/12 restants : PKR 3,500,000 (£70,000) chacun.\n\nSi le mari ne laisse aucun autre parent héritier, le calculateur attribue à l’épouse son 1/4 et affiche le reste comme non attribué, car le radd (retour du surplus aux héritiers) ne rend pas d’excédent au conjoint. Les savants hanafites le donnent d’abord à des parents plus éloignés (dhawu al-arham) : soumettez donc ce cas à un savant.',
       },
       {
-        heading: 'Les droits de l’épouse sur les biens de son mari de son vivant',
+        heading: 'Les droits de l’épouse sur les biens de son mari du vivant de celui-ci',
         body:
           'Le mariage seul ne donne pas à l’épouse une part de propriété dans les biens de son mari tant qu’il est en vie. Ses droits du vivant de son mari sont d’une autre nature :',
         bullets: [
@@ -99,7 +99,7 @@ export const FR_GUIDE_TEXT_PART1: Record<string, GuideText> = {
       },
       {
         question: 'Si le mari ne laisse que des filles, la part de l’épouse est-elle toujours de 1/8 ?',
-        answer: 'Oui. Tout enfant, fils ou fille, réduit l’épouse à 1/8.',
+        answer: 'Oui. Tout enfant, fils ou fille, réduit la part de l’épouse à 1/8.',
       },
       {
         question: 'Les parents du mari réduisent-ils la part de l’épouse ?',
@@ -162,10 +162,10 @@ export const FR_GUIDE_TEXT_PART1: Record<string, GuideText> = {
         table: {
           headers: ['Famille laissée', 'Part des filles', 'Les autres héritiers'],
           rows: [
-            ['Épouse, 1 fille, son père', '1/2 = 6,000,000', 'Épouse 1,500,000 ; père 4,500,000 (1/6 plus le reliquat)'],
+            ['Épouse, 1 fille, père du défunt', '1/2 = 6,000,000', 'Épouse 1,500,000 ; père 4,500,000 (1/6 plus le reliquat)'],
             ['2 filles, mère, père', '2/3 = 8,000,000 (4,000,000 chacune)', 'Mère 2,000,000 ; père 2,000,000'],
             ['1 fils, 2 filles', '3,000,000 chacune', 'Fils 6,000,000'],
-            ['Épouse, 2 filles, son frère germain', '2/3 = 8,000,000 (4,000,000 chacune)', 'Épouse 1,500,000 ; frère 2,500,000'],
+            ['Épouse, 2 filles, frère germain du défunt', '2/3 = 8,000,000 (4,000,000 chacune)', 'Épouse 1,500,000 ; frère 2,500,000'],
             ['Épouse et 1 fille seulement', '7/8 = 10,500,000', 'Épouse 1,500,000 (le radd rend le surplus à la fille)'],
           ],
         },
@@ -343,7 +343,7 @@ export const FR_GUIDE_TEXT_PART1: Record<string, GuideText> = {
       {
         question: 'Un enfant adopté hérite-t-il s’il n’y a pas d’autres enfants ?',
         answer:
-          'Non. L’adoption ne crée pas de lien d’héritage en islam (Coran 33:4-5) : un fils ou une fille adoptifs ne sont donc pas héritiers, même en l’absence d’enfants biologiques. Le parent adoptif peut leur laisser jusqu’à un tiers de la succession par legs, ou leur faire des donations de son vivant.',
+          'Non. L’adoption ne crée pas de lien d’héritage en islam (Coran 33:4-5) : un fils adoptif ou une fille adoptive ne sont donc pas héritiers, même en l’absence d’enfants biologiques. Le parent adoptif peut leur laisser jusqu’à un tiers de la succession par legs, ou leur faire des donations de son vivant.',
       },
       {
         question: 'Une personne sans enfants peut-elle léguer tous ses biens à des œuvres caritatives ?',
@@ -365,7 +365,7 @@ export const FR_GUIDE_TEXT_PART1: Record<string, GuideText> = {
       {
         heading: 'Deux questions différentes',
         body:
-          '« La part du frère et de la sœur » désigne généralement l’une de deux choses. Le plus souvent, il s’agit d’enfants qui se partagent la succession d’un parent. Parfois, il s’agit de frères et sœurs qui héritent [d’un frère ou d’une sœur décédés](/guides/inheritance-without-children). Les règles sont différentes : ce guide les aborde donc l’une après l’autre.',
+          '« La part du frère et de la sœur » désigne généralement l’une de deux choses. Le plus souvent, il s’agit d’enfants qui se partagent la succession d’un parent. Parfois, il s’agit de frères et sœurs qui héritent [d’un frère décédé ou d’une sœur décédée](/guides/inheritance-without-children). Les règles sont différentes : ce guide les aborde donc l’une après l’autre.',
       },
       {
         heading: 'La part de la sœur dans les biens de son père : la règle du 2:1',
@@ -389,7 +389,7 @@ export const FR_GUIDE_TEXT_PART1: Record<string, GuideText> = {
       {
         heading: 'La part de la sœur dans les biens de son frère',
         body:
-          'Un frère ou une sœur n’hérite d’un frère ou d’une sœur décédé que si le défunt n’a laissé ni fils, ni fils de fils, ni père, ni grand-père paternel. [Une fille](/guides/daughter-share-in-inheritance) n’exclut pas les frères et sœurs germains ou consanguins, mais elle exclut les [frères et sœurs utérins](/learn/full-and-half-siblings).\n\nIl existe trois sortes de frères et sœurs, chacune avec sa propre règle :',
+          'Un frère ou une sœur n’hérite d’un frère décédé ou d’une sœur décédée que si le défunt n’a laissé ni fils, ni fils de fils, ni père, ni grand-père paternel. [Une fille](/guides/daughter-share-in-inheritance) n’exclut pas les frères et sœurs germains ou consanguins, mais elle exclut les [frères et sœurs utérins](/learn/full-and-half-siblings).\n\nIl existe trois sortes de frères et sœurs, chacune avec sa propre règle :',
         bullets: [
           'Frères et sœurs germains (même mère et même père) : les frères prennent le double de ce que prennent les sœurs. Une sœur germaine seule prend 1/2 ; deux ou plus prennent 2/3.',
           'Frères et sœurs consanguins (même père) : ils suivent les germains, mais sont exclus par un frère germain. Une sœur germaine qui hérite de 1/2 laisse 1/6 à une sœur consanguine. Lorsque deux sœurs germaines ou plus prennent 2/3, les sœurs consanguines ne reçoivent rien, sauf si un frère consanguin est avec elles, ce qui les rend résiduaires.',

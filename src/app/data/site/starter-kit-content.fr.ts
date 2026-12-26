@@ -8,7 +8,7 @@ export const STARTER_KIT_CONTENT_FR: StarterKitContent = {
   contentsHeaders: ['Partie', 'Pages', 'Ce qu’elle couvre'],
   contents: [
     { part: 'Premières démarches après un décès', pages: '3–5', covers: 'Le champ du guide, les premières démarches pratiques et l’ordre dans lequel une succession est établie' },
-    { part: 'Ce qui fait partie de la succession', pages: '6–8', covers: 'La propriété des biens, les dettes, le mahr impayé et la limite du tiers pour une wasiyyah' },
+    { part: 'Ce qui fait partie de la succession', pages: '6–8', covers: 'La propriété des biens, les dettes, le mahr impayé et la limite du tiers pour un legs (wasiyyah)' },
     { part: 'Qui doit être inclus', pages: '9–12', covers: 'Dresser la liste des proches, sept erreurs courantes, les termes clés et l’utilisation du calculateur' },
     { part: 'Sept exemples pratiques', pages: '13–19', covers: "Des familles entièrement décrites, avec des fractions exactes et des montants en PKR, y compris le 'awl et le radd" },
     { part: 'Biens immobiliers et cas particuliers', pages: '20–23', covers: 'Quatre solutions pour une maison familiale, les loyers et les entreprises, plusieurs décès, les faits manquants et les donations' },

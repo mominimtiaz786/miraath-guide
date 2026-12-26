@@ -63,7 +63,7 @@ export const FR_CASE_TEXT_PART1: Record<string, CaseText> = {
       "Total : 1/8 + 7/12 + 7/24 = 1.",
     ],
     ruleExplanation:
-      "Un fils rend toujours les filles résiduaires à ses côtés, au lieu d’en faire des héritières à part fixe, et ils se partagent le reliquat dans un rapport de 2:1 entre l’homme et la femme.",
+      "Un fils rend toujours les filles résiduaires à ses côtés plutôt qu’héritières à part fixe, et ils se partagent le reliquat dans un rapport de 2:1 entre l’homme et la femme.",
     relatedConcepts: ["Asabah", "Ashab al-Furud"],
   },
   'parents-one-daughter': {
@@ -165,7 +165,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
   'wife-and-both-parents': {
     metaTitle: "Umariyyatayn : épouse et deux parents dans l’héritage islamique",
     metaDescription:
-      "L’Umariyyatayn expliquée : épouse ou mari avec les deux parents, pourquoi la mère prend 1/3 du reliquat, l’erreur courante et des montants.",
+      "Le cas d’Umariyyatayn expliqué : épouse ou mari avec les deux parents, pourquoi la mère prend 1/3 du reliquat, l’erreur courante et des montants.",
     quickAnswer:
       "Avec une épouse et les deux parents, sans enfants, l’épouse prend 1/4, la mère prend 1/3 de ce qui reste (1/4 de la succession) et le père prend le reste (1/2). C’est la règle de l’Umariyyatayn (les deux cas d’Omar).",
     sections: [
@@ -177,7 +177,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       {
         heading: "Comment reconnaître un cas d’Umariyyatayn",
         body:
-          "Les quatre conditions doivent toutes être réunies. Un mari ou une épouse survit. Le père et la mère survivent tous les deux (le père lui-même, et non un grand-père). Le défunt n’a laissé ni enfant ni enfant d’un fils. Et le défunt a laissé au plus un frère ou une sœur, car deux ou plus réduiraient la mère à 1/6 et la règle particulière ne serait plus nécessaire.\n\nLorsque les quatre conditions sont réunies, la part de la mère revient toujours à 1/4 de la succession entière avec une épouse, ou à 1/6 avec un mari, et celle du père est toujours le double de la sienne.",
+          "Les quatre conditions doivent toutes être réunies. Un mari ou une épouse survit. Le père et la mère survivent tous les deux (le père lui-même, et non un grand-père). Le défunt n’a laissé ni enfant ni enfant d’un fils. Et le défunt a laissé au plus un frère ou une sœur, car deux ou plus réduiraient la part de la mère à 1/6 et la règle particulière ne serait plus nécessaire.\n\nLorsque les quatre conditions sont réunies, la part de la mère revient toujours à 1/4 de la succession entière avec une épouse, ou à 1/6 avec un mari, et celle du père en est toujours le double.",
       },
       {
         heading: "L’erreur courante, en montants",
@@ -187,7 +187,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       {
         heading: "Ce qui change si la famille est différente (succession de PKR 4,000,000)",
         body:
-          "Une femme laissant son mari et ses deux parents : mari 1/2 = 2,000,000 ; mère 1/3 de la moitié restante = 666,667 ; père 1,333,333.\n\nLe même homme laissant aussi deux frères : les frères [réduisent la mère à 1/6](/learn/parents-and-grandparents), donc l’Umariyyatayn ne s’applique plus. Épouse 1,000,000 ; mère 666,667 ; père 2,333,333. Les frères eux-mêmes n’héritent de rien, car le père les exclut.\n\nUn grand-père paternel à la place du père : dans l’école hanafite, l’Umariyyatayn ne s’applique qu’avec le père, donc la mère prend 1/3 de la succession entière. Épouse 1,000,000 ; mère 1,333,333 ; grand-père 1,666,667.",
+          "Une femme laissant son mari et ses deux parents : mari 1/2 = 2,000,000 ; mère 1/3 de la moitié restante = 666,667 ; père 1,333,333.\n\nLe même homme laissant aussi deux frères : les frères [réduisent la part de la mère à 1/6](/learn/parents-and-grandparents), donc l’Umariyyatayn ne s’applique plus. Épouse 1,000,000 ; mère 666,667 ; père 2,333,333. Les frères eux-mêmes n’héritent de rien, car le père les exclut.\n\nUn grand-père paternel à la place du père : dans l’école hanafite, l’Umariyyatayn ne s’applique qu’avec le père, donc la mère prend 1/3 de la succession entière. Épouse 1,000,000 ; mère 1,333,333 ; grand-père 1,666,667.",
       },
     ],
     faqs: [
@@ -202,11 +202,11 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       },
       {
         question: "Que reçoit l’épouse lorsqu’il n’y a pas d’enfants ?",
-        answer: "Un quart de la succession. Seul un enfant ou un enfant d’un fils la réduit à un huitième.",
+        answer: "Un quart de la succession. Seul un enfant ou un enfant d’un fils réduit sa part à un huitième.",
       },
       {
         question: "La règle de l’Umariyyatayn s’applique-t-elle encore s’il y a un frère ?",
-        answer: "Oui. Un seul frère ou une seule sœur ne réduit pas la mère, et le père exclut le frère, donc la mère prend toujours 1/3 du reliquat.",
+        answer: "Oui. Un seul frère ou une seule sœur ne réduit pas la part de la mère, et le père exclut le frère, donc la mère prend toujours 1/3 du reliquat.",
       },
       {
         question: "Le cas est-il le même lorsqu’une femme laisse son mari et ses deux parents ?",
@@ -239,7 +239,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       {
         heading: "Ce qui change si la famille est différente (succession de PKR 2,400,000)",
         body:
-          "Sa mère est aussi en vie : elle prend 1/6 = 400,000. Épouse 300,000 ([son 1/8](/guides/wife-share-in-inheritance)). Les 1,700,000 restants sont partagés à 2:1 : fils 1,133,333, fille 566,667.\n\nUne femme laissant son mari, un fils et une fille : le mari prend 1/4 = 600,000, et les 1,800,000 restants sont partagés à 2:1 : fils 1,200,000, fille 600,000.\n\nDeux fils et une fille : épouse 300,000, et les 2,100,000 restants sont divisés en 5 parts : chaque fils 840,000, fille 420,000.",
+          "La mère du défunt est aussi en vie : elle prend 1/6 = 400,000. Épouse 300,000 ([son 1/8](/guides/wife-share-in-inheritance)). Les 1,700,000 restants sont partagés à 2:1 : fils 1,133,333, fille 566,667.\n\nUne femme laissant son mari, un fils et une fille : le mari prend 1/4 = 600,000, et les 1,800,000 restants sont partagés à 2:1 : fils 1,200,000, fille 600,000.\n\nDeux fils et une fille : épouse 300,000, et les 2,100,000 restants sont divisés en 5 parts : chaque fils 840,000, fille 420,000.",
       },
     ],
     faqs: [
@@ -268,7 +268,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
   'parents-one-daughter': {
     metaTitle: "Héritage islamique avec une fille unique et les deux parents",
     metaDescription:
-      "Une fille unique avec ses deux parents en vie : pourquoi elle prend 1/2, pourquoi le père obtient 1/3, quand elle peut recevoir plus, et des montants.",
+      "Une fille unique avec les deux parents du défunt en vie : pourquoi elle prend 1/2, pourquoi le père obtient 1/3, quand elle peut recevoir plus, et des montants.",
     quickAnswer:
       "La fille prend 1/2, la mère 1/6, et le père 1/6 plus le 1/6 restant, ce qui lui donne 1/3. Personne d’autre n’hérite tant que le père est en vie.",
     sections: [
@@ -280,12 +280,12 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       {
         heading: "Une fille unique prend-elle tout ?",
         body:
-          "Non, même si beaucoup de familles s’y attendent. La part d’une fille unique est fixée à la moitié. Elle ne peut recevoir plus de la moitié que par le radd (retour du surplus aux héritiers à part fixe), lorsqu’il n’y a ni père, ni grand-père, ni autre parent masculin du côté paternel pour prendre le reliquat.\n\nPar exemple, si seules sa mère et elle survivent, leurs parts (1/6 et 1/2) sont dans un rapport de 1 à 3, et la totalité des PKR 3,000,000 est partagée ainsi : mère 750,000, fille 2,250,000. Tant que le père est en vie, comme dans ce cas, cela ne peut pas arriver, car il prend lui-même le reliquat.",
+          "Non, même si beaucoup de familles s’y attendent. La part d’une fille unique est fixée à la moitié. Elle ne peut recevoir plus de la moitié que par le radd (retour du surplus aux héritiers à part fixe), lorsqu’il n’y a ni père, ni grand-père, ni autre parent masculin du côté paternel pour prendre le reliquat.\n\nPar exemple, si seules la mère du défunt et la fille survivent, leurs parts (1/6 et 1/2) sont dans un rapport de 1 à 3, et la totalité des PKR 3,000,000 est partagée ainsi : mère 750,000, fille 2,250,000. Tant que le père est en vie, comme dans ce cas, cela ne peut pas arriver, car il prend lui-même le reliquat.",
       },
       {
         heading: "Lorsque la défunte est une femme qui laisse aussi son mari",
         body:
-          "Ajoutez un mari à cette famille et les parts fixes ne tiennent plus : mari 1/4, fille 1/2, mère 1/6 et père 1/6 font au total 13/12. Le [’awl](/learn/awl) (réduction proportionnelle des parts) porte le dénominateur commun de 12 à 13. Sur PKR 3,000,000, arrondi à la roupie : mari 692,308 ; fille 1,384,615 ; mère 461,538 ; père 461,538. Le père ne reçoit plus aucun reliquat, car il n’en reste aucun.",
+          "Ajoutez un mari à cette famille et les parts fixes ne tiennent plus : mari 1/4, fille 1/2, mère 1/6 et père 1/6 font au total 13/12. Le ['awl](/learn/awl) (réduction proportionnelle des parts) porte le dénominateur commun de 12 à 13. Sur PKR 3,000,000, arrondi à la roupie : mari 692,308 ; fille 1,384,615 ; mère 461,538 ; père 461,538. Le père ne reçoit plus aucun reliquat, car il n’en reste aucun.",
       },
       {
         heading: "Ce qui change si la famille est différente (succession de PKR 3,000,000)",
@@ -319,7 +319,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
   'wife-daughter-and-brother': {
     metaTitle: "Le frère hérite-t-il s’il y a une fille ? Règle islamique",
     metaDescription:
-      "Pourquoi le frère du défunt hérite aux côtés de sa fille en islam, les deux mythes opposés, comment le frère peut donner sa part, et des montants.",
+      "Pourquoi le frère du défunt hérite aux côtés de la fille de celui-ci en islam, les deux mythes opposés, comment le frère peut donner sa part, et des montants.",
     quickAnswer:
       "L’épouse prend 1/8 et la fille 1/2. En l’absence de fils, de père ou de grand-père, le frère germain du défunt prend les 3/8 restants en tant que parent masculin le plus proche.",
     sections: [
@@ -331,12 +331,12 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       {
         heading: "Deux mythes opposés",
         body:
-          "Dans cette situation, les familles commettent généralement l’une de deux erreurs. Certains croient que, faute de fils, le frère prend toute la succession en tant que chef de famille. D’autres croient que la fille unique prend tout parce qu’elle est la parente la plus proche. Les deux ont tort.\n\nSur une succession de PKR 4,800,000, la fille reçoit sa moitié fixe (2,400,000), la veuve son huitième (600,000), et le frère ce qui reste (1,800,000). Ni la fille ni l’oncle ne peut exclure l’autre.",
+          "Dans cette situation, les familles commettent généralement l’une de ces deux erreurs. Certains croient que, faute de fils, le frère prend toute la succession en tant que chef de famille. D’autres croient que la fille unique prend tout parce qu’elle est la parente la plus proche. Les deux ont tort.\n\nSur une succession de PKR 4,800,000, la fille reçoit sa moitié fixe (2,400,000), la veuve son huitième (600,000), et le frère ce qui reste (1,800,000). Ni la fille ni l’oncle ne peut exclure l’autre.",
       },
       {
         heading: "Donner la part du frère à sa nièce",
         body:
-          "Beaucoup d’oncles sont mal à l’aise à l’idée de prendre un bien dans lequel la fille de leur frère a grandi. La part lui revient tout de même de droit, mais une fois qu’elle est à lui, il est libre d’en donner une partie ou la totalité à sa nièce, à titre de donation. La famille peut aussi convenir d’un arrangement dans lequel il prend de l’argent au lieu d’une part de la maison.\n\nCe que personne ne peut faire, c’est décider à l’avance que sa part est annulée, ou faire pression sur lui pour qu’il y renonce. Il en va de même s’il vit à l’étranger ou n’a plus de contact avec la famille : la distance et la brouille ne lui retirent pas son droit.",
+          "Beaucoup d’oncles sont mal à l’aise à l’idée de prendre un bien dans lequel la fille de leur frère a grandi. La part revient tout de même de droit à l’oncle, mais une fois qu’elle est à lui, il est libre d’en donner une partie ou la totalité à sa nièce, à titre de donation. La famille peut aussi convenir d’un arrangement dans lequel il prend de l’argent au lieu d’une part de la maison.\n\nCe que personne ne peut faire, c’est décider à l’avance que sa part est annulée, ou faire pression sur lui pour qu’il y renonce. Il en va de même s’il vit à l’étranger ou n’a plus de contact avec la famille : la distance et la brouille ne lui retirent pas son droit.",
       },
       {
         heading: "Ce qui change si la famille est différente (succession de PKR 2,400,000)",
@@ -348,7 +348,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       {
         question: "Le père peut-il léguer par testament la portion du frère à sa fille ?",
         answer:
-          "Non. Un testament ne peut pas favoriser un héritier sans le consentement des autres héritiers. Un père peut donner un bien à sa fille de son vivant, par donation, qui prend effet immédiatement.",
+          "Non. Un testament ne peut pas favoriser un héritier sans le consentement des autres héritiers. Un père peut donner un bien à sa fille de son vivant par une donation qui prend effet immédiatement.",
       },
       {
         question: "Les frères utérins héritent-ils dans ce cas ?",
@@ -383,7 +383,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       {
         heading: "Si le père est déjà décédé : qui prend le dernier tiers ?",
         body:
-          "Ici, les deux sixièmes des parents absorbent ce que les filles laissent. Lorsque le père est décédé, son sixième n’est plus fixé, et le reliquat revient à la place au parent masculin le plus proche du côté du père du défunt.\n\nAvec deux filles, la mère et un frère germain, sur PKR 3,000,000 : filles 2/3 = 2,000,000 (1,000,000 chacune) ; mère 1/6 = 500,000 ; frère les 500,000 restants. S’il n’existait aucun parent masculin de ce type, les filles et la mère se partageraient le surplus par le [radd](/learn/radd) (retour du surplus aux héritiers à part fixe).",
+          "Ici, les deux sixièmes des parents absorbent ce que les filles laissent. Lorsque le père est décédé, son sixième n’est plus une part fixe, et le reliquat revient à la place au parent masculin le plus proche du côté du père du défunt.\n\nAvec deux filles, la mère et un frère germain, sur PKR 3,000,000 : filles 2/3 = 2,000,000 (1,000,000 chacune) ; mère 1/6 = 500,000 ; frère les 500,000 restants. S’il n’existait aucun parent masculin de ce type, les filles et la mère se partageraient le surplus par le [radd](/learn/radd) (retour du surplus aux héritiers à part fixe).",
       },
       {
         heading: "Donner la maison aux filles de son vivant",
@@ -393,7 +393,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       {
         heading: "Ce qui change si la famille est différente (succession de PKR 3,000,000)",
         body:
-          "Trois filles : les 2/3 sont partagés en trois, 666,667 chacune ; mère et père 500,000 chacun.\n\nLe défunt a aussi laissé une épouse : les parts fixes totalisent maintenant 27/24 de la succession, donc le [’awl](/learn/awl) (réduction proportionnelle des parts) réduit chacune d’elles en proportion. Épouse 333,333 ; filles 888,889 chacune ; mère 444,444 ; père 444,444 (arrondi à la roupie la plus proche). C’est le cas de la Minbariyya : on a interrogé Ali ibn Abi Talib à ce sujet alors qu’il était en chaire (minbar), et il a répondu que le huitième de l’épouse était devenu un neuvième.",
+          "Trois filles : les 2/3 sont partagés en trois, 666,667 chacune ; mère et père 500,000 chacun.\n\nLe défunt a aussi laissé une épouse : les parts fixes totalisent maintenant 27/24 de la succession, donc le ['awl](/learn/awl) (réduction proportionnelle des parts) réduit chacune d’elles en proportion. Épouse 333,333 ; filles 888,889 chacune ; mère 444,444 ; père 444,444 (arrondi à la roupie la plus proche). C’est le cas de la Minbariyya : on a interrogé Ali ibn Abi Talib à ce sujet alors qu’il était en chaire (minbar), et il a répondu que le huitième de l’épouse était devenu un neuvième.",
       },
     ],
     faqs: [
@@ -415,7 +415,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       },
       {
         question: "Qu’advient-il de la part de l’épouse dans le cas de la Minbariyya ?",
-        answer: "Son 1/8 est réduit par le ’awl à 3/27, soit 1/9.",
+        answer: "Son 1/8 est réduit par le 'awl à 3/27, soit 1/9.",
       },
     ],
   },

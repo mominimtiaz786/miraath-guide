@@ -66,7 +66,7 @@ export const FR_SEO: SeoDictionary = {
   glossary: {
     title: 'Glossaire des Faraid – asabah, ashab al-furud, hajb et plus',
     description:
-      'Les termes de l’héritage islamique en français simple, avec l’arabe : Faraid, Mirath, Asabah, Ashab al-Furud, Hajb, Kalalah, Awl, Radd et 21 autres.',
+      'Les termes de l’héritage islamique en français simple, avec l’arabe : Faraid, Mirath, Asabah, Ashab al-Furud, Hajb, Kalalah, ’Awl, Radd et 21 autres.',
     keywords: [
       'termes faraid',
       'asabah signification',

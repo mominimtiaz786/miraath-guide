@@ -67,7 +67,7 @@ export const METHODOLOGY_CONTENT_FR: MethodologyContent = {
     'Une fille du fils complète les deux tiers avec une fille',
     'Une sœur devient résiduaire avec une fille et exclut un frère consanguin',
     'Une sœur germaine seule n’exclut pas un frère consanguin',
-    'Kalalah : mari, un frère ou une sœur utérins et un frère germain',
+    'Kalalah : mari, un frère utérin ou une sœur utérine et un frère germain',
     'Mushtaraka (hanafite) : mari, mère, deux frères et sœurs utérins et un frère germain',
     'Le grand-père paternel exclut les frères germains (hanafite)',
     'Le fils d’un frère germain exclut les fils de frères consanguins',

@@ -10,7 +10,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
       'Comment héritent en islam les frères et sœurs germains, consanguins et utérins : quand ils héritent, parts des sœurs, qui exclut qui, exemples chiffrés.',
     difficulty: 'Intermédiaire',
     quickAnswer:
-      'Les frères et sœurs n’héritent que si le défunt n’a laissé ni fils, ni fils du fils, ni père, ni grand-père paternel. Les germains se partagent à raison de 2:1, les consanguins viennent au rang inférieur, et les utérins reçoivent 1/6 ou 1/3, partagé à parts égales.',
+      'Les frères et sœurs n’héritent que si le défunt n’a laissé ni fils, ni fils du fils, ni père, ni grand-père paternel. Les germains partagent à raison de 2:1, les consanguins viennent au rang inférieur, et les utérins reçoivent 1/6 ou 1/3, partagé à parts égales.',
     sections: [
       {
         heading: 'Trois sortes de frères et sœurs',
@@ -64,7 +64,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
       },
       {
         question: 'Les frères et sœurs utérins reçoivent-ils des parts égales ?',
-        answer: 'Oui. Les frères et sœurs utérins se partagent toujours à parts égales : un seul reçoit 1/6 et deux ou plus se partagent 1/3.',
+        answer: 'Oui. Les frères et sœurs utérins partagent toujours à parts égales : un seul reçoit 1/6 et deux ou plus se partagent 1/3.',
       },
       {
         question: 'Que reçoit une sœur germaine lorsque le défunt a laissé une fille ?',
@@ -86,7 +86,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
       {
         heading: 'Exclusion et empêchements',
         body:
-          'Le hajb est l’exclusion ou la réduction de la part d’un héritier parce qu’un parent plus proche lui survit. Il se distingue d’un empêchement à l’héritage, comme l’homicide ou la différence de religion, qui écarte entièrement une personne.\n\nLa différence compte : une personne écartée par un empêchement est traitée comme absente et n’a d’effet sur personne. Une personne exclue par le hajb peut encore réduire la part d’autres héritiers. Deux frères exclus par le père [réduisent quand même la mère](/learn/parents-and-grandparents) de 1/3 à 1/6.',
+          'Le hajb est l’exclusion ou la réduction de la part d’un héritier parce qu’un parent plus proche survit au défunt. Il se distingue d’un empêchement à l’héritage, comme l’homicide ou la différence de religion, qui écarte entièrement une personne.\n\nLa différence compte : une personne écartée par un empêchement est traitée comme absente et n’a d’effet sur personne. Une personne exclue par le hajb peut encore réduire la part d’autres héritiers. Deux frères exclus par le père [réduisent quand même la mère](/learn/parents-and-grandparents) de 1/3 à 1/6.',
       },
       {
         heading: 'Exclusion totale et exclusion partielle',
@@ -101,7 +101,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
       {
         heading: 'Trois principes qui décident qui exclut qui',
         body:
-          'Celui qui est apparenté par l’intermédiaire d’une personne est exclu par cette personne. Le père exclut le grand-père paternel, et le fils exclut le fils du fils. L’exception est la mère : elle n’exclut pas les frères et sœurs utérins, bien qu’ils lui soient apparentés par elle.\n\nLe plus proche exclut le plus éloigné. Un fils exclut un fils du fils ; un frère exclut un neveu ; un neveu exclut un oncle.\n\nÀ degré égal, le lien le plus fort exclut le plus faible. Un frère germain exclut un frère consanguin, parce qu’il est apparenté par les deux parents.',
+          'Celui qui est apparenté par l’intermédiaire d’une personne est exclu par cette personne. Le père exclut le grand-père paternel, et le fils exclut le fils du fils. L’exception est la mère : elle n’exclut pas les frères et sœurs utérins, bien qu’ils soient apparentés au défunt par elle.\n\nLe plus proche exclut le plus éloigné. Un fils exclut un fils du fils ; un frère exclut un neveu ; un neveu exclut un oncle.\n\nÀ degré égal, le lien le plus fort exclut le plus faible. Un frère germain exclut un frère consanguin, parce qu’il est apparenté par les deux parents.',
       },
       {
         heading: 'L’ordre des héritiers résiduaires',
@@ -147,7 +147,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
       },
       {
         question: 'Un fils exclut-il ses cousins et ses neveux ?',
-        answer: 'Oui. Un fils exclut tous les frères du défunt et tous ceux qui leur sont apparentés par eux, y compris les neveux et les cousins.',
+        answer: 'Oui. Un fils exclut tous les frères du défunt et tous ceux qui sont apparentés par eux, y compris les neveux et les cousins.',
       },
     ],
     relatedGlossaryTerms: ['Hajb'],
@@ -253,7 +253,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
       {
         heading: 'Quelles familles augmentent quel dénominateur',
         body:
-          'Le Faraid classique travaille avec sept dénominateurs de base : 2, 3, 4, 6, 8, 12 et 24. Seuls 6, 12 et 24 peuvent augmenter, et seulement selon les schémas suivants (sans enfant ni père, sauf indication contraire) :\n\n6 devient 7 : un mari et deux sœurs germaines (3 + 4).\n\n6 devient 8 : un mari, la mère et deux sœurs germaines (3 + 1 + 4).\n\n6 devient 9 : comme ci-dessus, plus un frère ou une sœur utérin (3 + 1 + 4 + 1).\n\n6 devient 10 : comme ci-dessus, mais avec deux frères et sœurs utérins qui se partagent 1/3 (3 + 1 + 4 + 2).\n\n12 devient 13 : une épouse, la mère et deux sœurs germaines (3 + 2 + 8).\n\n12 devient 15 : un mari, deux filles et les deux parents (3 + 8 + 2 + 2).\n\n12 devient 17 : une épouse, la mère, deux sœurs germaines et deux frères et sœurs utérins (3 + 2 + 8 + 4).\n\n24 devient 27 : la Minbariyya ci-dessus (3 + 16 + 4 + 4).',
+          'Le Faraid classique travaille avec sept dénominateurs de base : 2, 3, 4, 6, 8, 12 et 24. Seuls 6, 12 et 24 peuvent augmenter, et seulement selon les schémas suivants (sans enfant ni père, sauf indication contraire) :\n\n6 devient 7 : un mari et deux sœurs germaines (3 + 4).\n\n6 devient 8 : un mari, la mère et deux sœurs germaines (3 + 1 + 4).\n\n6 devient 9 : comme ci-dessus, plus un frère utérin ou une sœur utérine (3 + 1 + 4 + 1).\n\n6 devient 10 : comme ci-dessus, mais avec deux frères et sœurs utérins qui se partagent 1/3 (3 + 1 + 4 + 2).\n\n12 devient 13 : une épouse, la mère et deux sœurs germaines (3 + 2 + 8).\n\n12 devient 15 : un mari, deux filles et les deux parents (3 + 8 + 2 + 2).\n\n12 devient 17 : une épouse, la mère, deux sœurs germaines et deux frères et sœurs utérins (3 + 2 + 8 + 4).\n\n24 devient 27 : la Minbariyya ci-dessus (3 + 16 + 4 + 4).',
       },
       {
         heading: 'Exemple : le dénominateur 12 porté à 15',
@@ -381,7 +381,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
       {
         heading: 'Comment calculer l’héritage en islam, étape par étape',
         body:
-          '1. Déterminez la succession à partager. Prenez tout ce que possédait le défunt, puis payez les frais funéraires, toutes les dettes (y compris le mahr (dot) impayé d’une épouse) et tout legs dans la limite d’un tiers. Seul ce qui reste est hérité.\n\n2. Dressez la liste de tous les parents vivants au moment du décès : conjoint, enfants, petits-enfants par les fils, parents, grands-parents, frères et sœurs, et ainsi de suite.\n\n3. Retirez toute personne [exclue](/learn/hajb) par un parent plus proche. Un fils, par exemple, exclut tous les frères et sœurs, et un père exclut le grand-père.\n\n4. Donnez à chaque héritier à part fixe sa fraction (1/2, 1/4, 1/8, 2/3, 1/3 ou 1/6). Écrivez-les sur un même dénominateur commun (asl al-mas’ala), par exemple 24, afin que chaque part devienne un nombre entier de parts.\n\n5. Donnez ce qui reste à l’héritier résiduaire le plus proche. Lorsque des fils et des filles le partagent, comptez deux parts pour chaque fils et une pour chaque fille.\n\n6. Vérifiez le total. Si les parts dépassent le dénominateur, portez le dénominateur à ce total ([\'awl](/learn/awl)). Si elles totalisent moins et qu’il n’existe aucun héritier résiduaire, partagez le surplus entre les parents par le sang en proportion de leurs parts ([radd](/learn/radd)).\n\nChaque exemple ci-dessous porte sur une succession à partager de PKR 12,000,000. Les fractions sont les mêmes dans toutes les monnaies : le même calcul s’applique donc à une succession en livres ou en dollars.',
+          '1. Déterminez la succession à partager. Prenez tout ce que possédait le défunt, puis payez les frais funéraires, toutes les dettes (y compris le mahr, ou dot, impayé d’une épouse) et tout legs dans la limite d’un tiers. Seul ce qui reste est hérité.\n\n2. Dressez la liste de tous les parents vivants au moment du décès : conjoint, enfants, petits-enfants par les fils, parents, grands-parents, frères et sœurs, et ainsi de suite.\n\n3. Retirez toute personne [exclue](/learn/hajb) par un parent plus proche. Un fils, par exemple, exclut tous les frères et sœurs, et un père exclut le grand-père.\n\n4. Donnez à chaque héritier à part fixe sa fraction (1/2, 1/4, 1/8, 2/3, 1/3 ou 1/6). Écrivez-les sur un même dénominateur commun (asl al-mas’ala), par exemple 24, afin que chaque part devienne un nombre entier de parts.\n\n5. Donnez ce qui reste à l’héritier résiduaire le plus proche. Lorsque des fils et des filles le partagent, comptez deux parts pour chaque fils et une pour chaque fille.\n\n6. Vérifiez le total. Si les parts dépassent le dénominateur, portez le dénominateur à ce total ([\'awl](/learn/awl)). Si elles totalisent moins et qu’il n’existe aucun héritier résiduaire, partagez le surplus entre les parents par le sang en proportion de leurs parts ([radd](/learn/radd)).\n\nChaque exemple ci-dessous porte sur une succession à partager de PKR 12,000,000. Les fractions sont les mêmes dans toutes les monnaies : le même calcul s’applique donc à une succession en livres ou en dollars.',
       },
       {
         heading: 'Exemple 1 : épouse, deux fils, une fille, père, mère',
@@ -421,7 +421,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
       {
         heading: 'Exemple 8 : épouse, une fille et un frère germain',
         body:
-          'L’épouse 1/8 (il y a un enfant). La fille seule reçoit 1/2. Il n’y a pas de fils : le reliquat va donc au parent mâle le plus proche du côté du père, ici son frère, en tant qu’[héritier résiduaire](/common-cases/wife-daughter-and-brother).\n\nMontants : l’épouse 1,500,000 ; la fille 6,000,000 ; le frère 4,500,000. Si le frère était décédé, le reliquat passerait à un neveu, puis à un oncle paternel ; c’est seulement si aucun d’eux n’existait qu’il reviendrait à la fille par le radd.',
+          'L’épouse 1/8 (il y a un enfant). La fille seule reçoit 1/2. Il n’y a pas de fils : le reliquat va donc au parent mâle le plus proche du côté du père, ici le frère du défunt, en tant qu’[héritier résiduaire](/common-cases/wife-daughter-and-brother).\n\nMontants : l’épouse 1,500,000 ; la fille 6,000,000 ; le frère 4,500,000. Si le frère était décédé, le reliquat passerait à un neveu, puis à un oncle paternel ; c’est seulement si aucun d’eux n’existait qu’il reviendrait à la fille par le radd.',
       },
       {
         heading: 'Erreurs fréquentes dans le calcul de l’héritage',

@@ -7,14 +7,14 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
     metaDescription:
       "Ce que le mari hérite de son épouse en islam : 1/2 ou 1/4, son mahr et ses bijoux, ses droits pendant le mariage, le divorce, exemples en PKR et en £.",
     summary:
-      "Quand le mari hérite de la moitié et quand du quart de la succession de son épouse, ce qui compte comme ses biens, et ce qu’il peut réclamer de son vivant.",
+      "Quand le mari hérite de la moitié et quand du quart de la succession de son épouse, ce qui compte comme ses biens, et ce qu’il peut réclamer tant qu’elle est en vie.",
     quickAnswer:
       "Le mari hérite de 1/2 de la succession de son épouse si elle ne laisse ni enfant ni enfant d’un fils, et de 1/4 si elle en laisse, y compris des enfants d’un mariage précédent. Sa succession comprend son mahr (dot), ses bijoux, les biens de son trousseau et son épargne. Tant qu’elle est en vie, le mariage ne donne au mari aucune part de ses biens.",
     sections: [
       {
         heading: "La règle coranique",
         body:
-          "[La sourate An-Nisa, verset 12](https://quran.com/4/12) commence par le mari : il reçoit « la moitié de ce que laissent vos épouses, si elles n’ont pas d’enfant », et le quart si elles en ont, après exécution d’un legs ou paiement d’une dette.\n\nDeux détails tranchent la plupart des cas. D’abord, « enfant » désigne tout fils ou toute fille de l’épouse, ou un enfant d’un fils, que le mari en soit le père ou non : ses enfants d’un mariage précédent réduisent donc eux aussi le mari à 1/4. Les enfants de sa fille, non. Ensuite, sa fraction est prélevée sur l’actif net successoral de l’épouse, après ses frais funéraires, ses dettes et tout legs valable.",
+          "[La sourate An-Nisa, verset 12](https://quran.com/4/12) commence par le mari : il reçoit « la moitié de ce que laissent vos épouses, si elles n’ont pas d’enfant », et le quart si elles en ont, après exécution d’un legs ou paiement d’une dette.\n\nDeux détails tranchent la plupart des cas. D’abord, « enfant » désigne tout fils ou toute fille de l’épouse, ou un enfant d’un fils, que le mari en soit le père ou non : ses enfants d’un mariage précédent réduisent donc eux aussi la part du mari à 1/4. Les enfants de sa fille, non. Ensuite, la fraction du mari est prélevée sur l’actif net successoral de l’épouse, après ses frais funéraires, ses dettes et tout legs valable.",
       },
       {
         heading: "La part du mari en un coup d’œil",
@@ -40,7 +40,7 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
             [
               "Mari, la mère de l’épouse, un frère germain",
               "1/2 = 6,000,000",
-              "Mère 4,000,000 (1/3, car un seul frère ou une seule sœur ne la réduit pas) ; frère 2,000,000",
+              "Mère 4,000,000 (1/3, car un seul frère ou une seule sœur ne réduit pas sa part) ; frère 2,000,000",
             ],
             ["Mari et le fils de l’épouse issu d’un mariage précédent", "1/4 = 3,000,000", "Fils 9,000,000"],
             [
@@ -51,7 +51,7 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
             [
               "Mari et une fille",
               "1/4 = 3,000,000",
-              "Fille 9,000,000 (sa 1/2 plus l’excédent qui lui est restitué par le radd)",
+              "Fille 9,000,000 (sa part de 1/2 plus l’excédent qui lui est restitué par le radd)",
             ],
           ],
         },
@@ -70,12 +70,12 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
       {
         heading: "Le mahr après le décès de l’épouse",
         body:
-          "Une croyance répandue veut que le mahr revienne au mari au décès de son épouse. Il n’en est rien. Le mahr qui lui a été donné est devenu sa propriété : il est donc partagé entre tous ses héritiers. Si un terrain d’une valeur de PKR 1,200,000 était son mahr et qu’elle laisse son mari, un fils et une fille, le mari reçoit 300,000 de sa valeur, le fils 600,000 et la fille 300,000.\n\nS’il ne lui a jamais versé son mahr, c’est une dette qu’il doit à sa succession. Supposons qu’il lui devait PKR 1,000,000 et qu’elle a laissé des enfants : son propre quart de cette somme est de 250,000, de sorte qu’en pratique il verse les 750,000 restants à ses autres héritiers.",
+          "Une croyance répandue veut que le mahr revienne au mari au décès de son épouse. Il n’en est rien. Le mahr qui lui a été donné est devenu sa propriété : il est donc partagé entre tous ses héritiers. Si un terrain d’une valeur de PKR 1,200,000 était son mahr et qu’elle laisse son mari, un fils et une fille, le mari reçoit 300,000 de sa valeur, le fils 600,000 et la fille 300,000.\n\nS’il ne lui a jamais versé son mahr, c’est une dette qu’il doit à la succession de son épouse. Supposons qu’il lui ait dû PKR 1,000,000 et qu’elle ait laissé des enfants : le quart qui revient au mari sur cette somme est de 250,000, de sorte qu’en pratique il verse les 750,000 restants aux autres héritiers de celle-ci.",
       },
       {
-        heading: "Le mari peut-il réclamer les biens de son épouse de son vivant ?",
+        heading: "Le mari peut-il réclamer les biens de son épouse tant qu’elle est en vie ?",
         body:
-          "Non. Le droit islamique maintient séparés les biens des époux. Son salaire, son épargne, ses bijoux et tout bien à son nom n’appartiennent qu’à elle, et elle n’a aucune obligation de les dépenser pour le foyer ; l’entretien de la famille est l’obligation du mari. Il ne peut ni vendre ni mettre en gage ses bijoux sans son libre consentement, et l’argent qu’elle lui prête est une dette qu’il doit rembourser.\n\nIl en va de même après un divorce : il n’a aucun droit sur ses biens, et tout mahr impayé lui reste dû.",
+          "Non. Le droit islamique maintient séparés les biens des époux. Son salaire, son épargne, ses bijoux et tout bien à son nom n’appartiennent qu’à elle, et elle n’a aucune obligation de les dépenser pour le foyer ; l’entretien de la famille est l’obligation du mari. Il ne peut ni vendre ni mettre en gage ses bijoux sans son libre consentement, et l’argent qu’elle lui prête est une dette qu’il doit rembourser.\n\nIl en va de même après un divorce : le mari n’a aucun droit sur les biens de son épouse, et tout mahr impayé reste dû à celle-ci.",
       },
       {
         heading: "Quand le mari n’hérite pas",
@@ -103,16 +103,16 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
       {
         question: "Le mari reçoit-il les bijoux de son épouse après sa mort ?",
         answer:
-          "Pas tous. Ses bijoux font partie de sa succession, et il n’en prend que sa part de 1/2 ou de 1/4 de leur valeur. Le reste revient à ses enfants, à ses parents ou à ses autres héritiers.",
+          "Pas tous. Ses bijoux font partie de sa succession, et il ne prend que sa part de 1/2 ou de 1/4 de leur valeur. Le reste revient à ses enfants, à ses parents ou à ses autres héritiers.",
       },
       {
         question: "Le mari peut-il reprendre le mahr après la mort de son épouse ?",
         answer:
-          "Non. Le mahr versé était sa propriété et il est partagé entre ses héritiers. Le mari n’en hérite que sa part, comme pour tout autre bien.",
+          "Non. Le mahr versé était sa propriété et il est partagé entre ses héritiers. Le mari n’en reçoit que sa part, comme pour tout autre bien.",
       },
       {
         question: "Les enfants de l’épouse issus d’un mariage précédent réduisent-ils la part du mari ?",
-        answer: "Oui. Tout enfant de l’épouse, de quelque mari qu’il soit, le fait passer de 1/2 à 1/4.",
+        answer: "Oui. Tout enfant de l’épouse, de quelque mari qu’il soit, fait passer la part du mari de 1/2 à 1/4.",
       },
       {
         question: "Le mari a-t-il part à l’excédent si l’épouse ne laisse qu’une fille ?",
@@ -224,7 +224,7 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
         table: {
           headers: ["Rang", "Héritier résiduaire"],
           rows: [
-            ["1", "Fils, puis fils du fils et descendants plus éloignés"],
+            ["1", "Fils, puis fils du fils et plus bas en ligne masculine"],
             ["2", "Père, puis grand-père paternel"],
             ["3", "Frère germain, puis frère consanguin"],
             ["4", "Fils du frère germain, puis fils du frère consanguin"],
@@ -258,7 +258,7 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
       {
         question: "Puis-je résoudre un cas avec le tableau seul ?",
         answer:
-          "Pour la plupart des familles, oui. Les cas où les parts dépassent la succession (’awl), ou n’y suffisent pas sans héritier résiduaire (radd), demandent une étape supplémentaire, que le calculateur applique automatiquement.",
+          "Pour la plupart des familles, oui. Les cas où les parts dépassent la succession (’awl), ou lui restent inférieures en l’absence d’héritier résiduaire (radd), demandent une étape supplémentaire, que le calculateur applique automatiquement.",
       },
       {
         question: "Le tableau s’applique-t-il à l’héritage chiite ?",
@@ -280,7 +280,7 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
       {
         heading: "Ce que signifie wasiyyah",
         body:
-          "Wasiyyah désigne une instruction qu’une personne laisse pour qu’elle soit exécutée après sa mort. En matière d’héritage, il s’agit généralement d’un legs de biens, mais une wasiyyah peut aussi porter sur des volontés non financières : qui doit laver et enterrer le corps, qui doit s’occuper des jeunes enfants, ou quelles dettes et quels dépôts confiés doivent être réglés.\n\nAvant les versets de l’héritage, [le verset 2:180 du Coran](https://quran.com/2/180) imposait un legs en faveur des parents et des proches. Une fois que la sourate An-Nisa eut fixé la part de chaque héritier, les savants ont considéré que cette obligation ne s’applique plus aux héritiers ; ce qui demeure, c’est le legs en faveur d’autres personnes, que les versets de l’héritage mentionnent à deux reprises : les parts s’appliquent « après exécution du legs qu’il a fait, ou paiement d’une dette ».",
+          "Wasiyyah désigne une instruction qu’une personne laisse pour qu’elle soit exécutée après sa mort. En matière d’héritage, il s’agit généralement d’un legs de biens, mais une wasiyyah peut aussi porter sur des volontés non financières : qui doit laver et enterrer le corps, qui doit s’occuper des jeunes enfants, ou quelles dettes et quels dépôts confiés doivent être réglés.\n\nAvant les versets de l’héritage, [le verset 2:180 du Coran](https://quran.com/2/180) imposait un legs en faveur des parents et des proches. Une fois que la sourate An-Nisa eut fixé la part de chaque héritier, les savants ont considéré que cette obligation ne s’applique plus aux héritiers ; ce qui demeure, c’est le legs en faveur d’autres personnes, que les versets de l’héritage mentionnent à deux reprises : les parts s’appliquent « après exécution du legs ou paiement d’une dette ».",
       },
       {
         heading: "La limite du tiers",
@@ -300,18 +300,18 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
           "Recommandé (mustahabb) : en faveur de proches qui n’héritent pas, comme des petits-enfants orphelins, ou d’œuvres caritatives, surtout lorsque les héritiers sont à l’aise.",
           "Permis (mubah) : en faveur d’un non-héritier qui n’est pas dans le besoin, comme un ami.",
           "Déconseillé (makruh) : un legs important lorsque la succession est modeste et que les héritiers sont pauvres.",
-          "Interdit (haram) : un legs destiné à nuire aux héritiers ou à financer quelque chose de péché. Le verset 4:12 du Coran subordonne les legs à l’absence de préjudice.",
+          "Interdit (haram) : un legs destiné à nuire aux héritiers ou à financer un péché. Le verset 4:12 du Coran subordonne les legs à l’absence de préjudice.",
         ],
       },
       {
-        heading: "Qui une wasiyyah peut aider",
+        heading: "Qui peut bénéficier d’une wasiyyah",
         body:
           "Comme les héritiers ont déjà des parts fixes, le legs est l’outil pour toutes les autres personnes que l’on souhaite soutenir : des petits-enfants dont le parent est mort le premier, un enfant adopté, les enfants de son conjoint, une bru (épouse du fils) qui a pris soin de la personne, des proches non musulmans, un employé de maison, une mosquée, une école ou une œuvre caritative. Chacun d’eux peut recevoir une partie du tiers ; aucun n’hérite de droit.",
       },
       {
         heading: "Exemple pratique",
         body:
-          "Un homme laisse une épouse, un fils et une fille, et PKR 9,000,000 après les frais funéraires et les dettes. Son testament lègue PKR 3,000,000 à une œuvre pour orphelins, soit exactement un tiers : le legs est donc versé intégralement. Les 6,000,000 restants sont partagés selon le Faraid : épouse 1/8 = 750,000 ; fils 3,500,000 ; fille 1,750,000.\n\nSi le testament avait laissé PKR 4,000,000 à l’œuvre, le legs aurait été ramené à 3,000,000, sauf si les trois héritiers avaient accepté, après son décès, de laisser partir les 1,000,000 supplémentaires.",
+          "Un homme laisse une épouse, un fils et une fille, et PKR 9,000,000 après les frais funéraires et les dettes. Son testament lègue PKR 3,000,000 à une œuvre pour orphelins, soit exactement un tiers : le legs est donc versé intégralement. Les 6,000,000 restants sont partagés selon le Faraid : épouse 1/8 = 750,000 ; fils 3,500,000 ; fille 1,750,000.\n\nSi le testament avait laissé PKR 4,000,000 à l’œuvre, le legs aurait été ramené à 3,000,000, sauf si les trois héritiers avaient accepté, après son décès, de laisser verser les 1,000,000 supplémentaires.",
       },
       {
         heading: "Comment rédiger une wasiyyah",
@@ -328,7 +328,7 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
       {
         heading: "Si vous vivez au Royaume-Uni, aux États-Unis ou au Canada",
         body:
-          "Sans testament valable, une succession est partagée selon les règles locales de succession ab intestat (sans testament), et non selon le Faraid. Un musulman qui souhaite que les parts islamiques s’appliquent a généralement besoin d’un testament établi selon le droit local, qui laisse la succession dans ces proportions, tout legs restant dans la limite du tiers. Le résultat du [calculateur](/) indique les parts qu’un tel testament suivrait. Faites-le rédiger ou vérifier par un juriste local (solicitor) afin qu’il soit juridiquement valable.",
+          "Sans testament valable, une succession est partagée selon les règles locales de succession ab intestat (sans testament), et non selon le Faraid. Un musulman qui souhaite que les parts islamiques s’appliquent a généralement besoin d’un testament établi selon le droit local, qui laisse la succession dans ces proportions, tout legs restant dans la limite du tiers. Le résultat du [calculateur](/) indique les parts qu’un tel testament suivrait. Faites-le rédiger ou vérifier par un avocat ou un notaire local afin qu’il soit juridiquement valable.",
       },
     ],
     faqs: [
@@ -345,7 +345,7 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
       {
         question: "Est-il obligatoire de rédiger une wasiyyah ?",
         answer:
-          "Elle est obligatoire lorsque vous détenez des dépôts ou devez des dettes ou des obligations religieuses que d’autres ignorent. Sinon, elle est recommandée, et pour les musulmans qui vivent là où le droit local ignore le Faraid, c’est le seul moyen de s’assurer que les parts seront respectées.",
+          "Elle est obligatoire lorsque vous détenez des dépôts ou avez des dettes ou des obligations religieuses que d’autres ignorent. Sinon, elle est recommandée, et pour les musulmans qui vivent là où le droit local ignore le Faraid, c’est le seul moyen de s’assurer que les parts seront respectées.",
       },
       {
         question: "Puis-je laisser de l’argent à mes petits-enfants si leur père est décédé ?",
@@ -402,7 +402,7 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
           headers: ["", "Hiba (donation)", "Héritage (mirath)", "Wasiyyah (legs)"],
           rows: [
             ["Prise d’effet", "Du vivant, à la prise de possession", "Au décès", "Au décès"],
-            ["Montant", "Tout montant des biens propres du donateur", "Parts fixes du Faraid", "Jusqu’au tiers après les dettes"],
+            ["Montant", "Tout montant des propres biens du donateur", "Parts fixes du Faraid", "Jusqu’au tiers après les dettes"],
             [
               "Peut bénéficier à un héritier ?",
               "Oui, avec équité entre les enfants",
@@ -421,12 +421,12 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
       {
         heading: "Une donation peut-elle être reprise ?",
         body:
-          "Reprendre une donation est fortement réprouvé : le Prophète (paix et bénédictions sur lui) l’a comparé à un chien qui revient à son vomi (Sahih al-Bukhari). Dans l’école hanafite, une donation parfaite ne peut pas du tout être révoquée lorsqu’elle a été faite à un conjoint ou à un proche parent par le sang comme un enfant, un parent, un frère ou une sœur, lorsqu’une contrepartie a été donnée, ou une fois que le bien donné a été vendu, consommé ou substantiellement transformé.",
+          "Reprendre une donation est fortement réprouvé : le Prophète (paix et bénédictions sur lui) l’a comparé à un chien qui revient à son vomi (Sahih al-Bukhari). Dans l’école hanafite, une donation parfaite ne peut pas du tout être révoquée lorsqu’elle a été faite à un conjoint ou à un proche par le sang comme un enfant, un parent, un frère ou une sœur, lorsqu’une contrepartie a été donnée, ou une fois que le bien donné a été vendu, consommé ou substantiellement transformé.",
       },
       {
         heading: "Une donation reste à la personne qui l’a reçue",
         body:
-          "Lorsque le bénéficiaire meurt à son tour, la donation fait partie de sa succession, et non de celle du donateur. Si un fils a donné des bijoux en or à sa mère et qu’elle meurt avant lui, les bijoux sont à elle et sont partagés entre ses héritiers ; il ne les reprend pas. Pour des bijoux d’une valeur de PKR 2,000,000, si elle laisse son mari, deux fils et une fille, le mari prend 500,000, chaque fils 600,000 (le donateur compris) et la fille 300,000.",
+          "Lorsque le bénéficiaire meurt par la suite, la donation fait partie de sa succession, et non de celle du donateur. Si un fils a donné des bijoux en or à sa mère et qu’elle meurt avant lui, les bijoux sont à elle et sont partagés entre ses héritiers ; il ne les reprend pas. Pour des bijoux d’une valeur de PKR 2,000,000, si elle laisse son mari, deux fils et une fille, le mari prend 500,000, chaque fils 600,000 (le donateur compris) et la fille 300,000.",
       },
     ],
     faqs: [
@@ -460,11 +460,11 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
     title: "Qui ne peut pas hériter en islam : empêchements et proches non héritiers",
     metaTitle: "Qui ne peut pas hériter en islam ? Empêchements et non-héritiers",
     metaDescription:
-      "Qui ne peut pas hériter en islam : empêchements comme le meurtre et la différence de religion, enfants adoptés, beaux-enfants, alliés, et le recours au legs.",
+      "Qui ne peut pas hériter en islam : empêchements comme l’homicide et la différence de religion, enfants adoptés, beaux-enfants, alliés, et le recours au legs.",
     summary:
       "Les personnes que le droit islamique exclut de l’héritage, pourquoi, et comment une famille peut tout de même pourvoir à leurs besoins.",
     quickAnswer:
-      "Deux empêchements à l’héritage (mawani’) privent totalement un proche de toute part : avoir tué illégalement le défunt, et une différence de religion. Par ailleurs, certaines personnes proches ne sont pas héritières faute de lien de sang ou de mariage, notamment les enfants adoptés, les enfants du conjoint, les parents de lait et la belle-famille. Toute personne qui ne peut pas hériter peut tout de même recevoir jusqu’au tiers de la succession par legs, ou des donations du vivant de la personne.",
+      "Deux empêchements à l’héritage (mawani’) privent totalement un proche de toute part : avoir tué illégalement le défunt, et une différence de religion. Par ailleurs, certaines personnes proches ne sont pas héritières faute de lien de sang ou de mariage, notamment les enfants adoptés, les enfants du conjoint, les parents de lait et la belle-famille. Toute personne qui ne peut pas hériter peut tout de même recevoir jusqu’au tiers de la succession par legs, ou des donations du vivant du défunt.",
     sections: [
       {
         heading: "Trois raisons différentes pour lesquelles une personne ne reçoit rien",
@@ -506,7 +506,7 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
       {
         heading: "Exemple pratique : un fils adopté",
         body:
-          "Un homme meurt en laissant son épouse, un frère, cinq sœurs et un fils adopté, avec PKR 20,000,000 après les dettes. Il n’avait pas d’enfants biologiques.\n\nLe fils adopté n’est pas héritier : l’épouse prend donc 1/4 (pas d’enfant) : 5,000,000. Le frère et les sœurs se partagent les 15,000,000 restants comme héritiers résiduaires (asabah), le frère prenant deux parts et chaque sœur une. Cela fait sept parts : le frère reçoit environ 4,285,714 et chaque sœur environ 2,142,857.\n\nSi l’homme avait laissé un testament attribuant à son fils adopté jusqu’au tiers (PKR 6,666,667 au plus), ce legs aurait été versé en premier et les parts calculées sur le reste.",
+          "Un homme meurt en laissant son épouse, un frère, cinq sœurs et un fils adopté, avec PKR 20,000,000 après les dettes. Il n’avait pas d’enfants biologiques.\n\nLe fils adopté n’est pas héritier ; l’épouse prend donc 1/4 (pas d’enfant) : 5,000,000. Le frère et les sœurs se partagent les 15,000,000 restants comme héritiers résiduaires (asabah), le frère prenant deux parts et chaque sœur une. Cela fait sept parts : le frère reçoit environ 4,285,714 et chaque sœur environ 2,142,857.\n\nSi l’homme avait laissé un testament attribuant à son fils adopté jusqu’au tiers (PKR 6,666,667 au plus), ce legs aurait été versé en premier et les parts calculées sur le reste.",
       },
       {
         heading: "Comment pourvoir aux besoins de quelqu’un qui ne peut pas hériter",

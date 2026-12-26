@@ -46,7 +46,7 @@ export const HOME_CONTENT_FR: HomeContent = {
     { heir: 'Fils', share: 'Reliquat', when: 'Prend ce qui reste après les parts fixes, soit le double de la part de chaque fille' },
     { heir: 'Fille', share: '1/2, 2/3 ou reliquat', when: '1/2 seule, 2/3 partagés entre deux filles ou plus, ou la moitié de la part d’un fils lorsqu’il y a un fils' },
     { heir: 'Mère', share: '1/6 ou 1/3', when: '1/6 s’il y a un enfant ou deux frères et sœurs ou plus ; 1/3 du reliquat avec un conjoint et le père' },
-    { heir: 'Père', share: '1/6, 1/6 + reliquat, ou reliquat', when: 'Dépend de la présence d’un fils, de filles seulement, ou d’aucun enfant survivant' },
+    { heir: 'Père', share: '1/6, 1/6 + reliquat, ou reliquat', when: 'Dépend de la présence d’un fils, de filles seulement, ou de l’absence d’enfant survivant' },
     { heir: 'Grand-mère', share: '1/6', when: 'Seulement si la mère est décédée ; deux grands-mères se la partagent' },
     { heir: 'Sœur germaine', share: '1/2, 2/3 ou reliquat', when: 'Seulement s’il n’y a ni fils, ni père, ni grand-père paternel' },
     { heir: 'Frères et sœurs utérins', share: '1/6 ou 1/3', when: 'Seulement s’il n’y a ni enfant, ni père, ni grand-père ; hommes et femmes partagent à parts égales' },

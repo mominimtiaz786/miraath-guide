@@ -38,12 +38,12 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   // Mère / grand-mère
   'mother.reduced': {
     simple: 'La mère reçoit un sixième, car le défunt a laissé des descendants, ou deux frères et sœurs ou plus (même si ces frères et sœurs n’héritent pas eux-mêmes).',
-    detailed: "Le Coran (4:11) réduit la part de la mère de 1/3 à 1/6 lorsque le défunt laisse un enfant, un enfant d’un fils, ou deux frères et sœurs ou plus, de quelque type que ce soit. Les frères et sœurs comptent pour cette règle même lorsqu’le père ou le grand-père paternel les exclut de l’héritage.",
+    detailed: "Le Coran (4:11) réduit la part de la mère de 1/3 à 1/6 lorsque le défunt laisse un enfant, un enfant d’un fils, ou deux frères et sœurs ou plus, de quelque type que ce soit. Les frères et sœurs comptent pour cette règle même lorsque le père ou le grand-père paternel les exclut de l’héritage.",
     sourceRefs: ['quran-4-11'],
   },
   'mother.full': {
-    simple: 'La mère reçoit un tiers, car le défunt n’a laissé aucun descendant et moins de deux frères et sœurs.',
-    detailed: 'Le Coran (4:11) donne à la mère 1/3 lorsqu’il n’y a ni enfant, ni enfant d’un fils, et moins de deux frères et sœurs, de quelque type que ce soit.',
+    simple: 'La mère reçoit un tiers, car le défunt n’a laissé aucun descendant et a laissé moins de deux frères et sœurs.',
+    detailed: 'Le Coran (4:11) donne à la mère 1/3 lorsqu’il n’y a ni enfant ni enfant d’un fils, et qu’il y a moins de deux frères et sœurs, de quelque type que ce soit.',
     sourceRefs: ['quran-4-11'],
   },
   'grandmother.pool': {
@@ -97,7 +97,7 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   },
   'sonsDaughter.single': {
     simple: 'La fille du fils suit la règle de la fille et reçoit la moitié, puisqu’il n’y a ni fille, ni fils, ni fils du fils.',
-    detailed: 'En l’absence de fille, une fille du fils unique prend la part fixe de 1/2 de la fille.',
+    detailed: 'En l’absence de fille, une seule fille du fils prend la part fixe de 1/2 de la fille.',
     sourceRefs: ['quran-4-11'],
   },
   'sonsDaughter.multiple': {
@@ -254,7 +254,7 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   },
   'blocked.siblingsByFatherFigure': {
     simple: 'Les frères et sœurs de tout type sont exclus de l’héritage par le père ou le grand-père paternel.',
-    detailed: "Selon la position hanafite, le père ou le grand-père paternel vivante (le père ou, en son absence, le grand-père paternel) exclut tous les frères et sœurs (germains, consanguins et utérins) ainsi que tous ceux qui viennent après eux dans la chaîne résiduaire.",
+    detailed: "Selon la position hanafite, un père vivant (ou, en son absence, le grand-père paternel vivant) exclut tous les frères et sœurs (germains, consanguins et utérins) ainsi que tous ceux qui viennent après eux dans la chaîne résiduaire.",
     sourceRefs: ['quran-4-11'],
   },
   'blocked.siblingsByMaleDescendant': {

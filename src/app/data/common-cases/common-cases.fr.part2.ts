@@ -78,9 +78,9 @@ export const FR_CASE_TEXT_PART2: Record<string, CaseText> = {
     ],
     blockedHeirs: [],
     calculationSteps: [
-      "Deux frères et sœurs ou plus (ici, les sœurs) réduisent la mère à son 1/6, même si aucun descendant ne la concurrence.",
+      "Deux frères et sœurs ou plus (ici, les sœurs) réduisent la part de la mère à son 1/6, même si aucun descendant ne la concurrence.",
       "Deux sœurs germaines ou plus, sans frère germain, se partagent une part fixe de 2/3.",
-      "Total fixe : 1/6 + 2/3 = 5/6. Reliquat : 1/6.",
+      "Total des parts fixes : 1/6 + 2/3 = 5/6. Reliquat : 1/6.",
       "Aucun héritier résiduaire n’existe pour réclamer le reliquat, il est donc rendu (radd) proportionnellement : la mère et les sœurs étaient dans un rapport de 1:4.",
       "Mère : 1/6 + (1/6 x 1/5) = 1/5. Sœurs : 2/3 + (1/6 x 4/5) = 4/5.",
     ],
@@ -111,13 +111,13 @@ export const FR_CASE_TEXT_PART2: Record<string, CaseText> = {
     ],
     blockedHeirs: [],
     calculationSteps: [
-      "Mari (pas de descendant) : 1/2. Mère (2+ frères et sœurs la réduisent) : 1/6. Sœurs germaines (2+, pas de frère) : 2/3.",
+      "Mari (pas de descendant) : 1/2. Mère (2+ frères et sœurs réduisent sa part) : 1/6. Sœurs germaines (2+, pas de frère) : 2/3.",
       "Dénominateur commun 6 : mari 3/6, mère 1/6, sœurs 4/6 - total 8/6, ce qui dépasse 1.",
       "Le 'awl multiplie chaque part par 6/8 : mari 3/6 x 6/8 = 3/8, mère 1/6 x 6/8 = 1/8, sœurs 4/6 x 6/8 = 1/2.",
       "Nouveau total : 3/8 + 1/8 + 1/2 = 1 (désormais exprimé sur un dénominateur de 8 au lieu de 6).",
     ],
     ruleExplanation:
-      "Le 'awl s’applique lorsque les parts fixes seules dépassent la succession entière. Chaque héritier à part fixe, conjoint compris, est réduit selon le même rapport, de sorte que le total revient exactement à un.",
+      "Le 'awl s’applique lorsque les parts fixes seules dépassent la succession entière. La part de chaque héritier à part fixe, conjoint compris, est réduite selon le même rapport, de sorte que le total revient exactement à un.",
     relatedConcepts: ["'Awl", "Ashab al-Furud"],
   },
   'radd-example': {
@@ -141,7 +141,7 @@ export const FR_CASE_TEXT_PART2: Record<string, CaseText> = {
     calculationSteps: [
       "L’épouse prend sa part fixe de 1/8 (un descendant est présent).",
       "La fille prend sa part fixe de 1/2 (pas de fils).",
-      "Total fixe : 1/8 + 1/2 = 5/8. Reliquat : 3/8.",
+      "Total des parts fixes : 1/8 + 1/2 = 5/8. Reliquat : 3/8.",
       "Il n’existe aucun héritier résiduaire, le reliquat est donc rendu (radd), mais seulement aux héritiers par le sang, jamais au conjoint.",
       "La fille est la seule héritière à part fixe autre que le conjoint ; elle reçoit donc la totalité du surplus de 3/8 : 1/2 + 3/8 = 7/8.",
     ],
@@ -162,7 +162,7 @@ export const FR_CASE_EXTRAS_TEXT_PART2: Record<string, CaseExtrasText> = {
       {
         heading: "Pourquoi les frères et sœurs héritent ici",
         body:
-          "Ce cas relève de la [kalalah](/learn/kalalah) : le défunt n’a laissé ni enfant, ni enfant de fils, ni père, ni grand-père paternel, de sorte que les frères et sœurs héritent de toute la succession. Le verset [Coran 4:176](https://quran.com/4/176) accorde aux frères et sœurs germains le même rapport de 2:1 qu’aux fils et aux filles. Dans l’école hanafite, le grand-père paternel exclut les frères et sœurs exactement comme le père ; les autres écoles permettent aux frères et sœurs de partager avec lui.",
+          "Ce cas relève du [kalalah](/learn/kalalah) : le défunt n’a laissé ni enfant, ni enfant de fils, ni père, ni grand-père paternel, de sorte que les frères et sœurs héritent de toute la succession. Le verset [Coran 4:176](https://quran.com/4/176) accorde aux frères et sœurs germains le même rapport de 2:1 qu’aux fils et aux filles. Dans l’école hanafite, le grand-père paternel exclut les frères et sœurs exactement comme le père ; les autres écoles permettent aux frères et sœurs de partager avec lui.",
       },
       {
         heading: "Si le défunt était marié",
@@ -177,7 +177,7 @@ export const FR_CASE_EXTRAS_TEXT_PART2: Record<string, CaseExtrasText> = {
       {
         heading: "Ce qui change si la famille est différente (succession de PKR 1,500,000)",
         body:
-          "La mère est aussi en vie : deux frères et sœurs la réduisent à 1/6 = 250,000. Les 1,250,000 restants sont partagés à 2:1 : frère 833,333, sœur 416,667.\n\nLe père est en vie : il prend tout, et le frère comme la sœur sont exclus.\n\nSeule la sœur survit : elle prend sa part fixe de 1/2, et l’autre moitié lui revient par le radd (retour du surplus), de sorte qu’elle reçoit toute la succession.",
+          "La mère est aussi en vie : deux frères et sœurs réduisent sa part à 1/6 = 250,000. Les 1,250,000 restants sont partagés à 2:1 : frère 833,333, sœur 416,667.\n\nLe père est en vie : il prend tout, et le frère comme la sœur sont exclus.\n\nSeule la sœur survit : elle prend sa part fixe de 1/2, et l’autre moitié lui revient par le radd (retour du surplus), de sorte qu’elle reçoit toute la succession.",
       },
     ],
     faqs: [
@@ -210,19 +210,19 @@ export const FR_CASE_EXTRAS_TEXT_PART2: Record<string, CaseExtrasText> = {
   'sister-with-a-daughter': {
     metaTitle: "Part de la sœur en présence d’une fille en islam",
     metaDescription:
-      "Pourquoi la sœur germaine du défunt hérite avec sa fille en islam, pourquoi elle prend le reliquat plutôt qu’une moitié fixe, et exemples chiffrés.",
+      "Pourquoi la sœur germaine hérite avec la fille du défunt en islam, pourquoi elle prend le reliquat plutôt qu’une moitié fixe, et exemples chiffrés.",
     quickAnswer:
       "La fille prend sa part fixe de 1/2. La sœur germaine du défunt devient héritière résiduaire grâce à la fille et prend l’autre 1/2.",
     sections: [
       {
         heading: "Résiduaire « avec autrui »",
         body:
-          "Une sœur germaine a normalement une part fixe. Lorsque le défunt laisse une fille (ou une fille du fils) et pas de fils, la sœur prend plutôt ce qui reste après la part de la fille. Les savants appellent cela [asabah ma'a al-ghayr](/learn/full-and-half-siblings). Cela repose sur le jugement d’Abdullah ibn Mas'ud, rapporté dans Sahih al-Bukhari, qui déclara suivre le propre jugement du Prophète : la fille prit la moitié, la fille du fils un sixième, et la sœur le reste.",
+          "Une sœur germaine a normalement une part fixe. Lorsque le défunt laisse une fille (ou une fille du fils) et pas de fils, la sœur prend plutôt ce qui reste après la part de la fille. Les savants appellent cela [asabah ma'a al-ghayr](/learn/full-and-half-siblings). Cela repose sur le jugement d’Abdullah ibn Mas'ud (rapporté dans Sahih al-Bukhari), qui déclara suivre le propre jugement du Prophète (paix et bénédictions sur lui) : la fille prit la moitié, la fille du fils un sixième, et la sœur le reste.",
       },
       {
         heading: "Pourquoi elle prend le reliquat et non une moitié fixe",
         body:
-          "Dans cette famille, la réponse est la même dans les deux cas : moitié-moitié. La différence apparaît dès qu’on ajoute une épouse. En tant qu’héritière résiduaire, la sœur prend ce qui reste après le 1/8 de l’épouse et le 1/2 de la fille : sur PKR 2,000,000, cela donne épouse 250,000, fille 1,000,000, sœur 750,000.\n\nSi elle gardait plutôt une moitié fixe, les parts totaliseraient 9/8 et le 'awl (réduction proportionnelle des parts) réduirait tout le monde, l’épouse et la fille comprises : environ 222,222, 888,889 et 888,889. La règle selon laquelle une sœur devient résiduaire avec une fille protège les parts entières de la fille et de la veuve.",
+          "Dans cette famille, la réponse est la même dans les deux cas : moitié-moitié. La différence apparaît dès qu’on ajoute une épouse. En tant qu’héritière résiduaire, la sœur prend ce qui reste après le 1/8 de l’épouse et le 1/2 de la fille : sur PKR 2,000,000, cela donne épouse 250,000, fille 1,000,000, sœur 750,000.\n\nSi elle gardait plutôt une moitié fixe, les parts totaliseraient 9/8 et le 'awl (réduction proportionnelle des parts) réduirait toutes les parts, celles de l’épouse et de la fille comprises : environ 222,222, 888,889 et 888,889. La règle selon laquelle une sœur devient résiduaire avec une fille protège les parts entières de la fille et de la veuve.",
       },
       {
         heading: "Avec une fille et une fille du fils",
@@ -269,12 +269,12 @@ export const FR_CASE_EXTRAS_TEXT_PART2: Record<string, CaseExtrasText> = {
       {
         heading: "Comment le surplus est rendu",
         body:
-          "Les parts fixes ici (1/6 pour la mère, 2/3 pour les sœurs) ne totalisent que 5/6, et aucun héritier résiduaire ne peut prendre le reste. Le [radd](/learn/radd) rend le surplus aux héritiers à part fixe proportionnellement à leurs parts. Le 1/6 de la mère et les 4/6 des sœurs sont dans un rapport de 1 à 4 : la succession est donc divisée en 5 parts, une pour la mère, quatre pour les sœurs.",
+          "Les parts fixes ici (1/6 pour la mère, 2/3 pour les sœurs) ne totalisent que 5/6, et il n’y a aucun héritier résiduaire pour prendre le reste. Le [radd](/learn/radd) rend le surplus aux héritiers à part fixe proportionnellement à leurs parts. Le 1/6 de la mère et les 4/6 des sœurs sont dans un rapport de 1 à 4 : la succession est donc divisée en 5 parts, une pour la mère, quatre pour les sœurs.",
       },
       {
         heading: "Une sœur au lieu de deux",
         body:
-          "Le nombre de sœurs modifie la part de la mère en plus de la leur. Avec une seule sœur germaine, la mère n’est pas réduite : elle prend 1/3, et la sœur 1/2. Ces parts totalisent 5/6, et le radd divise donc toute la succession dans le rapport de 2 à 3. Sur PKR 1,000,000, la mère reçoit 400,000 et la sœur 600,000, soit le double des 200,000 de la mère dans le cas des deux sœurs.",
+          "Le nombre de sœurs modifie la part de la mère en plus de la leur. Avec une seule sœur germaine, la part de la mère n’est pas réduite : elle prend 1/3, et la sœur 1/2. Ces parts totalisent 5/6, et le radd divise donc toute la succession dans le rapport de 2 à 3. Sur PKR 1,000,000, la mère reçoit 400,000 et la sœur 600,000, soit le double des 200,000 de la mère dans le cas des deux sœurs.",
       },
       {
         heading: "Vérifiez d’abord l’existence d’un parent masculin du côté paternel",
@@ -289,9 +289,9 @@ export const FR_CASE_EXTRAS_TEXT_PART2: Record<string, CaseExtrasText> = {
     ],
     faqs: [
       {
-        question: "Pourquoi la mère est-elle réduite à 1/6 alors qu’il n’y a pas d’enfants ?",
+        question: "Pourquoi la part de la mère est-elle réduite à 1/6 alors qu’il n’y a pas d’enfants ?",
         answer:
-          "Deux frères et sœurs ou plus du défunt réduisent la mère de 1/3 à 1/6, même lorsqu’ils n’héritent eux-mêmes de rien.",
+          "Deux frères et sœurs ou plus du défunt réduisent la part de la mère de 1/3 à 1/6, même lorsqu’ils n’héritent eux-mêmes de rien.",
       },
       {
         question: "Un conjoint participerait-il au radd ?",
@@ -318,7 +318,7 @@ export const FR_CASE_EXTRAS_TEXT_PART2: Record<string, CaseExtrasText> = {
     metaDescription:
       "Une femme laisse mari, mère et deux sœurs : pourquoi les parts coraniques dépassent la succession, comment le 'awl les réduit d’un quart, et le cas d’une sœur.",
     quickAnswer:
-      "Le 1/2 du mari, le 1/6 de la mère et les 2/3 des sœurs totalisent 8/6 de la succession. Le 'awl réduit chacune selon le même rapport : mari 3/8, mère 1/8, sœurs 1/2.",
+      "Le 1/2 du mari, le 1/6 de la mère et les 2/3 des sœurs totalisent 8/6 de la succession. Le 'awl réduit chaque part selon le même rapport : mari 3/8, mère 1/8, sœurs 1/2.",
     sections: [
       {
         heading: "Pourquoi le 'awl est nécessaire",
@@ -333,19 +333,19 @@ export const FR_CASE_EXTRAS_TEXT_PART2: Record<string, CaseExtrasText> = {
       {
         heading: "Avec une seule sœur",
         body:
-          "Une seule sœur germaine change deux choses. Elle prend 1/2 au lieu des 2/3 que se partagent deux sœurs, et un seul frère ou une seule sœur ne réduit pas la mère, qui prend désormais 1/3. Les parts deviennent 1/2, 1/3 et 1/2, ce qui dépasse encore la succession, à 4/3. Sur une base de 6, cela fait de nouveau 3 + 2 + 3 = 8. Sur PKR 1,600,000 : mari 600,000 ; mère 400,000 ; sœur 600,000.",
+          "Une seule sœur germaine change deux choses. Elle prend 1/2 au lieu des 2/3 que se partagent deux sœurs, et un seul frère ou une seule sœur ne réduit pas la part de la mère : celle-ci prend désormais 1/3. Les parts deviennent 1/2, 1/3 et 1/2, ce qui dépasse encore la succession, à 4/3. Sur une base de 6, cela fait de nouveau 3 + 2 + 3 = 8. Sur PKR 1,600,000 : mari 600,000 ; mère 400,000 ; sœur 600,000.",
       },
       {
         heading: "Comment on écrit le 'awl",
         body:
-          "Les savants expriment le 'awl en augmentant le dénominateur commun. Ici, la base de 6 passe à 8 : les 3 parts du mari, la 1 part de la mère et les 4 parts des sœurs s’entendent désormais sur 8 au lieu de 6. Dans le Faraid classique, une base de 6 peut passer à 7, 8, 9 ou 10, une base de 12 à 13, 15 ou 17, et une base de 24 seulement à 27.",
+          "Les savants expriment le 'awl en augmentant le dénominateur commun. Ici, la base de 6 passe à 8 : les parts (3 pour le mari, 1 pour la mère et 4 pour les sœurs) s’entendent désormais sur 8 au lieu de 6. Dans le Faraid classique, une base de 6 peut passer à 7, 8, 9 ou 10, une base de 12 à 13, 15 ou 17, et une base de 24 seulement à 27.",
       },
     ],
     faqs: [
       {
         question: "Le 'awl réduit-il aussi la part du mari ?",
         answer:
-          "Oui. Le 'awl est le seul ajustement qui réduit un conjoint. Chaque héritier à part fixe est réduit selon le même rapport.",
+          "Oui. Le 'awl est le seul ajustement qui réduit la part d’un conjoint. La part de chaque héritier à part fixe est réduite selon le même rapport.",
       },
       {
         question: "Le 'awl est-il l’inverse du radd ?",
