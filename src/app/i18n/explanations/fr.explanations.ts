@@ -38,7 +38,7 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   // Mère / grand-mère
   'mother.reduced': {
     simple: 'La mère reçoit un sixième, car le défunt a laissé des descendants, ou deux frères et sœurs ou plus (même si ces frères et sœurs n’héritent pas eux-mêmes).',
-    detailed: 'Le Coran (4:11) réduit la part de la mère de 1/3 à 1/6 lorsque le défunt laisse un enfant, un enfant d’un fils, ou deux frères et sœurs ou plus, de quelque type que ce soit. Les frères et sœurs comptent pour cette règle même lorsqu’une figure paternelle les exclut de l’héritage.',
+    detailed: "Le Coran (4:11) réduit la part de la mère de 1/3 à 1/6 lorsque le défunt laisse un enfant, un enfant d’un fils, ou deux frères et sœurs ou plus, de quelque type que ce soit. Les frères et sœurs comptent pour cette règle même lorsqu’le père ou le grand-père paternel les exclut de l’héritage.",
     sourceRefs: ['quran-4-11'],
   },
   'mother.full': {
@@ -113,13 +113,13 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
 
   // Sœurs germaines
   'fullSister.single': {
-    simple: 'La sœur germaine unique reçoit la moitié, puisqu’il n’y a ni figure paternelle, ni descendant, ni frère germain.',
-    detailed: 'Le Coran (4:176) donne à une sœur germaine unique 1/2 dans un cas de kalalah où il n’existe ni figure paternelle, ni descendant, ni frère germain.',
+    simple: "La sœur germaine unique reçoit la moitié, puisqu’il n’y a ni père ni grand-père paternel, ni descendant, ni frère germain.",
+    detailed: "Le Coran (4:176) donne à une sœur germaine unique 1/2 dans un cas de kalalah où il n’existe ni père ni grand-père paternel, ni descendant, ni frère germain.",
     sourceRefs: ['quran-4-176'],
   },
   'fullSister.multiple': {
-    simple: 'Les sœurs germaines se partagent deux tiers à égalité, puisqu’il n’y a ni figure paternelle, ni descendant, ni frère germain.',
-    detailed: 'Le Coran (4:176) donne à deux sœurs germaines ou plus une part commune de 2/3 dans un cas de kalalah où il n’existe ni figure paternelle, ni descendant, ni frère germain.',
+    simple: "Les sœurs germaines se partagent deux tiers à égalité, puisqu’il n’y a ni père ni grand-père paternel, ni descendant, ni frère germain.",
+    detailed: "Le Coran (4:176) donne à deux sœurs germaines ou plus une part commune de 2/3 dans un cas de kalalah où il n’existe ni père ni grand-père paternel, ni descendant, ni frère germain.",
     sourceRefs: ['quran-4-176'],
   },
   'fullSister.residuaryWithBrothers': {
@@ -157,12 +157,12 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
 
   // Frères et sœurs utérins
   'maternalSibling.single': {
-    simple: 'Le frère ou la sœur utérin(e) unique reçoit un sixième (cas de kalalah, sans descendant ni figure paternelle).',
-    detailed: 'Le Coran (4:12) donne à un frère ou une sœur utérin(e) unique 1/6 lorsque le défunt ne laisse ni descendant ni figure paternelle.',
+    simple: "Le frère ou la sœur utérin(e) unique reçoit un sixième (cas de kalalah, sans descendant ni père ni grand-père paternel).",
+    detailed: "Le Coran (4:12) donne à un frère ou une sœur utérin(e) unique 1/6 lorsque le défunt ne laisse ni descendant ni père ni grand-père paternel.",
     sourceRefs: ['quran-4-12'],
   },
   'maternalSibling.multiple': {
-    simple: 'Les frères et sœurs utérins se partagent un tiers à égalité, quel que soit leur sexe (cas de kalalah, sans descendant ni figure paternelle).',
+    simple: "Les frères et sœurs utérins se partagent un tiers à égalité, quel que soit leur sexe (cas de kalalah, sans descendant ni père ni grand-père paternel).",
     detailed: 'Le Coran (4:12) donne à deux frères et sœurs utérins ou plus une part commune de 1/3, partagée à égalité entre hommes et femmes : le rapport habituel de 2:1 ne s’applique jamais aux frères et sœurs utérins.',
     sourceRefs: ['quran-4-12'],
   },
@@ -192,7 +192,7 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   // Frères et sœurs résiduaires
   'fullBrother.residuary': {
     simple: 'Le ou les frères germains reçoivent le reliquat, avec les éventuelles sœurs germaines selon un rapport de 2:1.',
-    detailed: 'Les frères germains sont héritiers résiduaires dans un cas de kalalah où il n’existe ni figure paternelle ni descendant mâle ; ils partagent le reliquat avec les sœurs germaines présentes selon un rapport de 2:1.',
+    detailed: "Les frères germains sont héritiers résiduaires dans un cas de kalalah où il n’existe ni père ni grand-père paternel ni descendant mâle ; ils partagent le reliquat avec les sœurs germaines présentes selon un rapport de 2:1.",
     sourceRefs: ['bukhari-6732'],
   },
   'paternalHalfBrother.residuary': {
@@ -254,7 +254,7 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   },
   'blocked.siblingsByFatherFigure': {
     simple: 'Les frères et sœurs de tout type sont exclus de l’héritage par le père ou le grand-père paternel.',
-    detailed: 'Selon la position hanafite, une figure paternelle vivante (le père ou, en son absence, le grand-père paternel) exclut tous les frères et sœurs (germains, consanguins et utérins) ainsi que tous ceux qui viennent après eux dans la chaîne résiduaire.',
+    detailed: "Selon la position hanafite, le père ou le grand-père paternel vivante (le père ou, en son absence, le grand-père paternel) exclut tous les frères et sœurs (germains, consanguins et utérins) ainsi que tous ceux qui viennent après eux dans la chaîne résiduaire.",
     sourceRefs: ['quran-4-11'],
   },
   'blocked.siblingsByMaleDescendant': {
@@ -264,7 +264,7 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   },
   'blocked.extendedByCloserHeir': {
     simple: 'Les parents paternels plus éloignés n’ont pas fait l’objet de questions, car un héritier plus proche existe déjà dans ce cas.',
-    detailed: 'Les neveux, oncles et cousins n’entrent en compte qu’une fois confirmée l’absence de tout héritier résiduaire plus proche : descendants, figure paternelle et rangs des frères et sœurs.',
+    detailed: "Les neveux, oncles et cousins n’entrent en compte qu’une fois confirmée l’absence de tout héritier résiduaire plus proche : descendants, père ou grand-père paternel et rangs des frères et sœurs.",
     sourceRefs: ['bukhari-6732'],
   },
 

@@ -79,7 +79,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
     metaTitle: 'Le hajb dans l’héritage islamique : qui exclut qui, exemples',
     metaDescription:
       'Le hajb (exclusion) dans l’héritage islamique : exclusion totale et partielle, ordre des résiduaires, héritage des neveux et exemples chiffrés.',
-    difficulty: 'Notion essentielle',
+    difficulty: "Sujet central",
     quickAnswer:
       'Le hajb est l’exclusion : un parent plus proche écarte ou réduit un parent plus éloigné. Le mari, l’épouse, le père, la mère, le fils et la fille ne sont jamais exclus, et un fils, un père ou, chez les hanafites, un grand-père exclut tous les frères et sœurs.',
     sections: [
@@ -165,7 +165,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
       {
         heading: 'Définir le kalalah',
         body:
-          'Une personne meurt en état de kalalah lorsqu’elle ne laisse ni enfant, ni enfant du fils, ni père. Dans l’école hanafite, le [grand-père paternel](/learn/parents-and-grandparents) compte ici comme un père. Le mot apparaît deux fois dans la sourate An-Nisa, aux versets 12 et 176, chaque fois pour introduire les parts des frères et sœurs.\n\nLe dernier verset révélé sur l’héritage, 4:176, commence ainsi : « Ils te demandent ce qui a été décrété. Dis : Allah vous donne Son décret au sujet du kalalah. » Omar ibn al-Khattab a dit qu’il aurait souhaité que le Prophète (paix et bénédictions sur lui) explique le kalalah aux Compagnons plus en détail, ce qui montre avec quel soin ils abordaient la question.',
+          "Une personne meurt en état de kalalah lorsqu’elle ne laisse ni enfant, ni enfant du fils, ni père. Dans l’école hanafite, le [grand-père paternel](/learn/parents-and-grandparents) compte ici comme un père. Le mot apparaît deux fois dans la sourate An-Nisa, aux versets 12 et 176, chaque fois pour introduire les parts des frères et sœurs.\n\nLe dernier verset révélé sur l’héritage, 4:176, commence ainsi : « Ils te demandent ce qui a été décrété. Dis : Allah vous donne Son décret au sujet du kalalah. » Omar ibn al-Khattab a dit qu’il aurait souhaité que le Prophète (paix et bénédictions sur lui) explique le kalalah aux Compagnons plus en détail, ce qui montre avec quel soin ils abordaient la question.",
       },
       {
         heading: 'L’origine du mot',
@@ -190,7 +190,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
       {
         heading: 'Cas pratiques de kalalah (succession de PKR 12,000,000)',
         body:
-          'Un mari, un frère ou une sœur utérin et un frère germain : le mari reçoit 1/2 = 6,000,000 ; l’utérin 1/6 = 2,000,000 ; le frère germain prend les 4,000,000 restants.\n\nUne épouse, la mère et deux sœurs germaines : l’épouse reçoit 1/4 = 3,000,000 ; la mère 1/6 = 2,000,000 (réduite par les deux sœurs) ; les sœurs 2/3 = 8,000,000. Les parts totalisent 13/12 de la succession : le [\'awl](/learn/awl) les réduit donc chacune proportionnellement : l’épouse 2,769,231 ; la mère 1,846,154 ; les sœurs 3,692,308 chacune.\n\nLa mère et un frère germain seulement : la mère reçoit 1/3 = 4,000,000 (un seul frère ou une seule sœur ne la réduit pas) ; le frère 8,000,000.\n\nUne épouse, un frère germain et deux sœurs germaines : l’épouse reçoit 1/4 = 3,000,000. Les 9,000,000 restants sont divisés en quatre parts, deux pour le frère et une pour chaque sœur : le frère reçoit 4,500,000 ; chaque sœur 2,250,000.',
+          "Un mari, un frère utérin ou une sœur utérine et un frère germain : le mari reçoit 1/2 = 6,000,000 ; l’utérin 1/6 = 2,000,000 ; le frère germain prend les 4,000,000 restants.\n\nUne épouse, la mère et deux sœurs germaines : l’épouse reçoit 1/4 = 3,000,000 ; la mère 1/6 = 2,000,000 (réduite par les deux sœurs) ; les sœurs 2/3 = 8,000,000. Les parts totalisent 13/12 de la succession : le ['awl](/learn/awl) les réduit donc chacune proportionnellement : l’épouse 2,769,231 ; la mère 1,846,154 ; les sœurs 3,692,308 chacune.\n\nLa mère et un frère germain seulement : la mère reçoit 1/3 = 4,000,000 (un seul frère ou une seule sœur ne la réduit pas) ; le frère 8,000,000.\n\nUne épouse, un frère germain et deux sœurs germaines : l’épouse reçoit 1/4 = 3,000,000. Les 9,000,000 restants sont divisés en quatre parts, deux pour le frère et une pour chaque sœur : le frère reçoit 4,500,000 ; chaque sœur 2,250,000.",
       },
     ],
     faqs: [
@@ -295,7 +295,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
           'Omar ibn al-Khattab, après avoir consulté les Compagnons, lorsque le premier cas de ce genre s’est présenté. Les quatre écoles sunnites suivent sa décision.',
       },
     ],
-    relatedGlossaryTerms: ['Awl'],
+    relatedGlossaryTerms: ["'Awl"],
   },
   'radd': {
     title: 'Le radd dans l’héritage islamique : le retour du surplus',
@@ -473,6 +473,6 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
         answer: 'La succession à partager : ce qui reste après les frais funéraires, les dettes et tout legs dans la limite d’un tiers.',
       },
     ],
-    relatedGlossaryTerms: ['Awl', 'Radd', 'Umariyyatayn', "Asabah ma'a al-ghayr"],
+    relatedGlossaryTerms: ["'Awl", 'Radd', 'Umariyyatayn', "Asabah ma'a al-ghayr"],
   },
 };

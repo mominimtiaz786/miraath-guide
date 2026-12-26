@@ -15,7 +15,7 @@ export const FR_GUIDE_TEXT_PART1: Record<string, GuideText> = {
       {
         heading: 'La règle coranique',
         body:
-          'La part de l’épouse est fixée dans [la sourate An-Nisa, verset 12](https://quran.com/4/12) : « À elles le quart de ce que vous laissez, si vous n’avez pas d’enfant ; si vous avez un enfant, à elles le huitième de ce que vous laissez, après exécution du legs que vous avez fait, ou paiement d’une dette. »\n\nDeux éléments du verset déterminent tout le calcul. D’abord, la seule question qui compte est de savoir si le mari a laissé un enfant. Sa part ne change pas du fait que les parents, les frères ou les sœurs du mari sont en vie. Ensuite, la part est prélevée sur ce qui reste après les dettes et tout legs valable, et non sur la succession brute. Ces deux points découlent des [règles générales de l’héritage en islam](/learn/foundations-of-inheritance) : le Coran fixe la fraction, et chaque fraction se calcule sur l’actif net successoral.',
+          "La part de l’épouse est fixée dans [la sourate An-Nisa, verset 12](https://quran.com/4/12) : « À elles le quart de ce que vous laissez, si vous n’avez pas d’enfant ; si vous avez un enfant, à elles le huitième de ce que vous laissez, après exécution du legs que vous avez fait, ou paiement d’une dette. »\n\nDeux éléments du verset déterminent tout le calcul. D’abord, la seule question qui compte est de savoir si le mari a laissé un enfant. Sa part ne change pas du fait que les parents, les frères ou les sœurs du mari sont en vie. Ensuite, la part est prélevée sur ce qui reste après les dettes et tout legs valable, et non sur la succession brute. Ces deux points découlent des [règles générales de l’héritage en islam](/learn/foundations-of-inheritance) : le Coran fixe la fraction, et chaque fraction se calcule sur l’actif net successoral.",
       },
       {
         heading: 'Quels enfants réduisent sa part à 1/8',
@@ -141,7 +141,7 @@ export const FR_GUIDE_TEXT_PART1: Record<string, GuideText> = {
       {
         heading: 'La règle coranique',
         body:
-          '[La sourate An-Nisa, verset 11](https://quran.com/4/11) ouvre les versets de l’héritage par les enfants : « Allah vous recommande, au sujet de vos enfants : au garçon, une part équivalente à celle de deux filles. S’il n’y a que des filles, deux ou plus, elles reçoivent les deux tiers de ce que le défunt laisse ; s’il n’y en a qu’une, elle reçoit la moitié. »\n\nLa même règle s’applique que le parent décédé soit le père ou la mère, et que la fille soit mariée ou non. Les filles font partie des héritiers à part fixe (ashab al-furud) que nomme le Coran ; la leçon sur [la manière dont les parts fixes et le reliquat s’articulent](/learn/foundations-of-inheritance) montre la place que cela leur donne parmi les autres héritiers.',
+          "[La sourate An-Nisa, verset 11](https://quran.com/4/11) ouvre les versets de l’héritage par les enfants : « Allah vous recommande, au sujet de vos enfants : au garçon, une part équivalente à celle de deux filles. S’il n’y a que des filles, deux ou plus, elles reçoivent les deux tiers de ce que le défunt laisse ; s’il n’y en a qu’une, elle reçoit la moitié. »\n\nLa même règle s’applique que le parent décédé soit le père ou la mère, et que la fille soit mariée ou non. Les filles font partie des héritiers à part fixe (ashab al-furud) que nomme le Coran ; la leçon sur [la manière dont les parts fixes et le reliquat s’articulent](/learn/foundations-of-inheritance) montre la place que cela leur donne parmi les autres héritiers.",
       },
       {
         heading: 'La part de la fille en un coup d’œil',
@@ -178,7 +178,7 @@ export const FR_GUIDE_TEXT_PART1: Record<string, GuideText> = {
       {
         heading: 'L’héritage en islam lorsqu’il n’y a que des filles',
         body:
-          'Le quatrième exemple surprend beaucoup de familles (voir le [cas de l’épouse, de la fille et du frère](/common-cases/wife-daughter-and-brother)) : lorsqu’un homme laisse des filles mais aucun fils, son frère reçoit ce qui reste après les parts fixes. Les filles prennent des parts fixes (1/2 ou 2/3), et le reliquat revient au parent mâle le plus proche en ligne paternelle, comme l’a dit le Prophète (paix et bénédictions sur lui) : « Donnez les parts fixes à ceux qui y ont droit, et ce qui reste revient au parent mâle le plus proche » ([Sahih al-Bukhari 6732](https://sunnah.com/bukhari:6732)).\n\nSi le propre père du défunt est en vie, c’est lui qui prend ce reliquat à la place du frère. S’il n’y a pas de frère, le reliquat passe à un neveu, puis à un oncle paternel, et ainsi de suite. Ce n’est qu’en l’absence de tout parent de ce type que le surplus est rendu aux filles par le [radd](/learn/radd) (retour du surplus).\n\nLes parents qui souhaitent donner davantage à leurs filles peuvent le faire de leur vivant par des donations (hiba), qui prennent effet immédiatement et ne relèvent pas de l’héritage. Un legs ne peut pas servir à cela, car un testament en faveur d’un héritier exige le consentement des autres héritiers.',
+          "Le quatrième exemple surprend beaucoup de familles (voir le [cas de l’épouse, de la fille et du frère](/common-cases/wife-daughter-and-brother)) : lorsqu’un homme laisse des filles mais aucun fils, son frère reçoit ce qui reste après les parts fixes. Les filles prennent des parts fixes (1/2 ou 2/3), et le reliquat revient au parent mâle le plus proche en ligne paternelle, comme l’a dit le Prophète (paix et bénédictions sur lui) : « Donnez les parts de l’héritage à ceux qui y ont droit, et ce qui reste doit être donné au parent mâle le plus proche du défunt. » ([Sahih al-Bukhari 6732](https://sunnah.com/bukhari:6732)).\n\nSi le propre père du défunt est en vie, c’est lui qui prend ce reliquat à la place du frère. S’il n’y a pas de frère, le reliquat passe à un neveu, puis à un oncle paternel, et ainsi de suite. Ce n’est qu’en l’absence de tout parent de ce type que le surplus est rendu aux filles par le [radd](/learn/radd) (retour du surplus).\n\nLes parents qui souhaitent donner davantage à leurs filles peuvent le faire de leur vivant par des donations (hiba), qui prennent effet immédiatement et ne relèvent pas de l’héritage. Un legs ne peut pas servir à cela, car un testament en faveur d’un héritier exige le consentement des autres héritiers.",
       },
       {
         heading: 'La part de la fille dans les biens de sa mère',
@@ -370,7 +370,7 @@ export const FR_GUIDE_TEXT_PART1: Record<string, GuideText> = {
       {
         heading: 'La part de la sœur dans les biens de son père : la règle du 2:1',
         body:
-          '[Coran 4:11](https://quran.com/4/11) : « Au garçon, une part équivalente à celle de deux filles. » Après les parts fixes du [conjoint survivant](/guides/wife-share-in-inheritance) et des [parents](/learn/parents-and-grandparents), le reliquat est divisé en unités : deux pour chaque fils, une pour chaque fille.\n\nPour trouver les montants, comptez les unités, divisez le reliquat par ce nombre, et donnez deux unités à chaque fils et une à chaque fille. S’il n’y a que des sœurs et aucun frère, la règle change : une seule sœur (en tant que fille) prend 1/2 et deux ou plus se partagent 2/3, comme l’explique le [guide sur la part de la fille](/guides/daughter-share-in-inheritance). Il en va de même pour les biens de sa mère.\n\nLes fractions sont les mêmes dans toutes les devises : sur une succession de £240,000 partagée entre 2 frères et 2 sœurs, chaque frère reçoit £80,000 et chaque sœur £40,000.',
+          "[Coran 4:11](https://quran.com/4/11) : « au garçon, une part équivalente à celle de deux filles. » Après les parts fixes du [conjoint survivant](/guides/wife-share-in-inheritance) et des [parents](/learn/parents-and-grandparents), le reliquat est divisé en unités : deux pour chaque fils, une pour chaque fille.\n\nPour trouver les montants, comptez les unités, divisez le reliquat par ce nombre, et donnez deux unités à chaque fils et une à chaque fille. S’il n’y a que des sœurs et aucun frère, la règle change : une seule sœur (en tant que fille) prend 1/2 et deux ou plus se partagent 2/3, comme l’explique le [guide sur la part de la fille](/guides/daughter-share-in-inheritance). Il en va de même pour les biens de sa mère.\n\nLes fractions sont les mêmes dans toutes les devises : sur une succession de £240,000 partagée entre 2 frères et 2 sœurs, chaque frère reçoit £80,000 et chaque sœur £40,000.",
         table: {
           caption: 'Succession de PKR 12,000,000',
           headers: ['Famille laissée', 'Unités', 'Parts'],
@@ -422,7 +422,7 @@ export const FR_GUIDE_TEXT_PART1: Record<string, GuideText> = {
       {
         heading: 'La part d’une sœur dans la pratique',
         body:
-          'Dans beaucoup de familles, la maison ou le terrain reste aux frères et l’on attend des sœurs qu’elles renoncent à leur part. Le droit islamique permet à un héritier de renoncer à sa part par accord (takharuj), mais seulement lorsque l’héritière le fait librement, qu’elle sait exactement à quoi elle renonce et qu’elle reçoit généralement quelque chose en échange. Une part cédée sous la pression familiale n’a pas été valablement donnée. La voie la plus sûre consiste à donner d’abord à chaque sœur sa part ; elle est ensuite libre d’en faire don.',
+          "Dans beaucoup de familles, la maison ou le terrain reste aux frères et l’on attend des sœurs qu’elles renoncent à leur part. Le droit islamique permet à une héritière de renoncer à sa part par accord (takharuj), mais seulement lorsque l’héritière le fait librement, qu’elle sait exactement à quoi elle renonce et qu’elle reçoit généralement quelque chose en échange. Une part cédée sous la pression familiale n’a pas été valablement donnée. La voie la plus sûre consiste à donner d’abord à chaque sœur sa part ; elle est ensuite libre d’en faire don.",
       },
     ],
     faqs: [
@@ -449,7 +449,7 @@ export const FR_GUIDE_TEXT_PART1: Record<string, GuideText> = {
       {
         question: 'Les parents peuvent-ils donner plus à un fils qu’à une fille de leur vivant ?',
         answer:
-          'Les donations faites de son vivant ne relèvent pas de l’héritage, mais les savants déconseillent d’avantager un enfant, en suivant le hadith d’al-Nu’man ibn Bashir. Un testament ne peut pas servir à donner davantage à un enfant.',
+          "Les donations faites de leur vivant ne relèvent pas de l’héritage, mais les savants déconseillent d’avantager un enfant, en suivant le hadith d’al-Nu’man ibn Bashir. Un testament ne peut pas servir à donner davantage à un enfant.",
       },
     ],
   },

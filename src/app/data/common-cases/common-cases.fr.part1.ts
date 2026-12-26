@@ -31,7 +31,7 @@ export const FR_CASE_TEXT_PART1: Record<string, CaseText> = {
     ],
     ruleExplanation:
       "La règle de l’Umariyyatayn s’applique lorsqu’un conjoint et les deux parents sont les seuls héritiers, qu’il n’y a pas de descendants et qu’il y a moins de deux frères et sœurs. Sans cette règle, le 1/3 ordinaire de la mère pourrait égaler ou dépasser la part du père, ce que la position hanafite corrige en calculant son tiers sur le reliquat laissé après le conjoint.",
-    relatedConcepts: ["Les deux cas d’Omar (Umariyyatayn)", "Parts fixes", "Héritiers résiduaires"],
+    relatedConcepts: ["Umariyyatayn", "Ashab al-Furud", "Asabah"],
   },
   'wife-son-daughter': {
     title: "Épouse, un fils et une fille",
@@ -64,7 +64,7 @@ export const FR_CASE_TEXT_PART1: Record<string, CaseText> = {
     ],
     ruleExplanation:
       "Un fils rend toujours les filles résiduaires à ses côtés, au lieu d’en faire des héritières à part fixe, et ils se partagent le reliquat dans un rapport de 2:1 entre l’homme et la femme.",
-    relatedConcepts: ["Héritiers résiduaires (asabah)", "Parts fixes"],
+    relatedConcepts: ["Asabah", "Ashab al-Furud"],
   },
   'parents-one-daughter': {
     title: "Les parents et une fille",
@@ -95,7 +95,7 @@ export const FR_CASE_TEXT_PART1: Record<string, CaseText> = {
     ],
     ruleExplanation:
       "Le père est à la fois un héritier à part fixe (1/6, puisqu’un descendant est présent) et l’héritier résiduaire de dernier recours : lorsqu’il n’existe aucun agnat plus proche, tout reliquat restant s’ajoute à sa part fixe.",
-    relatedConcepts: ["Parts fixes", "Héritiers résiduaires (asabah)"],
+    relatedConcepts: ["Ashab al-Furud", "Asabah"],
   },
   'wife-daughter-and-brother': {
     title: "Épouse, une fille et un frère",
@@ -127,7 +127,7 @@ export const FR_CASE_TEXT_PART1: Record<string, CaseText> = {
     ],
     ruleExplanation:
       "Une fille n’exclut pas les frères de son père. Elle prend sa moitié fixe, et tout ce qui reste après les parts fixes revient au parent masculin le plus proche par la lignée paternelle, ici le frère germain. S’il n’y avait pas de frère, le reliquat passerait à un neveu, puis à un oncle paternel, et ce n’est qu’en l’absence de tout parent de ce type qu’il serait rendu à la fille par le radd (retour du surplus aux héritiers à part fixe).",
-    relatedConcepts: ["Parts fixes", "Héritiers résiduaires (asabah)"],
+    relatedConcepts: ["Ashab al-Furud", "Asabah"],
   },
   'two-daughters-with-parents': {
     title: "Deux filles ou plus avec les parents",
@@ -157,7 +157,7 @@ export const FR_CASE_TEXT_PART1: Record<string, CaseText> = {
     ],
     ruleExplanation:
       "Lorsque deux filles ou plus sont présentes avec les deux parents, les parts fixes totalisent exactement une succession entière, sans laisser de reliquat que le père pourrait ajouter à son 1/6.",
-    relatedConcepts: ["Parts fixes"],
+    relatedConcepts: ["Ashab al-Furud"],
   },
 };
 

@@ -80,7 +80,7 @@ export const HI_GLOSSARY_TEXT: Record<string, GlossaryText> = {
 
   // --- Blocking and exclusion ---
   hajb: {
-    term: 'हज्ब (रोक)',
+    term: "हज्ब",
     romanUrdu: 'Hajb',
     definition:
       'रोक: नज़दीकी रिश्तेदार का किसी दूर के रिश्तेदार का हिस्सा ख़त्म कर देना या कम कर देना। उदाहरण के लिए, जीवित पिता दादा को पूरी तरह रोक देता है।',

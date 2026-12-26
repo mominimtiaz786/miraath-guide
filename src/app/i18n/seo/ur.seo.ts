@@ -84,7 +84,7 @@ export const UR_SEO: SeoDictionary = {
     robots: 'noindex, follow',
   },
   disclaimer: {
-    title: 'اعلانِ دستبرداری | Miraath Guide',
+    title: "اعلانِ لاتعلقی | Miraath Guide",
     description: 'Miraath Guide کے وراثتی حساب کے نتیجے پر انحصار کرنے سے پہلے پڑھنے کے لیے اہم حدود۔',
     robots: 'noindex, follow',
   },
@@ -94,7 +94,7 @@ export const UR_SEO: SeoDictionary = {
     robots: 'noindex, follow',
   },
   guides: {
-    title: 'خواتین اور خاندانوں کے لیے اسلامی وراثت گائیڈز | Miraath Guide',
+    title: "خواتین و خاندانوں کے اسلامی وراثتی رہنما مضامین | Miraath Guide",
     description:
       'اسلام میں وراثت پر آسان زبان میں رہنما مضامین: بیوی اور بیٹی کے حصے، خواتین کے حقوق، اولاد نہ ہونے پر وراثت، اور حل شدہ مثالیں۔',
   },

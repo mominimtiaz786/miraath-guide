@@ -109,7 +109,7 @@ export const FR_TRANSLATIONS = {
     conceptsHeading: 'Notions clés des Faraid',
     concepts: [
       ['Hajb', 'Certains proches empêchent d’autres d’hériter – nous expliquons qui exclut qui, et pourquoi.'],
-      ['Kalalah', 'Lorsque le défunt ne laisse ni descendant ni figure paternelle, les règles relatives aux frères et sœurs entrent en jeu.'],
+      ['Kalalah', "Lorsque le défunt ne laisse ni descendant ni père ni grand-père paternel, les règles relatives aux frères et sœurs entrent en jeu."],
       ['’Awl', 'Lorsque le total des parts dépasse la succession, toutes les parts sont réduites proportionnellement.'],
       ['Radd', 'Lorsqu’il reste un reliquat, il est restitué aux héritiers admissibles dans certains cas précis.'],
     ],

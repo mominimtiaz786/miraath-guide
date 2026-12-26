@@ -4,7 +4,7 @@ export const FR_CASE_TEXT_PART2: Record<string, CaseText> = {
   'siblings-in-kalalah': {
     title: "Frères et sœurs dans un cas de kalalah",
     summary:
-      "En l’absence de descendants et de figure paternelle, un frère germain et une sœur germaine se partagent la succession en tant qu’héritiers résiduaires.",
+      "En l’absence de descendants et de père ou grand-père paternel, un frère germain et une sœur germaine se partagent la succession en tant qu’héritiers résiduaires.",
     scenario:
       "Une personne décède en laissant un frère germain et une sœur germaine, sans descendants, sans père et sans grand-père paternel : c’est un cas de kalalah.",
     heirs: [
@@ -21,21 +21,21 @@ export const FR_CASE_TEXT_PART2: Record<string, CaseText> = {
     ],
     blockedHeirs: [],
     calculationSteps: [
-      "Il n’existe ni descendant ni figure paternelle : les frères et sœurs germains deviennent donc les héritiers effectifs.",
+      "Il n’existe ni descendant ni père ni grand-père paternel : les frères et sœurs germains deviennent donc les héritiers effectifs.",
       "Aucun autre héritier à part fixe n’étant présent, le frère et la sœur germains prennent toute la succession en tant que résiduaires, selon un rapport de 2:1.",
       "Unités : frère 2, sœur 1 = 3 unités. Chaque unité = 1/3.",
       "Frère : 2/3. Sœur : 1/3.",
     ],
     ruleExplanation:
       "Dans un cas de kalalah, les frères germains sont toujours des héritiers résiduaires ; les sœurs germaines se joignent à eux selon le rapport habituel de 2:1 entre homme et femme.",
-    relatedConcepts: ["Kalalah", "Héritiers résiduaires (Asabah)"],
+    relatedConcepts: ["Kalalah", "Asabah"],
   },
   'sister-with-a-daughter': {
     title: "Sœur avec une fille",
     summary:
       "Une sœur germaine devient héritière résiduaire (asabah ma'a al-ghayr) aux côtés de la fille du défunt.",
     scenario:
-      "Une personne décède en laissant une fille et une sœur germaine, sans figure paternelle, sans fils et sans frère germain.",
+      "Une personne décède en laissant une fille et une sœur germaine, sans père ou grand-père paternel, sans fils et sans frère germain.",
     heirs: [
       { label: "Fille", icon: 'UserRound' },
       { label: "Sœur germaine", icon: 'UserRound' },
@@ -56,14 +56,14 @@ export const FR_CASE_TEXT_PART2: Record<string, CaseText> = {
     ],
     ruleExplanation:
       "C’est l’asabah ma'a al-ghayr, « résiduaire avec autrui » : une sœur germaine (ou consanguine) qui recevrait normalement une part fixe devient résiduaire parce qu’une fille ou une fille du fils est présente, et elle absorbe le reliquat après la part fixe de la descendante.",
-    relatedConcepts: ["Asabah ma'a al-ghayr", "Parts fixes", "Héritiers résiduaires (Asabah)"],
+    relatedConcepts: ["Asabah ma'a al-ghayr", "Ashab al-Furud", "Asabah"],
   },
   'mother-and-full-sisters': {
     title: "Mère et sœurs germaines",
     summary:
       "En l’absence d’autres héritiers, le reliquat restant est rendu (radd) à la mère et aux sœurs.",
     scenario:
-      "Une personne décède en laissant sa mère et deux sœurs germaines, sans descendants, sans figure paternelle et sans conjoint.",
+      "Une personne décède en laissant sa mère et deux sœurs germaines, sans descendants, sans père ou grand-père paternel et sans conjoint.",
     heirs: [
       { label: "Mère", icon: 'UserRound' },
       { label: "Sœurs germaines", icon: 'UsersRound' },
@@ -86,14 +86,14 @@ export const FR_CASE_TEXT_PART2: Record<string, CaseText> = {
     ],
     ruleExplanation:
       "En l’absence de conjoint, le radd répartit le reliquat non réclamé entre tous les héritiers à part fixe, proportionnellement à leurs parts existantes : ici, la mère et les sœurs.",
-    relatedConcepts: ["Radd", "Kalalah", "Parts fixes"],
+    relatedConcepts: ["Radd", "Kalalah", "Ashab al-Furud"],
   },
   'awl-example': {
     title: "Exemple de 'awl (réduction)",
     summary:
       "Les parts fixes dépassent la succession entière, donc chaque part est réduite proportionnellement ('awl).",
     scenario:
-      "Une femme décède en laissant son mari, sa mère et deux sœurs germaines, sans figure paternelle et sans descendants.",
+      "Une femme décède en laissant son mari, sa mère et deux sœurs germaines, sans père ou grand-père paternel et sans descendants.",
     heirs: [
       { label: "Mari", icon: 'UserRound' },
       { label: "Mère", icon: 'UserRound' },
@@ -105,9 +105,9 @@ export const FR_CASE_TEXT_PART2: Record<string, CaseText> = {
       { label: "Sœurs germaines (2+)", value: '1/2' },
     ],
     eligibleHeirs: [
-      { label: "Mari", value: "3/8 - ramenée par le 'awl de 1/2" },
-      { label: "Mère", value: "1/8 - ramenée par le 'awl de 1/6" },
-      { label: "Sœurs germaines (2+)", value: "1/2 - ramenée par le 'awl de 2/3" },
+      { label: "Mari", value: "3/8 - part réduite par le 'awl à partir de 1/2" },
+      { label: "Mère", value: "1/8 - part réduite par le 'awl à partir de 1/6" },
+      { label: "Sœurs germaines (2+)", value: "1/2 - part réduite par le 'awl à partir de 2/3" },
     ],
     blockedHeirs: [],
     calculationSteps: [
@@ -118,7 +118,7 @@ export const FR_CASE_TEXT_PART2: Record<string, CaseText> = {
     ],
     ruleExplanation:
       "Le 'awl s’applique lorsque les parts fixes seules dépassent la succession entière. Chaque héritier à part fixe, conjoint compris, est réduit selon le même rapport, de sorte que le total revient exactement à un.",
-    relatedConcepts: ["'Awl", "Parts fixes"],
+    relatedConcepts: ["'Awl", "Ashab al-Furud"],
   },
   'radd-example': {
     title: "Exemple de radd (retour du reliquat)",
@@ -147,7 +147,7 @@ export const FR_CASE_TEXT_PART2: Record<string, CaseText> = {
     ],
     ruleExplanation:
       "Le radd rend le reliquat non réclamé aux héritiers à part fixe lorsqu’il n’existe aucun héritier résiduaire, mais la part du conjoint n’augmente jamais par le radd : ici, l’épouse reste à exactement 1/8 tandis que la fille absorbe le reste.",
-    relatedConcepts: ["Radd", "Parts fixes"],
+    relatedConcepts: ["Radd", "Ashab al-Furud"],
   },
 };
 

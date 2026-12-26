@@ -35,7 +35,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         heading: 'Les types d’héritiers en islam',
         body:
-          'Les héritiers à part fixe (Ashab al-Furud) reçoivent une fraction nommée dans le Coran ou la Sunna : 1/2, 1/4, 1/8, 2/3, 1/3 ou 1/6. Ils sont douze : quatre hommes (le mari, le père, le grand-père paternel et le frère utérin) et huit femmes (l’épouse, la mère, la grand-mère, la fille, la fille du fils, la sœur germaine, la sœur consanguine et la sœur utérine).\n\nLes héritiers résiduaires (Asabah) prennent ce qui reste après les parts fixes, conformément au hadith : « Donnez les parts fixes à ceux qui y ont droit, et ce qui reste revient au parent mâle le plus proche » (Sahih al-Bukhari 6732). Ils sont classés dans cet ordre : les fils et leurs fils, puis le père et le grand-père, puis les frères et leurs fils, puis les oncles paternels et leurs fils.\n\nLes parents éloignés (Dhawil Arham), comme les enfants d’une fille ou un oncle maternel, n’héritent que s’il n’existe aucun héritier des deux premiers groupes.',
+          "Les héritiers à part fixe (Ashab al-Furud) reçoivent une fraction nommée dans le Coran ou la Sunna : 1/2, 1/4, 1/8, 2/3, 1/3 ou 1/6. Ils sont douze : quatre hommes (le mari, le père, le grand-père paternel et le frère utérin) et huit femmes (l’épouse, la mère, la grand-mère, la fille, la fille du fils, la sœur germaine, la sœur consanguine et la sœur utérine).\n\nLes héritiers résiduaires (Asabah) prennent ce qui reste après les parts fixes, conformément au hadith : « Donnez les parts de l’héritage à ceux qui y ont droit, et ce qui reste doit être donné au parent mâle le plus proche du défunt. » (Sahih al-Bukhari 6732). Ils sont classés dans cet ordre : les fils et leurs fils, puis le père et le grand-père, puis les frères et leurs fils, puis les oncles paternels et leurs fils.\n\nLes parents éloignés (Dhawil Arham), comme les enfants d’une fille ou un oncle maternel, n’héritent que s’il n’existe aucun héritier des deux premiers groupes.",
       },
       {
         heading: 'Six héritiers qui héritent toujours',
@@ -273,7 +273,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
           'Chaque exemple porte sur un actif net successoral de PKR 12,000,000 laissé par un fils décédé.\n\nIl laisse son épouse, un fils et ses deux parents. La mère prend 1/6 : 2,000,000. Le père prend aussi 1/6 : 2,000,000. L’épouse prend 1/8 : 1,500,000, et son fils les 6,500,000 restants.\n\nIl ne laisse ni épouse, ni enfants, ni frères ou sœurs, seulement ses parents. La mère prend 1/3 : 4,000,000, et le père le reste : 8,000,000.\n\nIl laisse ses parents et trois frères. Le père exclut les frères, mais comme ils sont deux ou plus, la mère descend à 1/6 : 2,000,000. Le père prend les 10,000,000 restants et les frères n’héritent de rien.',
       },
       {
-        heading: 'Les deux cas d’Omar (Umariyyatayn)',
+        heading: "Umariyyatayn",
         body:
           'Avec un mari et les deux parents, appliquer à la lettre 1/3 pour la mère lui donnerait 1/3 et au père seulement 1/6, ce qui inverserait la double part habituelle du père. Omar ibn al-Khattab a décidé qu’elle prend 1/3 de ce qui reste après la part du conjoint, et les Compagnons ont été d’accord.\n\nSur PKR 12,000,000 avec un mari et les deux parents : mari 6,000,000 ; mère 2,000,000 (un tiers des 6,000,000 restants) ; père 4,000,000. Avec une épouse et les deux parents : épouse 3,000,000 ; mère 3,000,000 ; père 6,000,000.',
       },
@@ -368,7 +368,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         heading: 'Si la succession se trouve au Pakistan',
         body:
-          'L’article 4 de la Muslim Family Laws Ordinance de 1961 (Pakistan) attribue aux enfants d’un fils ou d’une fille décédé avant le grand-parent la part que leur parent aurait reçue. Dans l’exemple ci-dessus, le petit-fils orphelin prendrait la moitié dont son père aurait hérité.\n\nLes règles hanafites classiques, que suit le calculateur, ne prévoient pas cela. Si des petits-enfants orphelins sont concernés et qu’une action en justice est probable, consultez un avocat ainsi qu’un savant.',
+          "L’article 4 de la Muslim Family Laws Ordinance de 1961 (Pakistan) attribue aux enfants d’un fils décédé ou d’une fille décédée avant le grand-parent la part que leur parent aurait reçue. Dans l’exemple ci-dessus, le petit-fils orphelin prendrait la moitié dont son père aurait hérité.\n\nLes règles hanafites classiques, que suit le calculateur, ne prévoient pas cela. Si des petits-enfants orphelins sont concernés et qu’une action en justice est probable, consultez un avocat ainsi qu’un savant.",
       },
       {
         heading: 'Les enfants d’une fille',
