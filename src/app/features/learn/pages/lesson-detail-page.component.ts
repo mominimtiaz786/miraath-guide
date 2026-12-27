@@ -77,17 +77,22 @@ export class LessonDetailPageComponent implements OnDestroy {
         return;
       }
       const locale = this.i18n.locale();
-      this.structuredData.set(
-        'lesson-article',
-        articleSchema({
-          headline: current.title,
-          description: seoData.description,
-          path: this.localeUrl.localize(path, locale),
-          datePublished: CONTENT_PUBLISHED_ON.lessons,
-          inLanguage: getLocaleDefinition(locale).htmlLang,
-          about: current.relatedGlossaryTerms,
-        }),
-      );
+      // Article schema describes the indexed English page only; translated pages are noindex.
+      if (locale === 'en') {
+        this.structuredData.set(
+          'lesson-article',
+          articleSchema({
+            headline: current.title,
+            description: seoData.description,
+            path: this.localeUrl.localize(path, locale),
+            datePublished: CONTENT_PUBLISHED_ON.lessons,
+            inLanguage: getLocaleDefinition(locale).htmlLang,
+            about: current.relatedGlossaryTerms,
+          }),
+        );
+      } else {
+        this.structuredData.remove('lesson-article');
+      }
       // FAQ schema describes the indexed English page only.
       const faqs = this.faqs();
       if (faqs.length > 0 && locale === 'en') {

@@ -107,16 +107,21 @@ export class CommonCaseDetailPageComponent implements OnDestroy {
         return;
       }
       const locale = this.i18n.locale();
-      this.structuredData.set(
-        'case-article',
-        articleSchema({
-          headline: current.title,
-          description,
-          path: this.localeUrl.localize(path, locale),
-          datePublished: CONTENT_PUBLISHED_ON.commonCases,
-          inLanguage: getLocaleDefinition(locale).htmlLang,
-        }),
-      );
+      // Article schema describes the indexed English page only; translated pages are noindex.
+      if (locale === 'en') {
+        this.structuredData.set(
+          'case-article',
+          articleSchema({
+            headline: current.title,
+            description,
+            path: this.localeUrl.localize(path, locale),
+            datePublished: CONTENT_PUBLISHED_ON.commonCases,
+            inLanguage: getLocaleDefinition(locale).htmlLang,
+          }),
+        );
+      } else {
+        this.structuredData.remove('case-article');
+      }
       // FAQ schema describes the indexed English page only.
       if (extras && locale === 'en') {
         this.structuredData.set('case-faq', faqSchema(extras.faqs));
