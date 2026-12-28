@@ -244,7 +244,7 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
       {
         heading: 'Why two-thirds',
         body:
-          "[Qur'an 4:11](https://quran.com/4/11) gives two or more daughters 2/3, shared equally however many there are. The number of daughters changes each one's portion but not the total. Here the fixed shares (2/3 + 1/6 + 1/6) use up the whole estate exactly, so the father receives only his fixed sixth.",
+          "[Qur'an 4:11](https://quran.com/4/11) gives two or more daughters 2/3, shared equally however many there are. The number of daughters changes each one's portion but not the total. Here the fixed shares (2/3 + 1/6 + 1/6) use up the whole estate exactly, so the father receives only his fixed sixth. The lesson on [children and grandchildren](/learn/children-and-grandchildren) shows how this changes when there is a son.",
       },
       {
         heading: 'If the father has already died: who takes the last third?',
@@ -259,7 +259,7 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
       {
         heading: 'What changes if the family is different (estate PKR 3,000,000)',
         body:
-          "Three daughters: the 2/3 is split three ways, 666,667 each; mother and father 500,000 each.\n\nThe deceased also left a wife: the fixed shares now add up to 27/24 of the estate, so [Awl](/learn/awl) reduces each of them in proportion. Wife 333,333; daughters 888,889 each; mother 444,444; father 444,444 (rounded to the nearest rupee). This is the Minbariyya case: Ali ibn Abi Talib is reported to have been asked about it while on the pulpit (minbar) and to have answered that the wife's eighth had become a ninth.",
+          "Three daughters: the 2/3 is split three ways, 666,667 each; mother and father 500,000 each.\n\nThe deceased also left a wife: the fixed shares now add up to 27/24 of the estate, so [Awl](/learn/awl) reduces each of them in proportion. Wife 333,333; daughters 888,889 each; mother 444,444; father 444,444 (rounded to the nearest rupee). This is the Minbariyya case: Ali ibn Abi Talib is reported to have been asked about it while on the pulpit (minbar) and to have answered that the wife's eighth had become a ninth. It is also Example 5 in the [worked inheritance examples](/learn/worked-examples).",
       },
     ],
     faqs: [

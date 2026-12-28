@@ -378,7 +378,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       {
         heading: "Pourquoi les deux tiers",
         body:
-          "Le [Coran 4:11](https://quran.com/4/11) donne 2/3 à deux filles ou plus, partagés à parts égales quel que soit leur nombre. Le nombre de filles modifie la portion de chacune, mais pas le total. Ici, les parts fixes (2/3 + 1/6 + 1/6) épuisent exactement toute la succession, le père ne reçoit donc que son sixième fixe.",
+          "Le [Coran 4:11](https://quran.com/4/11) donne 2/3 à deux filles ou plus, partagés à parts égales quel que soit leur nombre. Le nombre de filles modifie la portion de chacune, mais pas le total. Ici, les parts fixes (2/3 + 1/6 + 1/6) épuisent exactement toute la succession, le père ne reçoit donc que son sixième fixe. La leçon sur [les enfants et les petits-enfants](/learn/children-and-grandchildren) montre comment cela change lorsqu’il y a un fils.",
       },
       {
         heading: "Si le père est déjà décédé : qui prend le dernier tiers ?",
@@ -393,7 +393,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       {
         heading: "Ce qui change si la famille est différente (succession de PKR 3,000,000)",
         body:
-          "Trois filles : les 2/3 sont partagés en trois, 666,667 chacune ; mère et père 500,000 chacun.\n\nLe défunt a aussi laissé une épouse : les parts fixes totalisent maintenant 27/24 de la succession, donc le ['awl](/learn/awl) (réduction proportionnelle des parts) réduit chacune d’elles en proportion. Épouse 333,333 ; filles 888,889 chacune ; mère 444,444 ; père 444,444 (arrondi à la roupie la plus proche). C’est le cas de la Minbariyya : on rapporte qu’Ali ibn Abi Talib a été interrogé à ce sujet alors qu’il était en chaire (minbar), et qu’il a répondu que le huitième de l’épouse était devenu un neuvième.",
+          "Trois filles : les 2/3 sont partagés en trois, 666,667 chacune ; mère et père 500,000 chacun.\n\nLe défunt a aussi laissé une épouse : les parts fixes totalisent maintenant 27/24 de la succession, donc le ['awl](/learn/awl) (réduction proportionnelle des parts) réduit chacune d’elles en proportion. Épouse 333,333 ; filles 888,889 chacune ; mère 444,444 ; père 444,444 (arrondi à la roupie la plus proche). C’est le cas de la Minbariyya : on rapporte qu’Ali ibn Abi Talib a été interrogé à ce sujet alors qu’il était en chaire (minbar), et qu’il a répondu que le huitième de l’épouse était devenu un neuvième. C’est aussi l’exemple 5 des [cas pratiques d’héritage](/learn/worked-examples).",
       },
     ],
     faqs: [

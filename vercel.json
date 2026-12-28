@@ -62,7 +62,10 @@
     },
     {
       "src": "/(?:(?:ar|ur|hi|fr)/)?calculator/(?:wizard|review|results)/?",
-      "dest": "/index.csr.html"
+      "dest": "/index.csr.html",
+      "headers": {
+        "X-Robots-Tag": "noindex, follow"
+      }
     },
     {
       "handle": "filesystem"
