@@ -280,7 +280,7 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
       {
         heading: "Ce que signifie wasiyyah",
         body:
-          "Wasiyyah désigne une instruction qu’une personne laisse pour qu’elle soit exécutée après sa mort. En matière d’héritage, il s’agit généralement d’un legs de biens, mais une wasiyyah peut aussi porter sur des volontés non financières : qui doit laver et enterrer le corps, qui doit s’occuper des jeunes enfants, ou quelles dettes et quels dépôts confiés doivent être réglés.\n\nAvant les versets de l’héritage, [le verset 2:180 du Coran](https://quran.com/2/180) imposait un legs en faveur des parents et des proches. Une fois que la sourate An-Nisa eut fixé la part de chaque héritier, les savants ont considéré que cette obligation ne s’applique plus aux héritiers ; ce qui demeure, c’est le legs en faveur d’autres personnes, que les versets de l’héritage mentionnent à deux reprises : les parts s’appliquent « après exécution du legs ou paiement d’une dette ».",
+          "Wasiyyah désigne une instruction qu’une personne laisse pour qu’elle soit exécutée après sa mort. En matière d’héritage, il s’agit généralement d’un legs de biens, mais une wasiyyah peut aussi porter sur des volontés non financières : qui doit laver et enterrer le corps, qui doit s’occuper des jeunes enfants, ou quelles dettes et quels dépôts confiés doivent être réglés.\n\nAvant les versets de l’héritage, [le verset 2:180 du Coran](https://quran.com/2/180) imposait un legs en faveur des parents et des proches. Une fois que la sourate An-Nisa eut fixé la part de chaque héritier, les savants ont considéré que cette obligation ne s’applique plus aux héritiers ; ce qui demeure, c’est le legs en faveur d’autres personnes, que les versets de l’héritage mentionnent à plusieurs reprises : les parts s’appliquent « après exécution du legs ou paiement d’une dette ».",
       },
       {
         heading: "La limite du tiers",
@@ -322,7 +322,7 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
           "Indiquez les legs éventuels à des non-héritiers ou à des œuvres caritatives, en maintenant le total dans la limite du tiers.",
           "Précisez que tout le reste doit être partagé entre vos héritiers selon les parts islamiques.",
           "Ajoutez vos volontés non financières : funérailles, inhumation et tutelle des jeunes enfants.",
-          "Signez-la et datez-la devant deux témoins adultes dignes de confiance, comme le conseille le verset 5:106 du Coran, et relisez-la après chaque naissance, décès, mariage ou achat important.",
+          "Le verset 5:106 du Coran traite des témoins d’un legs. À titre de mesure pratique pour le testament écrit, signez-le et datez-le devant deux témoins adultes dignes de confiance, et relisez-le après chaque naissance, décès, mariage ou achat important.",
         ],
       },
       {
@@ -372,7 +372,7 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
       {
         heading: "Qu’est-ce que la hiba en islam ?",
         body:
-          "La hiba est le transfert de la propriété d’une chose du vivant du donateur, immédiatement et sans contrepartie. L’islam encourage les cadeaux : le Prophète (paix et bénédictions sur lui) a dit à ses Compagnons d’échanger des cadeaux, car les cadeaux font naître l’amour entre les gens (al-Adab al-Mufrad). Une donation peut porter sur tout ce que possède le donateur, des bijoux ou de l’argent jusqu’à une maison ou une part dans une entreprise.\n\nLe point important pour les familles est le moment. L’héritage ne commence qu’au décès et suit les parts fixes du Faraid. Une donation prend effet du vivant du donateur, et c’est lui qui choisit le bénéficiaire, dans les limites exposées ci-dessous.",
+          "La hiba est le transfert de la propriété d’une chose du vivant du donateur, immédiatement et sans contrepartie. L’islam encourage les cadeaux : le Prophète (paix et bénédictions sur lui) a encouragé à échanger des cadeaux afin que les gens s’aiment les uns les autres (al-Adab al-Mufrad 594). Une donation peut porter sur tout ce que possède le donateur, des bijoux ou de l’argent jusqu’à une maison ou une part dans une entreprise.\n\nLe point important pour les familles est le moment. L’héritage ne commence qu’au décès et suit les parts fixes du Faraid. Une donation prend effet du vivant du donateur, et c’est lui qui choisit le bénéficiaire, dans les limites exposées ci-dessous.",
       },
       {
         heading: "Les conditions d’une hiba valable",
@@ -474,12 +474,12 @@ export const FR_GUIDE_TEXT_PART2: Record<string, GuideText> = {
       {
         heading: "Empêchement 1 : tuer le défunt",
         body:
-          "« Le meurtrier n’hérite pas » (Jami’ al-Tirmidhi). Un héritier qui tue la personne dont il devait hériter perd sa part, afin que nul ne tire profit d’une mort hâtée. Dans l’école hanafite, cela couvre l’homicide direct, y compris l’homicide accidentel, mais non une cause indirecte comme un accident survenu sur un bien appartenant à l’héritier, ni un homicide commis par un enfant ou par une personne atteinte de démence. Un homicide commis en légitime défense n’empêche pas d’hériter.",
+          "« Le meurtrier n’hérite pas » (Jami’ al-Tirmidhi 2109 ; sa chaîne de transmission est faible, mais la règle est appuyée par Sunan Abi Dawud 4564 et fait l’objet d’un consensus des savants). Un héritier qui tue la personne dont il devait hériter perd sa part, afin que nul ne tire profit d’une mort hâtée. Dans l’école hanafite, cela couvre l’homicide direct, y compris l’homicide accidentel, mais non une cause indirecte comme un accident survenu sur un bien appartenant à l’héritier, ni un homicide commis par un enfant ou par une personne atteinte de démence. Un homicide commis en légitime défense n’empêche pas d’hériter.",
       },
       {
         heading: "Empêchement 2 : la différence de religion",
         body:
-          "« Le musulman n’hérite pas du non-musulman, ni le non-musulman du musulman » (Sahih al-Bukhari et Sahih Muslim). Cela vaut dans les deux sens :",
+          "« Le musulman n’hérite pas du mécréant, ni le mécréant du musulman » (Sahih al-Bukhari et Sahih Muslim). Cela vaut dans les deux sens :",
         bullets: [
           "Une épouse chrétienne ou juive n’hérite pas de son mari musulman, et il n’hérite pas d’elle.",
           "Des enfants qui ont embrassé l’islam n’héritent pas de leurs parents non musulmans, et les parents n’héritent pas d’eux.",

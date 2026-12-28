@@ -194,7 +194,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       {
         question: "Pourquoi l’appelle-t-on Umariyyatayn ?",
         answer:
-          "Le mot signifie « les deux cas d’Omar » : un mari avec les deux parents, et une épouse avec les deux parents. Omar ibn al-Khattab a tranché les deux, et les Compagnons ont été d’accord.",
+          "Le mot signifie « les deux cas d’Omar » : un mari avec les deux parents, et une épouse avec les deux parents. Omar ibn al-Khattab a tranché les deux, et la majorité des Compagnons a été d’accord.",
       },
       {
         question: "Les frères héritent-ils si le père est vivant ?",
@@ -393,7 +393,7 @@ export const FR_CASE_EXTRAS_TEXT_PART1: Record<string, CaseExtrasText> = {
       {
         heading: "Ce qui change si la famille est différente (succession de PKR 3,000,000)",
         body:
-          "Trois filles : les 2/3 sont partagés en trois, 666,667 chacune ; mère et père 500,000 chacun.\n\nLe défunt a aussi laissé une épouse : les parts fixes totalisent maintenant 27/24 de la succession, donc le ['awl](/learn/awl) (réduction proportionnelle des parts) réduit chacune d’elles en proportion. Épouse 333,333 ; filles 888,889 chacune ; mère 444,444 ; père 444,444 (arrondi à la roupie la plus proche). C’est le cas de la Minbariyya : on a interrogé Ali ibn Abi Talib à ce sujet alors qu’il était en chaire (minbar), et il a répondu que le huitième de l’épouse était devenu un neuvième.",
+          "Trois filles : les 2/3 sont partagés en trois, 666,667 chacune ; mère et père 500,000 chacun.\n\nLe défunt a aussi laissé une épouse : les parts fixes totalisent maintenant 27/24 de la succession, donc le ['awl](/learn/awl) (réduction proportionnelle des parts) réduit chacune d’elles en proportion. Épouse 333,333 ; filles 888,889 chacune ; mère 444,444 ; père 444,444 (arrondi à la roupie la plus proche). C’est le cas de la Minbariyya : on rapporte qu’Ali ibn Abi Talib a été interrogé à ce sujet alors qu’il était en chaire (minbar), et qu’il a répondu que le huitième de l’épouse était devenu un neuvième.",
       },
     ],
     faqs: [

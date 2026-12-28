@@ -217,7 +217,7 @@ export const FR_CASE_EXTRAS_TEXT_PART2: Record<string, CaseExtrasText> = {
       {
         heading: "Résiduaire « avec autrui »",
         body:
-          "Une sœur germaine a normalement une part fixe. Lorsque le défunt laisse une fille (ou une fille du fils) et pas de fils, la sœur prend plutôt ce qui reste après la part de la fille. Les savants appellent cela [asabah ma'a al-ghayr](/learn/full-and-half-siblings). Cela repose sur le jugement d’Abdullah ibn Mas'ud (rapporté dans Sahih al-Bukhari), qui déclara suivre le propre jugement du Prophète (paix et bénédictions sur lui) : la fille prit la moitié, la fille du fils un sixième, et la sœur le reste.",
+          "Une sœur germaine a normalement une part fixe. Lorsque le défunt laisse une fille (ou une fille du fils) et pas de fils, la sœur prend plutôt ce qui reste après la part de la fille. Les savants appellent cela [asabah ma'a al-ghayr](/learn/full-and-half-siblings). Cela repose sur le jugement d’Abdullah ibn Mas'ud (rapporté dans Sahih al-Bukhari), qui déclara suivre le jugement du Prophète (paix et bénédictions sur lui) : la fille prit la moitié, la fille du fils un sixième, et la sœur le reste.",
       },
       {
         heading: "Pourquoi elle prend le reliquat et non une moitié fixe",

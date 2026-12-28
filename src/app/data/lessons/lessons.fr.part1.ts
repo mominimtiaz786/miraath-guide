@@ -265,7 +265,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         heading: 'La part de la mère',
         body:
-          'Le verset 4:11 du Coran donne à la mère l’une de trois parts :\n\n1/6 si le défunt a laissé un enfant ou un enfant de son fils, ou deux frères ou sœurs ou plus, de quelque type que ce soit. Les frères et sœurs réduisent sa part même lorsqu’ils sont eux-mêmes exclus par le père et n’héritent de rien.\n\n1/3 de la succession entière lorsque aucun d’eux n’est présent.\n\n1/3 de ce qui reste après la part du conjoint dans les deux cas d’Omar ([Umariyyatayn](/common-cases/wife-and-both-parents)) : lorsque les seuls héritiers sont un mari ou une épouse avec les deux parents.',
+          'Les parts de la mère reposent sur le verset 4:11 du Coran et, dans les deux cas d’Omar (Umariyyatayn), sur la décision des Compagnons :\n\n1/6 si le défunt a laissé un enfant ou un enfant de son fils, ou deux frères ou sœurs ou plus, de quelque type que ce soit. Les frères et sœurs réduisent sa part même lorsqu’ils sont eux-mêmes exclus par le père et n’héritent de rien.\n\n1/3 de la succession entière lorsque aucun d’eux n’est présent.\n\n1/3 de ce qui reste après la part du conjoint dans les deux cas d’Omar ([Umariyyatayn](/common-cases/wife-and-both-parents)) : lorsque les seuls héritiers sont un mari ou une épouse avec les deux parents.',
       },
       {
         heading: 'La part de la mère : trois exemples chiffrés',
@@ -275,7 +275,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         heading: "Umariyyatayn",
         body:
-          'Avec un mari et les deux parents, appliquer à la lettre 1/3 pour la mère lui donnerait 1/3 et au père seulement 1/6, ce qui inverserait la double part habituelle du père. Omar ibn al-Khattab a décidé qu’elle prend 1/3 de ce qui reste après la part du conjoint, et les Compagnons ont été d’accord.\n\nSur PKR 12,000,000 avec un mari et les deux parents : mari 6,000,000 ; mère 2,000,000 (un tiers des 6,000,000 restants) ; père 4,000,000. Avec une épouse et les deux parents : épouse 3,000,000 ; mère 3,000,000 ; père 6,000,000.',
+          'Avec un mari et les deux parents, appliquer à la lettre 1/3 pour la mère lui donnerait 1/3 et au père seulement 1/6, ce qui inverserait la double part habituelle du père. Omar ibn al-Khattab a décidé qu’elle prend 1/3 de ce qui reste après la part du conjoint, et la majorité des Compagnons a été d’accord.\n\nSur PKR 12,000,000 avec un mari et les deux parents : mari 6,000,000 ; mère 2,000,000 (un tiers des 6,000,000 restants) ; père 4,000,000. Avec une épouse et les deux parents : épouse 3,000,000 ; mère 3,000,000 ; père 6,000,000.',
       },
       {
         heading: 'La part du père',
@@ -295,7 +295,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         heading: 'Les grands-mères',
         body:
-          'La part de la grand-mère vient de la Sunna : Abu Bakr a donné 1/6 à la grand-mère après qu’al-Mughirah ibn Shu’bah et Muhammad ibn Maslamah ont témoigné que le Prophète (paix et bénédictions sur lui) l’avait fait ([Sunan Abi Dawud](/sources)).\n\nLa grand-mère maternelle et la grand-mère paternelle se partagent à égalité ce seul 1/6 si toutes deux y ont droit. La mère [exclut](/learn/hajb) toutes les grands-mères. Le père exclut sa propre mère, mais pas la mère de la mère. Une grand-mère plus proche exclut une grand-mère plus éloignée.\n\nPar exemple, si un homme laisse son fils et la mère de sa mère (sa propre mère et son père étant décédés), la grand-mère prend 1/6 : PKR 2,000,000 sur 12,000,000, et le fils le reste.',
+          'La part de la grand-mère vient de la Sunna : Abu Bakr a donné 1/6 à la grand-mère après qu’al-Mughirah ibn Shu’bah et Muhammad ibn Maslamah ont témoigné que le Prophète (paix et bénédictions sur lui) l’avait fait ([Sunan Abi Dawud et Jami’ al-Tirmidhi](/sources)).\n\nLa grand-mère maternelle et la grand-mère paternelle se partagent à égalité ce seul 1/6 si toutes deux y ont droit. La mère [exclut](/learn/hajb) toutes les grands-mères. Le père exclut sa propre mère, mais pas la mère de la mère. Une grand-mère plus proche exclut une grand-mère plus éloignée.\n\nPar exemple, si un homme laisse son fils et la mère de sa mère (sa propre mère et son père étant décédés), la grand-mère prend 1/6 : PKR 2,000,000 sur 12,000,000, et le fils le reste.',
       },
     ],
     faqs: [
@@ -358,7 +358,7 @@ export const FR_LESSON_TEXT_PART1: Record<string, LessonText> = {
       {
         heading: 'Les enfants du fils',
         body:
-          'Le fils du fils et la fille du fils n’héritent que s’il n’y a pas de fils. Un fils exclut tous les enfants de son frère ainsi que les siens.\n\nEn l’absence de tout enfant, les enfants du fils prennent leur place : le fils du fils comme résiduaire, une seule fille du fils avec 1/2, deux ou plus avec 2/3.\n\nAvec exactement une fille et aucun fils du fils, la fille du fils (ou plusieurs ensemble) prend 1/6, ce qui complète les 2/3 que les filles peuvent recevoir en tant que catégorie. Cela repose sur la décision d’Ibn Mas’ud rapportée dans Sahih al-Bukhari.\n\nAvec deux filles ou plus, les 2/3 sont épuisés et la fille du fils est exclue, sauf si un fils du fils de son degré est présent. Il la rend alors résiduaire avec lui, selon le rapport de 2:1.\n\nPar exemple, un homme laisse une fille, une fille de son fils et son frère germain, avec PKR 12,000,000. La fille prend 1/2 : 6,000,000. La fille du fils prend 1/6 : 2,000,000. Le frère prend les 4,000,000 restants en tant qu’héritier résiduaire.',
+          'Le fils du fils et la fille du fils n’héritent que s’il n’y a pas de fils. Un fils exclut tous les enfants de son frère ainsi que les siens.\n\nEn l’absence de tout enfant, les enfants du fils prennent leur place : le fils du fils comme résiduaire, une seule fille du fils avec 1/2, deux ou plus avec 2/3.\n\nAvec exactement une fille et aucun fils du fils, la fille du fils (ou plusieurs ensemble) prend 1/6, ce qui complète les 2/3 que les filles peuvent recevoir en tant que catégorie. Cela repose sur le jugement du Prophète (paix et bénédictions sur lui) rapporté par Abdullah ibn Mas’ud dans Sahih al-Bukhari (6736).\n\nAvec deux filles ou plus, les 2/3 sont épuisés et la fille du fils est exclue, sauf si un fils du fils de son degré est présent. Il la rend alors résiduaire avec lui, selon le rapport de 2:1.\n\nPar exemple, un homme laisse une fille, une fille de son fils et son frère germain, avec PKR 12,000,000. La fille prend 1/2 : 6,000,000. La fille du fils prend 1/6 : 2,000,000. Le frère prend les 4,000,000 restants en tant qu’héritier résiduaire.',
       },
       {
         heading: 'Les petits-enfants peuvent-ils hériter de leurs grands-parents ?',

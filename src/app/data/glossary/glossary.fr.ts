@@ -107,7 +107,7 @@ export const FR_GLOSSARY_TEXT: Record<string, GlossaryText> = {
     term: 'Kalalah',
     romanUrdu: 'Kalalah',
     definition:
-      'Une personne qui meurt sans laisser d’enfant ni de père (dans l’école hanafite, ni de grand-père paternel non plus). C’est seulement alors que les frères et sœurs peuvent hériter, en vertu des versets 4:12 et 4:176 du Coran.',
+      'Une personne qui meurt sans laisser d’enfant ou de descendant du fils, ni de père (dans l’école hanafite, ni de grand-père paternel non plus). Les parts fixes des frères et sœurs dans les versets 4:12 et 4:176 du Coran s’appliquent dans cette situation. Les frères et sœurs germains et consanguins peuvent aussi hériter d’un reliquat aux côtés de filles ou de filles du fils selon les règles du fiqh.',
   },
 
   // --- Calcul des parts ---

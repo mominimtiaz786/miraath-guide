@@ -248,7 +248,7 @@ export const FR_LESSON_TEXT_PART2: Record<string, LessonText> = {
       {
         heading: 'Le cas de la Minbariyya',
         body:
-          'Un homme laisse [son épouse, deux filles et ses deux parents](/common-cases/two-daughters-with-parents) : l’épouse 1/8, les filles 2/3, le père 1/6, la mère 1/6. Sur 24 : 3 + 16 + 4 + 4 = 27. Le cas tire son nom du minbar (la chaire) : Ali ibn Abi Talib fut interrogé à son sujet pendant un sermon et répondit aussitôt que le huitième de l’épouse était devenu un neuvième, puisque 3/27 font 1/9.\n\nSur PKR 12,000,000 : l’épouse reçoit 1,333,333 ; les filles 3,555,556 chacune ; le père 1,777,778 ; la mère 1,777,778.',
+          'Un homme laisse [son épouse, deux filles et ses deux parents](/common-cases/two-daughters-with-parents) : l’épouse 1/8, les filles 2/3, le père 1/6, la mère 1/6. Sur 24 : 3 + 16 + 4 + 4 = 27. Le cas tire son nom du minbar (la chaire) : selon un récit classique, Ali ibn Abi Talib fut interrogé à son sujet pendant un sermon et répondit aussitôt que le huitième de l’épouse était devenu un neuvième, puisque 3/27 font 1/9.\n\nSur PKR 12,000,000 : l’épouse reçoit 1,333,333 ; les filles 3,555,556 chacune ; le père 1,777,778 ; la mère 1,777,778.',
       },
       {
         heading: 'Quelles familles augmentent quel dénominateur',
