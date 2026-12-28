@@ -78,26 +78,11 @@ export class HomePageComponent implements OnDestroy {
       } else {
         this.structuredData.remove('home-faq');
       }
-      this.structuredData.set('app', {
-        '@context': 'https://schema.org',
-        '@type': 'WebApplication',
-        name: 'Miraath Guide',
-        url: `${SITE_URL}${this.localeUrl.localize('/')}`,
-        applicationCategory: 'EducationalApplication',
-        operatingSystem: 'Any',
-        description: this.i18n.t('home.body'),
-        offers: {
-          '@type': 'Offer',
-          price: '0',
-          priceCurrency: 'USD',
-        },
-      });
     });
   }
 
   ngOnDestroy(): void {
     this.structuredData.remove('website');
-    this.structuredData.remove('app');
     this.structuredData.remove('organization');
     this.structuredData.remove('home-faq');
   }
