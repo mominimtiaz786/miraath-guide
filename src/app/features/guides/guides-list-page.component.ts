@@ -32,6 +32,15 @@ import { isPathReleased } from '../../data/release/release';
           <a [routerLink]="localeUrl.localize('/')">Islamic inheritance calculator</a>; for unfamiliar terms, see the
           <a [routerLink]="localeUrl.localize('/glossary')">Faraid glossary</a>.
         </p>
+        @if (released('/learn/foundations-of-inheritance')) {
+        <p>
+          The guides assume the basic rules. If Faraid is new to you, start with the lesson on the
+          <a [routerLink]="localeUrl.localize('/learn/foundations-of-inheritance')">rules of inheritance in Islam</a>: it
+          explains who can inherit, what is paid from the estate before anyone else, and why some relatives take a fixed
+          fraction while others take what is left. The other
+          <a [routerLink]="localeUrl.localize('/learn')">Faraid lessons</a> then take each step in turn.
+        </p>
+        }
         @if (released('/common-cases')) {
         <p>
           The guides answer a question across every family situation. If you would rather see one family worked through from

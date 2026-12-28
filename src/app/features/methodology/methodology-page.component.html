@@ -159,6 +159,13 @@
         The <a [routerLink]="localeUrl.localize('/sources')">sources page</a> lists the Qur'anic verses, hadith and fiqh
         references behind each rule.
       </p>
+      @if (released('/learn/foundations-of-inheritance')) {
+        <p>
+          For a plain-language walk through the same rules, from the conditions for inheriting to the impediments that
+          exclude an heir, read the lesson on the
+          <a [routerLink]="localeUrl.localize('/learn/foundations-of-inheritance')">rules of inheritance in Islam</a>.
+        </p>
+      }
     </div>
   </section>
 }
