@@ -11,17 +11,17 @@
   <section id="author" class="author-section">
     <h2>{{ i18n.t('aboutPage.authorHeading') }}</h2>
     <div class="author-card">
-      <img [src]="author.avatar" [alt]="author.name" width="96" height="96" loading="lazy" decoding="async" />
+      <img [src]="author.avatar" [alt]="i18n.t('byline.authorName')" width="96" height="96" loading="lazy" decoding="async" />
       <div>
-        <p class="author-name">{{ author.name }}</p>
-        <p class="author-role">{{ author.role }}</p>
+        <p class="author-name">{{ i18n.t('byline.authorName') }}</p>
+        <p class="author-role">{{ i18n.t('byline.authorRole') }}</p>
       </div>
     </div>
     <p>{{ i18n.t('aboutPage.authorBody') }}</p>
     <p>{{ i18n.t('aboutPage.authorVideos') }}</p>
     <ul class="link-list">
       @for (social of author.socials; track social.url) {
-        <li><a class="text-link-inline" [href]="social.url" target="_blank" rel="noopener me">{{ social.label }}: {{ social.handle }}</a></li>
+        <li><a class="text-link-inline" [href]="social.url" target="_blank" rel="noopener me">{{ i18n.t('socialLabels.' + social.label) }}: {{ social.handle }}</a></li>
       }
       <li>{{ i18n.t('aboutPage.emailLabel') }}: <a class="text-link-inline" [href]="'mailto:' + author.email">{{ author.email }}</a></li>
     </ul>
@@ -65,26 +65,14 @@
     </p>
   </section>
 
-  @if (isEnglish()) {
-    <section>
-      <h2>How Miraath Guide's content is checked</h2>
-      <ul>
-        <li>
-          Every rule comes from a Qur'anic verse, a hadith or the documented Hanafi position in works such as al-Sirajiyyah.
-          The <a class="text-link-inline" [routerLink]="localeUrl.localize('/sources')">sources page</a> lists each one and
-          what it is used for.
-        </li>
-        <li>
-          The calculator is tested automatically against 20 classical worked cases, including Umariyyatayn, Minbariyya and
-          Mushtaraka, every time it changes. The
-          <a class="text-link-inline" [routerLink]="localeUrl.localize('/methodology')">methodology page</a> lists them,
-          along with the cases it does not handle.
-        </li>
-        <li>Lessons, guides and worked cases cite the verse or hadith behind each share and show the date they were last reviewed.</li>
-        <li>Reported errors are checked against the rule set, and corrections are published on the page they affect.</li>
-      </ul>
-    </section>
-  }
+  <section>
+    <h2>{{ i18n.t('aboutPage.checkedHeading') }}</h2>
+    <ul>
+      @for (item of checkedItems(); track $index) {
+        <li><app-rich-text [inline]="true" linkClass="text-link-inline" [body]="item" /></li>
+      }
+    </ul>
+  </section>
 
   <app-info-banner icon="GraduationCap" tone="gold">
     <p>

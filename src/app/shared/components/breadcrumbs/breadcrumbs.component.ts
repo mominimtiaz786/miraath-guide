@@ -3,6 +3,7 @@ import { RouterLink } from '@angular/router';
 import { StructuredDataService } from '../../../core/seo/structured-data.service';
 import { SITE_URL } from '../../../core/seo/seo.constants';
 import { LocaleUrlService } from '../../../i18n/locale-url.service';
+import { TranslationService } from '../../../i18n/translation.service';
 
 export interface Crumb {
   label: string;
@@ -16,7 +17,7 @@ export interface Crumb {
   standalone: true,
   imports: [RouterLink],
   template: `
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <nav class="breadcrumbs" [attr.aria-label]="i18n.t('common.breadcrumb')">
       <ol>
         @for (crumb of items(); track $index; let lastItem = $last) {
           <li>
@@ -58,6 +59,7 @@ export interface Crumb {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BreadcrumbsComponent implements OnDestroy {
+  protected readonly i18n = inject(TranslationService);
   protected readonly localeUrl = inject(LocaleUrlService);
   private readonly structuredData = inject(StructuredDataService);
   readonly items = input.required<Crumb[]>();

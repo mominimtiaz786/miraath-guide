@@ -31,9 +31,11 @@ export const CONTENT_PUBLISHED_ON = {
   guides: '2026-12-18',
 } as const;
 
-export function formatContentDate(isoDate: string): string {
+const ENGLISH_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+/** "18 December 2026"; pass the locale's month names (byline.months) for a translated page. */
+export function formatContentDate(isoDate: string, months: readonly string[] = ENGLISH_MONTHS): string {
   const [year, month, day] = isoDate.split('-').map(Number);
-  const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   return `${day} ${months[month - 1]} ${year}`;
 }
 

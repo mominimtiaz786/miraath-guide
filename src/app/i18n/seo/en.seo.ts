@@ -94,4 +94,25 @@ export const EN_SEO: SeoDictionary = {
     description: "The page you're looking for may have moved or no longer exists.",
     robots: 'noindex, follow',
   },
+  guides: {
+    title: 'Islamic Inheritance Guides for Women and Families | Miraath Guide',
+    description:
+      "Plain-English guides to inheritance in Islam: the wife's and daughter's shares, women's rights, inheritance with no children, and worked examples.",
+  },
+  guideNotFound: {
+    title: 'Guide Not Found | Miraath Guide',
+    description: "This guide couldn't be found. Browse the Islamic inheritance guides on Miraath Guide.",
+    robots: 'noindex, follow',
+  },
+  sources: {
+    title: 'Inheritance Verses in the Quran (4:11, 4:12, 4:176) and Hadith',
+    description:
+      "The Quran's inheritance verses (An-Nisa 4:11, 4:12, 4:176) with Arabic and translation, a share-by-verse table, and the key hadith behind Faraid.",
+  },
+  contact: {
+    title: 'Contact Miraath Guide',
+    description:
+      'Contact Miraath Guide by email or Instagram to report a calculation error, ask about a lesson, or offer scholarly review.',
+    robots: 'noindex, follow',
+  },
 };

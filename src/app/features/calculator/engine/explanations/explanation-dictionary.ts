@@ -60,8 +60,8 @@ export const EXPLANATION_DICTIONARY: Record<string, ExplanationDictionaryEntry> 
   'grandmother.pool': {
     simple: 'The eligible grandmother(s) share one-sixth equally, since the mother is no longer alive.',
     detailed:
-      "A grandmother takes the mother's 1/6 by analogy when the mother is deceased, as established in hadith. Where two eligible grandmothers of the same degree are present, they share the 1/6 pool equally.",
-    sourceRefs: ['bukhari-6732'],
+      "A grandmother takes 1/6 when the mother is deceased, as established in the Sunnah and agreed by consensus. Where two eligible grandmothers of the same degree are present, they share the 1/6 pool equally.",
+    sourceRefs: ['tirmidhi-2101'],
   },
 
   // Father / grandfather
@@ -138,13 +138,13 @@ export const EXPLANATION_DICTIONARY: Record<string, ExplanationDictionaryEntry> 
   'fullSister.residuaryWithBrothers': {
     simple: "The full sister(s) join their full brother(s) as residuary heirs, receiving half of what each brother receives.",
     detailed: "When a full brother is present, full sisters no longer take a fixed share; instead they become residuary (asabah) alongside him, at a 2:1 male-to-female ratio.",
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-176', 'bukhari-6732'],
   },
   'fullSister.asabahMaaGhayr': {
     simple: "The full sister(s) become residuary heirs (asabah ma'a al-ghayr) because of the daughter(s)/son's daughter(s), and take the remaining estate.",
     detailed:
       "With a female descendant present, a female descendant's fixed share and no full brother, full sisters convert from fixed-share heirs into residuary heirs (asabah ma'a al-ghayr) and take whatever remains after the female descendants' fixed shares. This also blocks every lower residuary tier, including paternal half-brothers.",
-    sourceRefs: ['quran-4-176', 'bukhari-6732'],
+    sourceRefs: ['bukhari-6736'],
   },
 
   // Paternal half-sisters
@@ -166,7 +166,7 @@ export const EXPLANATION_DICTIONARY: Record<string, ExplanationDictionaryEntry> 
   'paternalHalfSister.residuaryWithHalfBrothers': {
     simple: 'The paternal half-sister(s) join their paternal half-brother(s) as residuary heirs, receiving half of what each half-brother receives.',
     detailed: "When a paternal half-brother is present, paternal half-sisters no longer take a fixed share; instead they become residuary alongside him, at a 2:1 male-to-female ratio.",
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-176', 'bukhari-6732'],
   },
 
   // Maternal siblings
@@ -196,24 +196,24 @@ export const EXPLANATION_DICTIONARY: Record<string, ExplanationDictionaryEntry> 
   "sonsSon.residuary": {
     simple: "The son's son(s) receive the residue, together with any son's daughters at a 2:1 ratio.",
     detailed: "With no son present, a son's son is residuary in the son's place, sharing the residue with any son's daughters at a 2:1 ratio.",
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-11', 'bukhari-6732'],
   },
   'sonsDaughter.residuaryWithSonsSons': {
     simple: "The son's daughter(s) receive half of what each son's son receives, as residuary heirs alongside them.",
     detailed: "With a son's son present, son's daughters no longer take a fixed share; they become residuary alongside him at a 2:1 male-to-female ratio.",
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-11', 'bukhari-6732'],
   },
 
   // Residuary siblings
   'fullBrother.residuary': {
     simple: 'The full brother(s) receive the residue, together with any full sisters at a 2:1 ratio.',
     detailed: "Full brothers are residuary heirs in a kalalah case where no father figure or male descendant exists, sharing the residue with any full sisters at a 2:1 ratio.",
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-176', 'bukhari-6732'],
   },
   'paternalHalfBrother.residuary': {
     simple: 'The paternal half-brother(s) receive the residue, together with any paternal half-sisters at a 2:1 ratio.',
     detailed: "With no full brother present, paternal half-brothers are residuary in a kalalah case, sharing the residue with any paternal half-sisters at a 2:1 ratio.",
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-176', 'bukhari-6732'],
   },
   'fullNephew.residuary': {
     simple: "The full brother's son(s) receive the entire residue.",
@@ -265,17 +265,17 @@ export const EXPLANATION_DICTIONARY: Record<string, ExplanationDictionaryEntry> 
   'blocked.grandmotherByMother': {
     simple: 'Grandmothers do not inherit and were not asked about, because the mother is alive.',
     detailed: 'A living mother blocks every grandmother from inheriting, so the wizard skips the grandmother question entirely.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['tirmidhi-2101'],
   },
   'blocked.siblingsByFatherFigure': {
     simple: 'Siblings of every kind are blocked from inheriting by the father or paternal grandfather.',
     detailed: 'The Hanafi position holds that a living father-figure (father or, in his absence, the paternal grandfather) blocks all siblings - full, paternal half-, and maternal - and everything below them in the residuary chain.',
-    sourceRefs: ['quran-4-11'],
+    sourceRefs: ['quran-4-12', 'quran-4-176'],
   },
   'blocked.siblingsByMaleDescendant': {
     simple: 'Siblings of every kind are blocked from inheriting by a male descendant of the deceased.',
     detailed: "A son or son's son blocks all siblings - full, paternal half-, and maternal - from inheriting.",
-    sourceRefs: ['quran-4-11'],
+    sourceRefs: ['quran-4-12', 'quran-4-176'],
   },
   'blocked.extendedByCloserHeir': {
     simple: 'Extended paternal relatives were not asked about because a closer heir already exists in this case.',
@@ -292,7 +292,7 @@ export const EXPLANATION_DICTIONARY: Record<string, ExplanationDictionaryEntry> 
   'blocked.paternalHalfSisterByFullSisters': {
     simple: 'The paternal half-sister(s) do not inherit because two or more full sisters already take the full share available to sisters.',
     detailed: 'With two or more full sisters already sharing the pooled 2/3 (or acting as asabah ma\'a al-ghayr), there is nothing left for a paternal half-sister, and no paternal half-brother is present to make her residuary.',
-    sourceRefs: ['quran-4-176'],
+    sourceRefs: ['quran-4-176', 'bukhari-6736'],
   },
   'blocked.paternalHalfBrotherByFullBrothers': {
     simple: 'The paternal half-brother(s) do not inherit because full brothers, being closer in blood, take the residue instead.',
@@ -307,7 +307,7 @@ export const EXPLANATION_DICTIONARY: Record<string, ExplanationDictionaryEntry> 
   'blocked.paternalHalfBrotherByFullSisters': {
     simple: "The paternal half-brother(s) do not inherit because the full sister(s) already absorb the entire residue as asabah ma'a al-ghayr.",
     detailed: "When full sisters convert to residuary heirs alongside a female descendant, they take the entire remaining residue and block every lower residuary tier, including paternal half-brothers.",
-    sourceRefs: ['quran-4-176'],
+    sourceRefs: ['bukhari-6736'],
   },
   'blocked.residueExhausted': {
     simple: 'This relative does not inherit because the fixed-share heirs already account for the entire estate, leaving no residue.',

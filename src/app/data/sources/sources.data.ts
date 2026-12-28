@@ -35,7 +35,23 @@ export const SOURCE_REFERENCES: Record<string, SourceReference> = {
     url: 'https://sunnah.com/bukhari:6732',
     label: 'Sahih al-Bukhari 6732',
     translation:
-      'The Prophet (peace be upon him) said: "Give the shares of the inheritance to those who are entitled to receive it, and whatever remains, should be given to the closest male relative of the deceased."',
+      'The Prophet (peace be upon him) said: "Give the fixed shares to those entitled to them, and whatever remains goes to the nearest male relative."',
     note: 'Primary basis for the residuary (asabah) chain and its ordering.',
+  },
+  'bukhari-6736': {
+    id: 'bukhari-6736',
+    url: 'https://sunnah.com/bukhari:6736',
+    label: 'Sahih al-Bukhari 6736',
+    translation:
+      'Abdullah ibn Mas\'ud was asked about a daughter, a son\'s daughter and a sister. He said: "I will judge in it by the judgement of the Prophet (peace be upon him): the daughter has half, the son\'s daughter a sixth, completing two-thirds, and what remains is for the sister."',
+    note: "Basis for a sister taking the residue alongside a daughter (asabah ma'a al-ghayr), and for a son's daughter completing two-thirds.",
+  },
+  'tirmidhi-2101': {
+    id: 'tirmidhi-2101',
+    url: 'https://sunnah.com/tirmidhi:2101',
+    label: "Jami' al-Tirmidhi 2101 (also Sunan Abi Dawud 2894)",
+    translation:
+      "A grandmother came to Abu Bakr asking about her inheritance. Al-Mughirah ibn Shu'bah testified that the Prophet (peace be upon him) had given the grandmother one-sixth, Muhammad ibn Maslamah confirmed it, and Abu Bakr gave her one-sixth.",
+    note: "Basis for the grandmother's 1/6, shared between eligible grandmothers; the ruling is agreed on by consensus.",
   },
 };

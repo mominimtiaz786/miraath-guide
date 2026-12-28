@@ -46,15 +46,13 @@ export class LessonDetailPageComponent implements OnDestroy {
   protected readonly lesson = computed(() => this.lessons.findBySlug(this.slug()));
   protected readonly relatedTerms = computed(() => this.lesson()?.relatedGlossaryTerms.map((term) => this.glossary.labelFor(term)) ?? []);
 
-  /** English-only FAQs; localized lessons inherit the field but have no translation of it. */
-  protected readonly isEnglish = computed(() => this.i18n.locale() === 'en');
   protected readonly crumbs = computed<Crumb[]>(() => [
     { label: this.i18n.t('nav.home'), path: '/' },
     { label: this.i18n.t('nav.learn'), path: '/learn' },
     { label: this.lesson()?.title ?? '' },
   ]);
   protected readonly currentPath = computed(() => `/learn/${this.slug() ?? ''}`);
-  protected readonly faqs = computed(() => (this.i18n.locale() === 'en' ? (this.lesson()?.faqs ?? []) : []));
+  protected readonly faqs = computed(() => this.lesson()?.faqs ?? []);
   protected readonly relatedCases = computed(
     () => this.lesson()?.relatedCases?.map((slug) => this.cases.findBySlug(slug)).filter((c) => c !== null) ?? [],
   );
@@ -79,19 +77,25 @@ export class LessonDetailPageComponent implements OnDestroy {
         return;
       }
       const locale = this.i18n.locale();
-      this.structuredData.set(
-        'lesson-article',
-        articleSchema({
-          headline: current.title,
-          description: seoData.description,
-          path: this.localeUrl.localize(path, locale),
-          datePublished: CONTENT_PUBLISHED_ON.lessons,
-          inLanguage: getLocaleDefinition(locale).htmlLang,
-          about: current.relatedGlossaryTerms,
-        }),
-      );
+      // Article schema describes the indexed English page only; translated pages are noindex.
+      if (locale === 'en') {
+        this.structuredData.set(
+          'lesson-article',
+          articleSchema({
+            headline: current.title,
+            description: seoData.description,
+            path: this.localeUrl.localize(path, locale),
+            datePublished: CONTENT_PUBLISHED_ON.lessons,
+            inLanguage: getLocaleDefinition(locale).htmlLang,
+            about: current.relatedGlossaryTerms,
+          }),
+        );
+      } else {
+        this.structuredData.remove('lesson-article');
+      }
+      // FAQ schema describes the indexed English page only.
       const faqs = this.faqs();
-      if (faqs.length > 0) {
+      if (faqs.length > 0 && locale === 'en') {
         this.structuredData.set('lesson-faq', faqSchema(faqs));
       } else {
         this.structuredData.remove('lesson-faq');

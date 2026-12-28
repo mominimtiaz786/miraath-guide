@@ -92,6 +92,8 @@ const publicRoutes: Routes = [
     path: 'guides',
     canMatch: [releasedPageGuard],
     loadComponent: () => import('./features/guides/guides-list-page.component').then((m) => m.GuidesListPageComponent),
+    // Content was English-only when this page launched: it stays out of any future hreflang set.
+    data: { seoKey: 'guides', canonicalPath: '/guides', englishOnly: true },
   },
   {
     path: 'guides/:slug',
@@ -101,10 +103,14 @@ const publicRoutes: Routes = [
   {
     path: 'sources',
     loadComponent: () => import('./features/sources/sources-page.component').then((m) => m.SourcesPageComponent),
+    // Content was English-only when this page launched: it stays out of any future hreflang set.
+    data: { seoKey: 'sources', canonicalPath: '/sources', englishOnly: true },
   },
   {
     path: 'contact',
     loadComponent: () => import('./features/contact/contact-page.component').then((m) => m.ContactPageComponent),
+    // Content was English-only when this page launched: it stays out of any future hreflang set.
+    data: { seoKey: 'contact', canonicalPath: '/contact', englishOnly: true },
   },
   {
     path: 'privacy',

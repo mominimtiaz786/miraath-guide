@@ -62,12 +62,12 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: 'Common misconceptions about inheritance in Islam',
         body:
-          "\"A married daughter has no share.\" She inherits exactly as an unmarried daughter does, and a dowry given at her wedding does not count against it. See the [daughter's share guide](/guides/daughter-share-in-inheritance).\n\n\"The eldest son decides, or takes the house.\" Every son takes the same share, and the house is divided in the same fractions as everything else.\n\n\"A widow gets nothing if there are sons.\" A wife always inherits: 1/8 with children and 1/4 without. See the [wife's share guide](/guides/wife-share-in-inheritance).\n\n\"Property can be divided while the parents are alive.\" What a parent gives during life is a gift (hiba), not inheritance, and inheritance only begins at death.\n\n\"If a sister says she forgives her share, it passes to her brothers.\" A share cannot be waived in advance or under pressure. She must first know and receive her share; she is then free to give it away.",
+          "\"A married daughter has no share.\" She inherits exactly as an unmarried daughter does, and a dowry given at her wedding does not count against it. See the [daughter's share guide](/guides/daughter-share-in-inheritance).\n\n\"The eldest son decides, or takes the house.\" Every son takes the same share, and the house is divided in the same fractions as everything else.\n\n\"A widow gets nothing if there are sons.\" A wife always inherits: 1/8 with children and 1/4 without. See the [wife's share guide](/guides/wife-share-in-inheritance).\n\n\"Property can be divided while the parents are alive.\" What a parent gives during life is a gift (hiba), not inheritance, and inheritance only begins at death.\n\n\"If a sister says she forgives her share, it passes to her brothers.\" A share cannot be waived in advance or under pressure. She must first know and receive her share; she is then free to give it away. The [guide to a sister's share in property](/guides/brother-and-sister-share-in-inheritance) explains how this works in practice.",
       },
       {
         heading: 'How inheritance works in Islam: the steps of every calculation',
         body:
-          "Every Faraid case, simple or complex, is worked out in the same order:\n\n1. Settle the estate: pay funeral costs, debts and any valid bequest.\n\n2. List the surviving relatives.\n\n3. Remove anyone who is blocked by a nearer relative ([Hajb](/learn/hajb)).\n\n4. Give each fixed-share heir their fraction.\n\n5. Give what remains to the nearest residuary heir.\n\n6. If the fixed shares add up to more than the estate, reduce them all in proportion ([Awl](/learn/awl)). If they leave a surplus and no residuary heir exists, return it to the blood relatives ([Radd](/learn/radd)).\n\nA short example shows the steps together. A man leaves his wife, one son, two daughters and a full brother, with PKR 12,000,000 left after his funeral, debts and bequest. The brother is blocked by the son. The wife takes her fixed 1/8: PKR 1,500,000. The remaining PKR 10,500,000 goes to the children, counting the son as two parts and each daughter as one: four parts of PKR 2,625,000, so the son receives PKR 5,250,000 and each daughter PKR 2,625,000.\n\nThe rest of these lessons take each step in turn, and [the calculator](/) applies all of them for your own family.",
+          "Every Faraid case, simple or complex, is worked out in the same order:\n\n1. Settle the estate: pay funeral costs, debts and any valid bequest.\n\n2. List the surviving relatives.\n\n3. Remove anyone who is blocked by a nearer relative ([Hajb](/learn/hajb)).\n\n4. Give each fixed-share heir their fraction.\n\n5. Give what remains to the nearest residuary heir.\n\n6. If the fixed shares add up to more than the estate, reduce them all in proportion ([Awl](/learn/awl)). If they leave a surplus and no residuary heir exists, return it to the blood relatives ([Radd](/learn/radd)).\n\nA short example shows the steps together. A man leaves his wife, one son, two daughters and a full brother, with PKR 12,000,000 left after his funeral, debts and bequest. The brother is blocked by the son. The wife takes her fixed 1/8: PKR 1,500,000. The remaining PKR 10,500,000 goes to the children, counting the son as two parts and each daughter as one: four parts of PKR 2,625,000, so the son receives PKR 5,250,000 and each daughter PKR 2,625,000.\n\nThe [eight worked inheritance examples](/learn/worked-examples) apply the same steps to other families, including Awl and Radd cases. The rest of these lessons take each step in turn, and [the calculator](/) applies all of them for your own family.",
       },
     ],
     faqs: [
@@ -298,7 +298,7 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: "The mother's share",
         body:
-          "Qur'an 4:11 gives the mother one of three shares:\n\n1/6 if the deceased left a child or son's child, or two or more brothers or sisters of any kind. The siblings reduce her even when they are themselves blocked by the father and inherit nothing.\n\n1/3 of the whole estate when none of those are present.\n\n1/3 of what remains after the spouse in the two [Umariyyatayn](/common-cases/wife-and-both-parents) cases: when the only heirs are a husband or wife together with both parents.",
+          "The mother's shares are based on Qur'an 4:11 and, in the two Umariyyatayn cases, the Companions' ruling:\n\n1/6 if the deceased left a child or son's child, or two or more brothers or sisters of any kind. The siblings reduce her even when they are themselves blocked by the father and inherit nothing.\n\n1/3 of the whole estate when none of those are present.\n\n1/3 of what remains after the spouse in the two [Umariyyatayn](/common-cases/wife-and-both-parents) cases: when the only heirs are a husband or wife together with both parents.",
       },
       {
         heading: "Mother's share: three worked examples",
@@ -308,7 +308,7 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: 'Umariyyatayn',
         body:
-          "With a husband and both parents, a literal 1/3 for the mother would give her 1/3 and the father only 1/6, reversing the father's usual double share. Umar ibn al-Khattab ruled that she takes 1/3 of what is left after the spouse, and the Companions agreed.\n\nOn PKR 12,000,000 with a husband and both parents: husband 6,000,000; mother 2,000,000 (a third of the remaining 6,000,000); father 4,000,000. With a wife and both parents: wife 3,000,000; mother 3,000,000; father 6,000,000.",
+          "With a husband and both parents, a literal 1/3 for the mother would give her 1/3 and the father only 1/6, reversing the father's usual double share. Umar ibn al-Khattab ruled that she takes 1/3 of what is left after the spouse, and the majority of the Companions agreed.\n\nOn PKR 12,000,000 with a husband and both parents: husband 6,000,000; mother 2,000,000 (a third of the remaining 6,000,000); father 4,000,000. With a wife and both parents: wife 3,000,000; mother 3,000,000; father 6,000,000.",
       },
       {
         heading: "The father's share",
@@ -328,7 +328,7 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: 'Grandmothers',
         body:
-          "A grandmother's share comes from the Sunnah: Abu Bakr gave the grandmother 1/6 after al-Mughirah ibn Shu'bah and Muhammad ibn Maslamah testified that the Prophet (peace be upon him) had done so ([Sunan Abi Dawud](/sources)).\n\nThe maternal and paternal grandmothers share this single 1/6 equally if both are eligible. The mother [blocks](/learn/hajb) every grandmother. The father blocks his own mother, but not the mother's mother. A nearer grandmother blocks a more distant one.\n\nFor example, if a man leaves his son and his mother's mother (his own mother and father having died), the grandmother takes 1/6: PKR 2,000,000 of 12,000,000, and the son the rest.",
+          "A grandmother's share comes from the Sunnah: Abu Bakr gave the grandmother 1/6 after al-Mughirah ibn Shu'bah and Muhammad ibn Maslamah testified that the Prophet (peace be upon him) had done so ([Sunan Abi Dawud and Jami' al-Tirmidhi](/sources)).\n\nThe maternal and paternal grandmothers share this single 1/6 equally if both are eligible. The mother [blocks](/learn/hajb) every grandmother. The father blocks his own mother, but not the mother's mother. A nearer grandmother blocks a more distant one.\n\nFor example, if a man leaves his son and his mother's mother (his own mother and father having died), the grandmother takes 1/6: PKR 2,000,000 of 12,000,000, and the son the rest.",
       },
     ],
     faqs: [
@@ -386,17 +386,17 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: 'Daughters, with and without a son',
         body:
-          "Qur'an 4:11 gives daughters three possible positions:\n\nOne daughter with no son: a fixed 1/2.\n\nTwo or more daughters with no son: a fixed 2/3, shared equally.\n\nDaughters with a son: no fixed share. Sons and daughters take the remainder together, each son receiving twice what each daughter receives.\n\nOn PKR 12,000,000 with [a son and two daughters](/guides/brother-and-sister-share-in-inheritance) and no other heirs: the estate is 4 units (2 + 1 + 1), so the son takes 6,000,000 and each daughter 3,000,000. On £240,000 the same family receives £120,000 and £60,000 each.",
+          "Qur'an 4:11 gives daughters three possible positions:\n\nOne daughter with no son: a fixed 1/2. With both parents also alive, see the case of [parents and one daughter](/common-cases/parents-one-daughter).\n\nTwo or more daughters with no son: a fixed 2/3, shared equally.\n\nDaughters with a son: no fixed share. Sons and daughters take the remainder together, each son receiving twice what each daughter receives.\n\nOn PKR 12,000,000 with [a son and two daughters](/guides/brother-and-sister-share-in-inheritance) and no other heirs: the estate is 4 units (2 + 1 + 1), so the son takes 6,000,000 and each daughter 3,000,000. On £240,000 the same family receives £120,000 and £60,000 each.",
       },
       {
         heading: 'When there are only daughters',
         body:
-          "Because daughters take fixed shares, there may be something left over. It goes to the nearest male relative on the father's side: the deceased's father, then his paternal grandfather, then his brother, nephew or paternal uncle. Only if no such relative exists is it returned to the daughters through Radd.\n\nOn PKR 12,000,000 with [a wife, two daughters and the deceased's full brother](/guides/daughter-share-in-inheritance): wife 1,500,000; daughters 8,000,000 (4,000,000 each); brother 2,500,000.",
+          "Because daughters take fixed shares, there may be something left over. It goes to the nearest male relative on the father's side: the deceased's father, then his paternal grandfather, then his brother, nephew or paternal uncle. Only if no such relative exists is it returned to the daughters through Radd.\n\nOn PKR 12,000,000 with [a wife, two daughters and the deceased's full brother](/guides/daughter-share-in-inheritance): wife 1,500,000; daughters 8,000,000 (4,000,000 each); brother 2,500,000.\n\nIf both parents survive instead, their two sixths take exactly the last third and nothing is left over, as the case of [two daughters with both parents](/common-cases/two-daughters-with-parents) shows.",
       },
       {
         heading: "A son's children",
         body:
-          "A son's son and son's daughter inherit only when there is no son. A son blocks all of his brother's children as well as his own.\n\nWith no children at all, the son's children step into their place: a son's son as residuary, a single son's daughter with 1/2, two or more with 2/3.\n\nWith exactly one daughter and no son's son, a son's daughter (or several together) takes 1/6, completing the 2/3 that daughters as a class can receive. This rests on the ruling of Ibn Mas'ud reported in Sahih al-Bukhari.\n\nWith two or more daughters, the 2/3 is used up and the son's daughter is blocked, unless a son's son of her level is present. He makes her residuary alongside him at 2:1.\n\nFor example, a man leaves one daughter, one son's daughter and his full brother, with PKR 12,000,000. The daughter takes 1/2: 6,000,000. The son's daughter takes 1/6: 2,000,000. The brother takes the remaining 4,000,000 as residuary heir.",
+          "A son's son and son's daughter inherit only when there is no son. A son blocks all of his brother's children as well as his own.\n\nWith no children at all, the son's children step into their place: a son's son as residuary, a single son's daughter with 1/2, two or more with 2/3.\n\nWith exactly one daughter and no son's son, a son's daughter (or several together) takes 1/6, completing the 2/3 that daughters as a class can receive. This rests on the Prophetic judgement reported by Abdullah ibn Mas'ud in Sahih al-Bukhari (6736).\n\nWith two or more daughters, the 2/3 is used up and the son's daughter is blocked, unless a son's son of her level is present. He makes her residuary alongside him at 2:1.\n\nFor example, a man leaves one daughter, one son's daughter and his full brother, with PKR 12,000,000. The daughter takes 1/2: 6,000,000. The son's daughter takes 1/6: 2,000,000. The brother takes the remaining 4,000,000 as residuary heir.",
       },
       {
         heading: 'Can grandchildren inherit from grandparents?',
@@ -714,7 +714,7 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: 'The Minbariyya case',
         body:
-          "A man leaves [his wife, two daughters and both parents](/common-cases/two-daughters-with-parents): wife 1/8, daughters 2/3, father 1/6, mother 1/6. Over 24: 3 + 16 + 4 + 4 = 27. The case is named after the minbar (pulpit): Ali ibn Abi Talib was asked about it during a sermon and answered at once that the wife's eighth had become a ninth, since 3/27 is 1/9.\n\nOn PKR 12,000,000: wife 1,333,333; daughters 3,555,556 each; father 1,777,778; mother 1,777,778.",
+          "A man leaves [his wife, two daughters and both parents](/common-cases/two-daughters-with-parents): wife 1/8, daughters 2/3, father 1/6, mother 1/6. Over 24: 3 + 16 + 4 + 4 = 27. The case is named after the minbar (pulpit): according to a classical report, Ali ibn Abi Talib was asked about it during a sermon and answered at once that the wife's eighth had become a ninth, since 3/27 is 1/9.\n\nOn PKR 12,000,000: wife 1,333,333; daughters 3,555,556 each; father 1,777,778; mother 1,777,778.",
       },
       {
         heading: 'Which families raise which base',
@@ -860,7 +860,7 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: 'How to calculate inheritance in Islam, step by step',
         body:
-          "1. Find the distributable estate. Take everything the deceased owned, then pay the funeral costs, every debt (including a wife's unpaid mahr) and any bequest of up to one-third. Only what is left is inherited.\n\n2. List every relative alive at the moment of death: spouse, children, grandchildren through sons, parents, grandparents, brothers and sisters, and so on.\n\n3. Remove anyone [blocked](/learn/hajb) by a nearer relative. A son, for example, blocks all brothers and sisters, and a father blocks the grandfather.\n\n4. Give each fixed-share heir their fraction (1/2, 1/4, 1/8, 2/3, 1/3 or 1/6). Write them over one base number, such as 24, so each share becomes a whole number of parts.\n\n5. Give whatever is left to the nearest residuary heir. When sons and daughters share it, count each son as two parts and each daughter as one.\n\n6. Check the total. If the parts add up to more than the base, raise the base to the total ([Awl](/learn/awl)). If they add up to less and no residuary heir exists, share the surplus among the blood relatives in proportion to their shares ([Radd](/learn/radd)).\n\nEach example below uses a distributable estate of PKR 12,000,000. The fractions are the same in any currency, so the same working applies to an estate in pounds or dollars.",
+          "1. Find the distributable estate. Take everything the deceased owned, then pay the funeral costs, every debt (including a wife's unpaid mahr) and any bequest of up to one-third. Only what is left is inherited.\n\n2. List every relative alive at the moment of death: spouse, children, grandchildren through sons, parents, grandparents, brothers and sisters, and so on.\n\n3. Remove anyone [blocked](/learn/hajb) by a nearer relative. A son, for example, blocks all brothers and sisters, and a father blocks the grandfather.\n\n4. Give each fixed-share heir their fraction (1/2, 1/4, 1/8, 2/3, 1/3 or 1/6). Write them over one base number, such as 24, so each share becomes a whole number of parts.\n\n5. Give whatever is left to the nearest residuary heir. When sons and daughters share it, count each son as two parts and each daughter as one; the lesson on [how children inherit](/learn/children-and-grandchildren) explains the rule.\n\n6. Check the total. If the parts add up to more than the base, raise the base to the total ([Awl](/learn/awl)). If they add up to less and no residuary heir exists, share the surplus among the blood relatives in proportion to their shares ([Radd](/learn/radd)).\n\nEach example below uses a distributable estate of PKR 12,000,000. The fractions are the same in any currency, so the same working applies to an estate in pounds or dollars.",
       },
       {
         heading: 'Example 1: wife, two sons, one daughter, father, mother',
@@ -885,17 +885,17 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: 'Example 5: wife, two daughters, father, mother (Minbariyya)',
         body:
-          "Wife 1/8, daughters 2/3, father 1/6, mother 1/6. Over 24: 3 + 16 + 4 + 4 = 27, so the denominator rises to 27.\n\nAmounts: wife 1,333,333; daughters 3,555,556 each; father 1,777,778; mother 1,777,778 (rounded to the rupee).",
+          "Wife 1/8, daughters 2/3, father 1/6, mother 1/6. Over 24: 3 + 16 + 4 + 4 = 27, so the denominator rises to 27.\n\nAmounts: wife 1,333,333; daughters 3,555,556 each; father 1,777,778; mother 1,777,778 (rounded to the rupee). Without the wife, the same family is the case of [two daughters with parents](/common-cases/two-daughters-with-parents), where the shares add up exactly.",
       },
       {
         heading: 'Example 6: mother and one daughter (Radd)',
         body:
-          "Mother 1/6, daughter 1/2. They add up to 2/3, and there is no residuary heir. The surplus is [returned](/learn/radd) in proportion 1 to 3.\n\nAmounts: mother 3,000,000; daughter 9,000,000.",
+          "Mother 1/6, daughter 1/2. They add up to 2/3, and there is no residuary heir. The surplus is [returned](/learn/radd) in proportion 1 to 3.\n\nAmounts: mother 3,000,000; daughter 9,000,000. If the father were also alive, he would take the surplus as residuary heir and there would be no Radd: see [parents and one daughter](/common-cases/parents-one-daughter).",
       },
       {
         heading: 'Example 7: wife, father, mother and two full brothers',
         body:
-          "No children, so the wife takes 1/4. The father blocks both brothers, so they inherit nothing. But two or more siblings still reduce the mother from 1/3 to 1/6, even though they are blocked themselves. Because of them, this is not an Umariyyatayn case. The father takes the remainder.\n\nAmounts: wife 3,000,000; mother 2,000,000; father 7,000,000; brothers nothing.",
+          "No children, so the wife takes 1/4. The father blocks both brothers, so they inherit nothing. But two or more siblings still reduce the mother from 1/3 to 1/6, even though they are blocked themselves. Because of them, this is not an Umariyyatayn case. The father takes the remainder.\n\nAmounts: wife 3,000,000; mother 2,000,000; father 7,000,000; brothers nothing. Brothers and sisters inherit only when the deceased left no son, son's son, father or paternal grandfather; the [brother and sister shares guide](/guides/brother-and-sister-share-in-inheritance) explains the rest.",
       },
       {
         heading: 'Example 8: wife, one daughter and a full brother',
