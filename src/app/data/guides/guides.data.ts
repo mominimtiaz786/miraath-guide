@@ -40,7 +40,7 @@ export const ALL_GUIDES: Guide[] = [
       {
         heading: 'Worked examples (estate of PKR 12,000,000)',
         body:
-          "Each example assumes the funeral costs, debts (including any unpaid mahr) and bequests have already been paid, leaving PKR 12,000,000 to distribute. The fractions are the same in any currency: on an estate of £240,000, a wife with children receives £30,000 and a wife without children £60,000.",
+          "Each example assumes the funeral costs, debts (including any unpaid mahr) and bequests have already been paid, leaving PKR 12,000,000 to distribute. The fractions are the same in any currency: on an estate of £240,000, a wife with children receives £30,000 and a wife without children £60,000. More families, with the wife alongside children and parents, are worked through in [how to calculate inheritance in Islam](/learn/worked-examples).",
         table: {
           headers: ['Family left behind', "Wife's share", 'Everyone else'],
           rows: [
@@ -164,7 +164,7 @@ export const ALL_GUIDES: Guide[] = [
       {
         heading: 'Worked examples (estate of PKR 12,000,000)',
         body:
-          'In each case the father has died and debts and bequests are already settled. The fractions are the same in any currency: on an estate of £240,000, one daughter alone receives £120,000 and two daughters £80,000 each.',
+          'In each case the father has died and debts and bequests are already settled. The fractions are the same in any currency: on an estate of £240,000, one daughter alone receives £120,000 and two daughters £80,000 each. For more families worked through step by step, see [eight inheritance examples with amounts](/learn/worked-examples).',
         table: {
           headers: ['Family left behind', "Daughters' share", 'Everyone else'],
           rows: [
@@ -179,12 +179,12 @@ export const ALL_GUIDES: Guide[] = [
       {
         heading: "How to work out each child's share: the 2:1 counting method",
         body:
-          "When sons and daughters inherit together, first give the fixed shares to the other heirs (such as the wife or the parents). Then count each son as 2 parts and each daughter as 1 part, and divide what is left by the total number of parts.\n\nFor example, a father leaves 2 sons and 2 daughters and no other heir, with a net estate of PKR 6,000,000. The parts are 2 + 2 + 1 + 1 = 6, so each part is worth PKR 1,000,000. Each son receives PKR 2,000,000 and each daughter PKR 1,000,000. If his wife were also alive, she would first take 1/8 (PKR 750,000) and the same six parts would share the remaining PKR 5,250,000.",
+          "When sons and daughters inherit together, first give the fixed shares to the other heirs (such as the wife or the parents). Then count each son as 2 parts and each daughter as 1 part, and divide what is left by the total number of parts.\n\nFor example, a father leaves 2 sons and 2 daughters and no other heir, with a net estate of PKR 6,000,000. The parts are 2 + 2 + 1 + 1 = 6, so each part is worth PKR 1,000,000. Each son receives PKR 2,000,000 and each daughter PKR 1,000,000. If his wife were also alive, she would first take 1/8 (PKR 750,000) and the same six parts would share the remaining PKR 5,250,000. The lesson on [children and grandchildren in Faraid](/learn/children-and-grandchildren) covers every position a son, daughter or grandchild can take.",
       },
       {
         heading: 'Inheritance in Islam if there are only daughters',
         body:
-          "The fourth example surprises many families (see the [wife, daughter and brother case](/common-cases/wife-daughter-and-brother)): when a man leaves daughters but no son, his brother receives what is left after the fixed shares. Daughters take fixed shares (1/2 or 2/3), and the remainder goes to the nearest male relative through the father's line, as the Prophet (peace be upon him) said: \"Give the fixed shares to those entitled to them, and whatever remains goes to the nearest male relative\" ([Sahih al-Bukhari 6732](https://sunnah.com/bukhari:6732)).\n\nIf the father's own father is alive, he takes that remainder instead of the brother. If there is no brother, it passes to a nephew, then a paternal uncle, and so on. Only when no such relative exists is the surplus returned to the daughters through [Radd](/learn/radd).\n\nParents who want to provide more for their daughters can do so during their lifetime through gifts (hiba), which take effect immediately and are not inheritance. A bequest cannot be used, because a will in favour of an heir needs the other heirs' consent.",
+          "The fourth example surprises many families (see the [wife, daughter and brother case](/common-cases/wife-daughter-and-brother)): when a man leaves daughters but no son, his brother receives what is left after the fixed shares. Daughters take fixed shares (1/2 or 2/3), and the remainder goes to the nearest male relative through the father's line, as the Prophet (peace be upon him) said: \"Give the fixed shares to those entitled to them, and whatever remains goes to the nearest male relative\" ([Sahih al-Bukhari 6732](https://sunnah.com/bukhari:6732)).\n\nIf the father's own father is alive, he takes that remainder instead of the brother. When there are two or more daughters and both of the deceased's parents are alive, the parents' two sixths use up the remainder exactly; see [two daughters with both parents](/common-cases/two-daughters-with-parents). If there is no brother, it passes to a nephew, then a paternal uncle, and so on. Only when no such relative exists is the surplus returned to the daughters through [Radd](/learn/radd).\n\nParents who want to provide more for their daughters can do so during their lifetime through gifts (hiba), which take effect immediately and are not inheritance. A bequest cannot be used, because a will in favour of an heir needs the other heirs' consent.",
       },
       {
         heading: "Daughter's share in her mother's property",
@@ -199,7 +199,7 @@ export const ALL_GUIDES: Guide[] = [
       {
         heading: "Why a daughter's share is half of a son's",
         body:
-          "The 2:1 ratio follows the financial duties Islamic law places on men. A son must pay mahr when he marries and must support his wife, children and, when they need it, his parents and unmarried sisters. A daughter has no such duty: her mahr, her inheritance and her earnings are hers alone, and her maintenance is owed to her by her father or husband.\n\nThe ratio is also not a rule for all women. A mother usually receives the same 1/6 as a father when the deceased has children, and [maternal brothers and sisters](/learn/full-and-half-siblings) always share equally.",
+          "The 2:1 ratio follows the financial duties Islamic law places on men. A son must pay mahr when he marries and must support his wife, children and, when they need it, his parents and unmarried sisters. A daughter has no such duty: her mahr, her inheritance and her earnings are hers alone, and her maintenance is owed to her by her father or husband.\n\nThe ratio is also not a rule for all women. A mother usually receives the same 1/6 as a father when the deceased has children, and [maternal brothers and sisters](/learn/full-and-half-siblings) always share equally. The [brother and sister guide](/guides/brother-and-sister-share-in-inheritance) looks at the same rule from the sister's side.",
       },
       {
         heading: 'Rights that are often ignored',
@@ -377,7 +377,7 @@ export const ALL_GUIDES: Guide[] = [
       {
         heading: "Sister's share in her father's property: the 2:1 rule",
         body:
-          "[Qur'an 4:11](https://quran.com/4/11): \"For the male, what is equal to the share of two females.\" After the fixed shares of the [surviving spouse](/guides/wife-share-in-inheritance) and [parents](/learn/parents-and-grandparents), the remainder is divided into units: two for each son, one for each daughter.\n\nTo find the amounts, count the units, divide the remainder by that number, and give each son two units and each daughter one. If there are only sisters and no brother, the rule changes: one sister (as a daughter) takes 1/2 and two or more share 2/3, as explained in the [daughter's share guide](/guides/daughter-share-in-inheritance). The same applies to her mother's property.\n\nThe fractions are the same in any currency: on an estate of £240,000 split between 2 brothers and 2 sisters, each brother receives £80,000 and each sister £40,000.",
+          "[Qur'an 4:11](https://quran.com/4/11): \"For the male, what is equal to the share of two females.\" After the fixed shares of the [surviving spouse](/guides/wife-share-in-inheritance) and [parents](/learn/parents-and-grandparents), the remainder is divided into units: two for each son, one for each daughter.\n\nTo find the amounts, count the units, divide the remainder by that number, and give each son two units and each daughter one. If there are only sisters and no brother, the rule changes: one sister (as a daughter) takes 1/2 and two or more share 2/3, as explained in the [daughter's share guide](/guides/daughter-share-in-inheritance). The same applies to her mother's property. The lesson on [how sons and daughters inherit](/learn/children-and-grandchildren) sets out each of these positions.\n\nThe fractions are the same in any currency: on an estate of £240,000 split between 2 brothers and 2 sisters, each brother receives £80,000 and each sister £40,000.",
         table: {
           caption: 'Estate of PKR 12,000,000',
           headers: ['Family left behind', 'Units', 'Shares'],
@@ -396,7 +396,7 @@ export const ALL_GUIDES: Guide[] = [
       {
         heading: "Sister's share in her brother's property",
         body:
-          "A brother or sister inherits from a deceased sibling only if the deceased left no son, no son's son, no father and no paternal grandfather. [A daughter](/guides/daughter-share-in-inheritance) does not block full or paternal siblings, but she does block [maternal siblings](/learn/full-and-half-siblings).\n\nThere are three kinds of siblings, each with its own rule:",
+          "A brother or sister inherits from a deceased sibling only if the deceased left no son, no son's son, no father and no paternal grandfather. [A daughter](/guides/daughter-share-in-inheritance) does not block full or paternal siblings, but she does block [maternal siblings](/learn/full-and-half-siblings). When the deceased left no child and no father at all, the case is called [kalalah](/learn/kalalah).\n\nThere are three kinds of siblings, each with its own rule:",
         bullets: [
           'Full siblings (same mother and father): brothers take twice what sisters take. A full sister alone takes 1/2; two or more take 2/3.',
           'Paternal half-siblings (same father): follow the full siblings, but are blocked by a full brother. A full sister who inherits 1/2 leaves a paternal half-sister 1/6. When two or more full sisters take 2/3, paternal half-sisters receive nothing unless a paternal half-brother is with them, who makes them residuary.',
