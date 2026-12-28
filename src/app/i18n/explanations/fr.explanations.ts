@@ -48,8 +48,8 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   },
   'grandmother.pool': {
     simple: 'La ou les grands-mères ayants droit se partagent un sixième à égalité, puisque la mère n’est plus en vie.',
-    detailed: 'Une grand-mère prend par analogie le 1/6 de la mère lorsque celle-ci est décédée, comme l’établit le hadith. Lorsque deux grands-mères ayants droit du même degré sont présentes, elles se partagent à égalité cette part commune de 1/6.',
-    sourceRefs: ['bukhari-6732'],
+    detailed: 'Une grand-mère prend 1/6 lorsque la mère est décédée, comme l’établit la Sunna et le confirme le consensus. Lorsque deux grands-mères ayants droit du même degré sont présentes, elles se partagent à égalité cette part commune de 1/6.',
+    sourceRefs: ['tirmidhi-2101'],
   },
 
   // Père / grand-père
@@ -125,12 +125,12 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'fullSister.residuaryWithBrothers': {
     simple: 'La ou les sœurs germaines rejoignent leur(s) frère(s) germain(s) comme héritières résiduaires et reçoivent la moitié de ce que reçoit chaque frère.',
     detailed: 'Lorsqu’un frère germain est présent, les sœurs germaines ne prennent plus de part fixe ; elles deviennent résiduaires (asabah) à ses côtés, selon un rapport de 2:1 entre homme et femme.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-176', 'bukhari-6732'],
   },
   'fullSister.asabahMaaGhayr': {
     simple: 'La ou les sœurs germaines deviennent héritières résiduaires avec autrui (asabah ma’a al-ghayr) du fait de la ou des filles ou filles du fils, et prennent le reste de la succession.',
     detailed: 'En présence d’une descendante, de la part fixe d’une descendante et en l’absence de frère germain, les sœurs germaines passent du statut d’héritières à part fixe à celui d’héritières résiduaires (asabah ma’a al-ghayr) et prennent tout ce qui reste après les parts fixes des descendantes. Cela exclut aussi tous les rangs résiduaires inférieurs, y compris les frères consanguins.',
-    sourceRefs: ['quran-4-176', 'bukhari-6732'],
+    sourceRefs: ['bukhari-6736'],
   },
 
   // Sœurs consanguines
@@ -152,7 +152,7 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'paternalHalfSister.residuaryWithHalfBrothers': {
     simple: 'La ou les sœurs consanguines rejoignent leur(s) frère(s) consanguin(s) comme héritières résiduaires et reçoivent la moitié de ce que reçoit chaque frère consanguin.',
     detailed: 'Lorsqu’un frère consanguin est présent, les sœurs consanguines ne prennent plus de part fixe ; elles deviennent résiduaires à ses côtés, selon un rapport de 2:1 entre homme et femme.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-176', 'bukhari-6732'],
   },
 
   // Frères et sœurs utérins
@@ -181,24 +181,24 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'sonsSon.residuary': {
     simple: 'Le ou les fils du fils reçoivent le reliquat, avec les éventuelles filles du fils selon un rapport de 2:1.',
     detailed: 'En l’absence de fils, un fils du fils est résiduaire à la place du fils et partage le reliquat avec les filles du fils présentes selon un rapport de 2:1.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-11', 'bukhari-6732'],
   },
   'sonsDaughter.residuaryWithSonsSons': {
     simple: 'La ou les filles du fils reçoivent la moitié de ce que reçoit chaque fils du fils, comme héritières résiduaires à leurs côtés.',
     detailed: 'En présence d’un fils du fils, les filles du fils ne prennent plus de part fixe ; elles deviennent résiduaires à ses côtés, selon un rapport de 2:1 entre homme et femme.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-11', 'bukhari-6732'],
   },
 
   // Frères et sœurs résiduaires
   'fullBrother.residuary': {
     simple: 'Le ou les frères germains reçoivent le reliquat, avec les éventuelles sœurs germaines selon un rapport de 2:1.',
     detailed: "Les frères germains sont héritiers résiduaires dans un cas de kalalah où il n’existe ni père ni grand-père paternel ni descendant mâle ; ils partagent le reliquat avec les sœurs germaines présentes selon un rapport de 2:1.",
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-176', 'bukhari-6732'],
   },
   'paternalHalfBrother.residuary': {
     simple: 'Le ou les frères consanguins reçoivent le reliquat, avec les éventuelles sœurs consanguines selon un rapport de 2:1.',
     detailed: 'En l’absence de frère germain, les frères consanguins sont résiduaires dans un cas de kalalah ; ils partagent le reliquat avec les sœurs consanguines présentes selon un rapport de 2:1.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-176', 'bukhari-6732'],
   },
   'fullNephew.residuary': {
     simple: 'Le ou les fils du frère germain reçoivent la totalité du reliquat.',
@@ -250,17 +250,17 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'blocked.grandmotherByMother': {
     simple: 'Les grands-mères n’héritent pas et la question n’a pas été posée, car la mère est en vie.',
     detailed: 'Une mère vivante exclut toutes les grands-mères de l’héritage : l’assistant saute donc entièrement la question sur la grand-mère.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['tirmidhi-2101'],
   },
   'blocked.siblingsByFatherFigure': {
     simple: 'Les frères et sœurs de tout type sont exclus de l’héritage par le père ou le grand-père paternel.',
     detailed: "Selon la position hanafite, un père vivant (ou, en son absence, le grand-père paternel vivant) exclut tous les frères et sœurs (germains, consanguins et utérins) ainsi que tous ceux qui viennent après eux dans la chaîne résiduaire.",
-    sourceRefs: ['quran-4-11'],
+    sourceRefs: ['quran-4-12', 'quran-4-176'],
   },
   'blocked.siblingsByMaleDescendant': {
     simple: 'Les frères et sœurs de tout type sont exclus de l’héritage par un descendant mâle du défunt.',
     detailed: 'Un fils ou un fils du fils exclut de l’héritage tous les frères et sœurs (germains, consanguins et utérins).',
-    sourceRefs: ['quran-4-11'],
+    sourceRefs: ['quran-4-12', 'quran-4-176'],
   },
   'blocked.extendedByCloserHeir': {
     simple: 'Les parents paternels plus éloignés n’ont pas fait l’objet de questions, car un héritier plus proche existe déjà dans ce cas.',
@@ -277,7 +277,7 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'blocked.paternalHalfSisterByFullSisters': {
     simple: 'La ou les sœurs consanguines n’héritent pas, car deux sœurs germaines ou plus prennent déjà toute la part disponible pour les sœurs.',
     detailed: 'Deux sœurs germaines ou plus se partageant déjà la part commune de 2/3 (ou agissant comme asabah ma’a al-ghayr), il ne reste rien pour une sœur consanguine, et aucun frère consanguin n’est présent pour la rendre résiduaire.',
-    sourceRefs: ['quran-4-176'],
+    sourceRefs: ['quran-4-176', 'bukhari-6736'],
   },
   'blocked.paternalHalfBrotherByFullBrothers': {
     simple: 'Le ou les frères consanguins n’héritent pas, car les frères germains, plus proches par le sang, prennent le reliquat à leur place.',
@@ -292,7 +292,7 @@ export const FR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'blocked.paternalHalfBrotherByFullSisters': {
     simple: 'Le ou les frères consanguins n’héritent pas, car la ou les sœurs germaines absorbent déjà tout le reliquat en tant qu’asabah ma’a al-ghayr.',
     detailed: 'Lorsque les sœurs germaines deviennent héritières résiduaires aux côtés d’une descendante, elles prennent tout le reliquat restant et excluent tous les rangs résiduaires inférieurs, y compris les frères consanguins.',
-    sourceRefs: ['quran-4-176'],
+    sourceRefs: ['bukhari-6736'],
   },
   'blocked.residueExhausted': {
     simple: 'Ce parent n’hérite pas, car les héritiers à part fixe absorbent déjà toute la succession et il ne reste aucun reliquat.',

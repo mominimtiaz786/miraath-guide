@@ -298,7 +298,7 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: "The mother's share",
         body:
-          "Qur'an 4:11 gives the mother one of three shares:\n\n1/6 if the deceased left a child or son's child, or two or more brothers or sisters of any kind. The siblings reduce her even when they are themselves blocked by the father and inherit nothing.\n\n1/3 of the whole estate when none of those are present.\n\n1/3 of what remains after the spouse in the two [Umariyyatayn](/common-cases/wife-and-both-parents) cases: when the only heirs are a husband or wife together with both parents.",
+          "The mother's shares are based on Qur'an 4:11 and, in the two Umariyyatayn cases, the Companions' ruling:\n\n1/6 if the deceased left a child or son's child, or two or more brothers or sisters of any kind. The siblings reduce her even when they are themselves blocked by the father and inherit nothing.\n\n1/3 of the whole estate when none of those are present.\n\n1/3 of what remains after the spouse in the two [Umariyyatayn](/common-cases/wife-and-both-parents) cases: when the only heirs are a husband or wife together with both parents.",
       },
       {
         heading: "Mother's share: three worked examples",
@@ -308,7 +308,7 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: 'Umariyyatayn',
         body:
-          "With a husband and both parents, a literal 1/3 for the mother would give her 1/3 and the father only 1/6, reversing the father's usual double share. Umar ibn al-Khattab ruled that she takes 1/3 of what is left after the spouse, and the Companions agreed.\n\nOn PKR 12,000,000 with a husband and both parents: husband 6,000,000; mother 2,000,000 (a third of the remaining 6,000,000); father 4,000,000. With a wife and both parents: wife 3,000,000; mother 3,000,000; father 6,000,000.",
+          "With a husband and both parents, a literal 1/3 for the mother would give her 1/3 and the father only 1/6, reversing the father's usual double share. Umar ibn al-Khattab ruled that she takes 1/3 of what is left after the spouse, and the majority of the Companions agreed.\n\nOn PKR 12,000,000 with a husband and both parents: husband 6,000,000; mother 2,000,000 (a third of the remaining 6,000,000); father 4,000,000. With a wife and both parents: wife 3,000,000; mother 3,000,000; father 6,000,000.",
       },
       {
         heading: "The father's share",
@@ -328,7 +328,7 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: 'Grandmothers',
         body:
-          "A grandmother's share comes from the Sunnah: Abu Bakr gave the grandmother 1/6 after al-Mughirah ibn Shu'bah and Muhammad ibn Maslamah testified that the Prophet (peace be upon him) had done so ([Sunan Abi Dawud](/sources)).\n\nThe maternal and paternal grandmothers share this single 1/6 equally if both are eligible. The mother [blocks](/learn/hajb) every grandmother. The father blocks his own mother, but not the mother's mother. A nearer grandmother blocks a more distant one.\n\nFor example, if a man leaves his son and his mother's mother (his own mother and father having died), the grandmother takes 1/6: PKR 2,000,000 of 12,000,000, and the son the rest.",
+          "A grandmother's share comes from the Sunnah: Abu Bakr gave the grandmother 1/6 after al-Mughirah ibn Shu'bah and Muhammad ibn Maslamah testified that the Prophet (peace be upon him) had done so ([Sunan Abi Dawud and Jami' al-Tirmidhi](/sources)).\n\nThe maternal and paternal grandmothers share this single 1/6 equally if both are eligible. The mother [blocks](/learn/hajb) every grandmother. The father blocks his own mother, but not the mother's mother. A nearer grandmother blocks a more distant one.\n\nFor example, if a man leaves his son and his mother's mother (his own mother and father having died), the grandmother takes 1/6: PKR 2,000,000 of 12,000,000, and the son the rest.",
       },
     ],
     faqs: [
@@ -396,7 +396,7 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: "A son's children",
         body:
-          "A son's son and son's daughter inherit only when there is no son. A son blocks all of his brother's children as well as his own.\n\nWith no children at all, the son's children step into their place: a son's son as residuary, a single son's daughter with 1/2, two or more with 2/3.\n\nWith exactly one daughter and no son's son, a son's daughter (or several together) takes 1/6, completing the 2/3 that daughters as a class can receive. This rests on the ruling of Ibn Mas'ud reported in Sahih al-Bukhari.\n\nWith two or more daughters, the 2/3 is used up and the son's daughter is blocked, unless a son's son of her level is present. He makes her residuary alongside him at 2:1.\n\nFor example, a man leaves one daughter, one son's daughter and his full brother, with PKR 12,000,000. The daughter takes 1/2: 6,000,000. The son's daughter takes 1/6: 2,000,000. The brother takes the remaining 4,000,000 as residuary heir.",
+          "A son's son and son's daughter inherit only when there is no son. A son blocks all of his brother's children as well as his own.\n\nWith no children at all, the son's children step into their place: a son's son as residuary, a single son's daughter with 1/2, two or more with 2/3.\n\nWith exactly one daughter and no son's son, a son's daughter (or several together) takes 1/6, completing the 2/3 that daughters as a class can receive. This rests on the Prophetic judgement reported by Abdullah ibn Mas'ud in Sahih al-Bukhari (6736).\n\nWith two or more daughters, the 2/3 is used up and the son's daughter is blocked, unless a son's son of her level is present. He makes her residuary alongside him at 2:1.\n\nFor example, a man leaves one daughter, one son's daughter and his full brother, with PKR 12,000,000. The daughter takes 1/2: 6,000,000. The son's daughter takes 1/6: 2,000,000. The brother takes the remaining 4,000,000 as residuary heir.",
       },
       {
         heading: 'Can grandchildren inherit from grandparents?',
@@ -714,7 +714,7 @@ export const ALL_LESSONS: Lesson[] = [
       {
         heading: 'The Minbariyya case',
         body:
-          "A man leaves [his wife, two daughters and both parents](/common-cases/two-daughters-with-parents): wife 1/8, daughters 2/3, father 1/6, mother 1/6. Over 24: 3 + 16 + 4 + 4 = 27. The case is named after the minbar (pulpit): Ali ibn Abi Talib was asked about it during a sermon and answered at once that the wife's eighth had become a ninth, since 3/27 is 1/9.\n\nOn PKR 12,000,000: wife 1,333,333; daughters 3,555,556 each; father 1,777,778; mother 1,777,778.",
+          "A man leaves [his wife, two daughters and both parents](/common-cases/two-daughters-with-parents): wife 1/8, daughters 2/3, father 1/6, mother 1/6. Over 24: 3 + 16 + 4 + 4 = 27. The case is named after the minbar (pulpit): according to a classical report, Ali ibn Abi Talib was asked about it during a sermon and answered at once that the wife's eighth had become a ninth, since 3/27 is 1/9.\n\nOn PKR 12,000,000: wife 1,333,333; daughters 3,555,556 each; father 1,777,778; mother 1,777,778.",
       },
       {
         heading: 'Which families raise which base',

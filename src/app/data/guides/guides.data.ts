@@ -686,7 +686,7 @@ export const ALL_GUIDES: Guide[] = [
       {
         heading: 'What wasiyyah means',
         body:
-          "Wasiyyah means an instruction someone leaves to be carried out after their death. In inheritance it usually means a bequest of property, but a wasiyyah can also cover non-financial wishes: who should wash and bury the body, who should look after young children, or which debts and trusts must be settled.\n\nBefore the inheritance verses, [Qur'an 2:180](https://quran.com/2/180) required a bequest to parents and relatives. Once Surah An-Nisa fixed each heir's share, the scholars held that this duty no longer applies to heirs; what remains is a bequest to others, which the inheritance verses mention twice: the shares apply \"after any bequest or debt\".",
+          "Wasiyyah means an instruction someone leaves to be carried out after their death. In inheritance it usually means a bequest of property, but a wasiyyah can also cover non-financial wishes: who should wash and bury the body, who should look after young children, or which debts and trusts must be settled.\n\nBefore the inheritance verses, [Qur'an 2:180](https://quran.com/2/180) required a bequest to parents and relatives. Once Surah An-Nisa fixed each heir's share, the scholars held that this duty no longer applies to heirs; what remains is a bequest to others, which the inheritance verses mention repeatedly: the shares apply \"after any bequest or debt\".",
       },
       {
         heading: 'The one-third limit',
@@ -728,7 +728,7 @@ export const ALL_GUIDES: Guide[] = [
           'State any bequests to non-heirs or charity, keeping the total within one-third.',
           'State that everything else is to be divided among your heirs according to the Islamic shares.',
           'Add non-financial wishes: funeral, burial and guardianship of young children.',
-          'Sign and date it before two trustworthy adult witnesses, as Qur\'an 5:106 advises, and review it after any birth, death, marriage or major purchase.',
+          'Qur\'an 5:106 addresses witnesses to a bequest. As a practical step for the written will, sign and date it before two trustworthy adult witnesses, and review it after any birth, death, marriage or major purchase.',
         ],
       },
       {
@@ -776,7 +776,7 @@ export const ALL_GUIDES: Guide[] = [
       {
         heading: 'What is hiba in Islam?',
         body:
-          "Hiba is the transfer of ownership of something during life, immediately and without payment. Islam encourages gifts: the Prophet (peace be upon him) told his Companions to exchange gifts, because gifts create love between people (al-Adab al-Mufrad). A gift can be anything the giver owns, from jewellery or cash to a house or a share in a business.\n\nThe important point for families is timing. Inheritance only begins at death and follows the fixed Faraid shares. A gift takes effect while the giver is alive, and the giver chooses who receives it, within the limits below.",
+          "Hiba is the transfer of ownership of something during life, immediately and without payment. Islam encourages gifts: the Prophet (peace be upon him) encouraged exchanging gifts so that people would love one another (al-Adab al-Mufrad 594). A gift can be anything the giver owns, from jewellery or cash to a house or a share in a business.\n\nThe important point for families is timing. Inheritance only begins at death and follows the fixed Faraid shares. A gift takes effect while the giver is alive, and the giver chooses who receives it, within the limits below.",
       },
       {
         heading: 'Conditions of a valid hiba',
@@ -875,12 +875,12 @@ export const ALL_GUIDES: Guide[] = [
       {
         heading: 'Impediment 1: killing the deceased',
         body:
-          "\"The killer does not inherit\" (Jami' al-Tirmidhi). An heir who kills the person they would inherit from loses their share, so that no one gains by hastening a death. In the Hanafi school this covers direct killing, including accidental killing, but not an indirect cause such as an accident on property the heir owned, and not a killing by a child or a person who is insane. A killing in lawful self-defence does not bar inheritance.",
+          "\"The killer does not inherit\" (Jami' al-Tirmidhi 2109; its chain is weak, but the ruling is supported by Sunan Abi Dawud 4564 and agreed on by scholarly consensus). An heir who kills the person they would inherit from loses their share, so that no one gains by hastening a death. In the Hanafi school this covers direct killing, including accidental killing, but not an indirect cause such as an accident on property the heir owned, and not a killing by a child or a person who is insane. A killing in lawful self-defence does not bar inheritance.",
       },
       {
         heading: 'Impediment 2: a difference of religion',
         body:
-          "\"A Muslim does not inherit from a non-Muslim, nor a non-Muslim from a Muslim\" (Sahih al-Bukhari and Sahih Muslim). This applies in both directions:",
+          "\"A Muslim does not inherit from a disbeliever, nor a disbeliever from a Muslim\" (Sahih al-Bukhari and Sahih Muslim). This applies in both directions:",
         bullets: [
           "A Christian or Jewish wife does not inherit from her Muslim husband, and he does not inherit from her.",
           'Children who have accepted Islam do not inherit from their non-Muslim parents, and the parents do not inherit from them.',

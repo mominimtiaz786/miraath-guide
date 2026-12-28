@@ -184,7 +184,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     icon: 'GitBranch',
     category: 'blocking',
     definition:
-      "A person who dies leaving no child and no father (in the Hanafi school, no paternal grandfather either). Only then can brothers and sisters inherit, under Qur'an 4:12 and 4:176.",
+      "A person who dies leaving no child or son's descendant and no father (in the Hanafi school, no paternal grandfather either). The fixed sibling shares in Qur'an 4:12 and 4:176 apply in this situation. Full and paternal siblings may also inherit a residue alongside daughters or son's daughters under the fiqh rules.",
     lessonSlug: 'kalalah',
   },
 

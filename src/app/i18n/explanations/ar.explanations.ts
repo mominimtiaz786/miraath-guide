@@ -51,8 +51,8 @@ export const AR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'grandmother.pool': {
     simple: 'تقتسم الجدة أو الجدات المستحقات السدس بالتساوي، لأن الأم لم تعد على قيد الحياة.',
     detailed:
-      'تأخذ الجدة سدس الأم 1/6 قياسا عند وفاة الأم، كما ثبت في الحديث. وإذا وُجدت جدتان مستحقتان من درجة واحدة اقتسمتا نصيب 1/6 بالتساوي.',
-    sourceRefs: ['bukhari-6732'],
+      'تأخذ الجدة 1/6 عند وفاة الأم، كما ثبت في السنة وأُجمع عليه. وإذا وُجدت جدتان مستحقتان من درجة واحدة اقتسمتا نصيب 1/6 بالتساوي.',
+    sourceRefs: ['tirmidhi-2101'],
   },
 
   // Father / grandfather
@@ -129,13 +129,13 @@ export const AR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'fullSister.residuaryWithBrothers': {
     simple: 'تشارك الأخت الشقيقة أو الأخوات الشقيقات الأخَ الشقيق أو الإخوةَ الأشقاء عصبةً، فتأخذ كل واحدة نصف ما يأخذه كل أخ.',
     detailed: 'عند وجود أخ شقيق لا تأخذ الأخوات الشقيقات فرضا، بل يصرن عصبة (عصبة بالغير) معه، بنسبة 2:1 للذكر مثل حظ الأنثيين.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-176', 'bukhari-6732'],
   },
   'fullSister.asabahMaaGhayr': {
     simple: 'تصير الأخت الشقيقة أو الأخوات الشقيقات عصبة (عصبة مع الغير) بسبب البنت أو البنات أو بنت الابن أو بنات الابن، فيأخذن باقي التركة.',
     detailed:
       'عند وجود فرع وارث أنثى وأخذه فرضه، وعدم وجود أخ شقيق، تتحول الأخوات الشقيقات من أصحاب فروض إلى عصبة (عصبة مع الغير) فيأخذن كل ما بقي بعد فروض الفرع الوارث الأنثى. ويحجبن بذلك كل مرتبة أدنى من العصبات، ومنهم الإخوة لأب.',
-    sourceRefs: ['quran-4-176', 'bukhari-6732'],
+    sourceRefs: ['bukhari-6736'],
   },
 
   // Paternal half-sisters
@@ -157,7 +157,7 @@ export const AR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'paternalHalfSister.residuaryWithHalfBrothers': {
     simple: 'تشارك الأخت لأب أو الأخوات لأب الأخَ لأب أو الإخوةَ لأب عصبةً، فتأخذ كل واحدة نصف ما يأخذه كل أخ لأب.',
     detailed: 'عند وجود أخ لأب لا تأخذ الأخوات لأب فرضا، بل يصرن عصبة معه، بنسبة 2:1 للذكر مثل حظ الأنثيين.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-176', 'bukhari-6732'],
   },
 
   // Maternal siblings
@@ -187,24 +187,24 @@ export const AR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'sonsSon.residuary': {
     simple: 'يأخذ ابن الابن أو أبناء الابن الباقي، ومعهم بنات الابن إن وُجدن بنسبة 2:1.',
     detailed: 'عند عدم وجود الابن يكون ابن الابن عصبة في مقام الابن، ويقتسم الباقي مع بنات الابن إن وُجدن بنسبة 2:1.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-11', 'bukhari-6732'],
   },
   'sonsDaughter.residuaryWithSonsSons': {
     simple: 'تأخذ بنت الابن أو بنات الابن نصف ما يأخذه كل ابن ابن، عصبةً معهم.',
     detailed: 'عند وجود ابن الابن لا تأخذ بنات الابن فرضا، بل يصرن عصبة معه بنسبة 2:1 للذكر مثل حظ الأنثيين.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-11', 'bukhari-6732'],
   },
 
   // Residuary siblings
   'fullBrother.residuary': {
     simple: 'يأخذ الأخ الشقيق أو الإخوة الأشقاء الباقي، ومعهم الأخوات الشقيقات إن وُجدن بنسبة 2:1.',
     detailed: 'الإخوة الأشقاء عصبة في مسألة الكلالة إذا لم يوجد أب أو جد ولا فرع وارث ذكر، ويقتسمون الباقي مع الأخوات الشقيقات إن وُجدن بنسبة 2:1.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-176', 'bukhari-6732'],
   },
   'paternalHalfBrother.residuary': {
     simple: 'يأخذ الأخ لأب أو الإخوة لأب الباقي، ومعهم الأخوات لأب إن وُجدن بنسبة 2:1.',
     detailed: 'عند عدم وجود أخ شقيق يكون الإخوة لأب عصبة في مسألة الكلالة، ويقتسمون الباقي مع الأخوات لأب إن وُجدن بنسبة 2:1.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['quran-4-176', 'bukhari-6732'],
   },
   'fullNephew.residuary': {
     simple: 'يأخذ ابن الأخ الشقيق أو أبناء الأخ الشقيق الباقي كله.',
@@ -256,17 +256,17 @@ export const AR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'blocked.grandmotherByMother': {
     simple: 'لا ترث الجدات ولم يُسأل عنهن، لأن الأم على قيد الحياة.',
     detailed: 'الأم الحية تحجب كل الجدات عن الميراث، فيتخطى معالج الحاسبة سؤال الجدة كليا.',
-    sourceRefs: ['bukhari-6732'],
+    sourceRefs: ['tirmidhi-2101'],
   },
   'blocked.siblingsByFatherFigure': {
     simple: 'الإخوة من كل الجهات محجوبون عن الميراث بالأب أو الجد لأب.',
     detailed: 'المذهب الحنفي أن الأب الحي (أو الجد لأب عند عدمه) يحجب جميع الإخوة - الأشقاء، والإخوة لأب، والإخوة لأم - وكل من دونهم في ترتيب العصبات.',
-    sourceRefs: ['quran-4-11'],
+    sourceRefs: ['quran-4-12', 'quran-4-176'],
   },
   'blocked.siblingsByMaleDescendant': {
     simple: 'الإخوة من كل الجهات محجوبون عن الميراث بفرع وارث ذكر للميت.',
     detailed: 'الابن أو ابن الابن يحجب جميع الإخوة - الأشقاء، والإخوة لأب، والإخوة لأم - عن الميراث.',
-    sourceRefs: ['quran-4-11'],
+    sourceRefs: ['quran-4-12', 'quran-4-176'],
   },
   'blocked.extendedByCloserHeir': {
     simple: 'لم يُسأل عن الأقارب الأبعد من جهة الأب لوجود وارث أقرب في هذه المسألة.',
@@ -283,7 +283,7 @@ export const AR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'blocked.paternalHalfSisterByFullSisters': {
     simple: 'لا ترث الأخت لأب أو الأخوات لأب لأن الأختين الشقيقتين فأكثر أخذن النصيب الكامل المتاح للأخوات.',
     detailed: 'إذا اقتسمت أختان شقيقتان فأكثر 2/3 المشترك (أو صرن عصبة مع الغير) لم يبق شيء للأخت لأب، ولا يوجد أخ لأب يجعلها عصبة.',
-    sourceRefs: ['quran-4-176'],
+    sourceRefs: ['quran-4-176', 'bukhari-6736'],
   },
   'blocked.paternalHalfBrotherByFullBrothers': {
     simple: 'لا يرث الأخ لأب أو الإخوة لأب لأن الإخوة الأشقاء أقوى قرابة فيأخذون الباقي دونهم.',
@@ -298,7 +298,7 @@ export const AR_EXPLANATIONS: Record<string, ExplanationDictionaryEntry> = {
   'blocked.paternalHalfBrotherByFullSisters': {
     simple: 'لا يرث الأخ لأب أو الإخوة لأب لأن الأخت الشقيقة أو الأخوات الشقيقات استغرقن الباقي كله عصبةً مع الغير.',
     detailed: 'إذا صارت الأخوات الشقيقات عصبة مع الفرع الوارث الأنثى أخذن كل ما بقي، وحجبن كل مرتبة أدنى من العصبات، ومنهم الإخوة لأب.',
-    sourceRefs: ['quran-4-176'],
+    sourceRefs: ['bukhari-6736'],
   },
   'blocked.residueExhausted': {
     simple: 'لا يرث هذا القريب لأن أصحاب الفروض استغرقوا التركة كلها، فلم يبق شيء للعصبة.',

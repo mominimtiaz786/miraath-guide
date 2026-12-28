@@ -52,7 +52,7 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
       {
         question: 'Why is it called Umariyyatayn?',
         answer:
-          "It means \"the two cases of Umar\": a husband with both parents, and a wife with both parents. Umar ibn al-Khattab decided both, and the Companions agreed.",
+          "It means \"the two cases of Umar\": a husband with both parents, and a wife with both parents. Umar ibn al-Khattab decided both, and the majority of the Companions agreed.",
       },
       {
         question: 'Do brothers inherit if the father is alive?',
@@ -259,7 +259,7 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
       {
         heading: 'What changes if the family is different (estate PKR 3,000,000)',
         body:
-          "Three daughters: the 2/3 is split three ways, 666,667 each; mother and father 500,000 each.\n\nThe deceased also left a wife: the fixed shares now add up to 27/24 of the estate, so [Awl](/learn/awl) reduces each of them in proportion. Wife 333,333; daughters 888,889 each; mother 444,444; father 444,444 (rounded to the nearest rupee). This is the Minbariyya case: Ali ibn Abi Talib was asked about it while on the pulpit (minbar) and answered that the wife's eighth had become a ninth.",
+          "Three daughters: the 2/3 is split three ways, 666,667 each; mother and father 500,000 each.\n\nThe deceased also left a wife: the fixed shares now add up to 27/24 of the estate, so [Awl](/learn/awl) reduces each of them in proportion. Wife 333,333; daughters 888,889 each; mother 444,444; father 444,444 (rounded to the nearest rupee). This is the Minbariyya case: Ali ibn Abi Talib is reported to have been asked about it while on the pulpit (minbar) and to have answered that the wife's eighth had become a ninth.",
       },
     ],
     faqs: [
@@ -350,7 +350,7 @@ export const COMMON_CASE_EXTRAS: Record<string, CommonCaseExtras> = {
       {
         heading: 'Residuary "through another"',
         body:
-          "A full sister normally has a fixed share. When the deceased leaves a daughter (or son's daughter) and no son, the sister instead takes whatever remains after the daughter's share. Scholars call this [asabah ma'a al-ghayr](/learn/full-and-half-siblings). It rests on the ruling of Abdullah ibn Mas'ud, reported in Sahih al-Bukhari, that he was following the Prophet's own judgement: the daughter took half, the son's daughter a sixth, and the sister the rest.",
+          "A full sister normally has a fixed share. When the deceased leaves a daughter (or son's daughter) and no son, the sister instead takes whatever remains after the daughter's share. Scholars call this [asabah ma'a al-ghayr](/learn/full-and-half-siblings). It rests on the ruling of Abdullah ibn Mas'ud, reported in Sahih al-Bukhari, that he was following the judgement of the Prophet (peace be upon him): the daughter took half, the son's daughter a sixth, and the sister the rest.",
       },
       {
         heading: 'Why she takes the remainder, not a fixed half',
