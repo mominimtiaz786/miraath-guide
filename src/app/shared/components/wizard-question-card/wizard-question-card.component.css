@@ -9,7 +9,7 @@
   gap: var(--space-5);
 }
 
-h2 {
+h1 {
   font-size: var(--fs-wizard-question);
   color: var(--color-text);
   outline: none;

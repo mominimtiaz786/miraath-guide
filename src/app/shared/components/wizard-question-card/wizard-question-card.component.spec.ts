@@ -55,7 +55,7 @@ describe('WizardQuestionCardComponent', () => {
     fixture.componentRef.setInput('question', 'A brand new question?');
     fixture.detectChanges();
     queueMicrotask(() => {
-      const heading: HTMLElement = fixture.nativeElement.querySelector('h2');
+      const heading: HTMLElement = fixture.nativeElement.querySelector('h1');
       expect(document.activeElement).toBe(heading);
       done();
     });
