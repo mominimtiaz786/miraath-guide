@@ -1,0 +1,35 @@
+# Miraath Guide
+
+> Miraath Guide is a free educational Islamic inheritance (Faraid) calculator and guide based on the Hanafi school. It explains who inherits, each heir's Qur'anic share, and how blocking (hajb), awl and radd work, with worked examples. It is not a fatwa service: complex or disputed estates should be checked with a qualified scholar.
+
+## Start here
+
+- [Islamic inheritance calculator](https://miraathguide.com/calculator): Free step-by-step calculator that divides an estate among Muslim heirs by Hanafi rules and shows each share as a fraction, a percentage and an amount.
+- [Home](https://miraathguide.com/): What Miraath Guide does, the main shares at a glance and common questions.
+- [Faraid lessons](https://miraathguide.com/learn): Lessons on Islamic inheritance, from the basic rules to awl and radd.
+- [Guides](https://miraathguide.com/guides): Guides to one heir's share at a time: wife, husband, daughter, siblings.
+- [Worked family cases](https://miraathguide.com/common-cases): Real family situations worked through share by share.
+- [Islamic inheritance starter kit](https://miraathguide.com/inheritance-guide): Free 36-page Islamic inheritance guide PDF (Hanafi): 7 worked examples, 9 fillable worksheets and an estate checklist.
+
+## Guides
+
+- [Wife's Share in Husband's Property After Death in Islam](https://miraathguide.com/guides/wife-share-in-inheritance): How much a wife inherits from her husband in Islam: 1/8 with children, 1/4 without, how two wives share it, unpaid mahr, and examples in PKR and £.
+- [Daughter's Share in Father's Property in Islam](https://miraathguide.com/guides/daughter-share-in-inheritance): A daughter's inheritance in Islam: 1/2 alone, 2/3 for two or more, half a son's share with brothers. Worked examples, why it's half, and her rights.
+- [Sister Share in Property in Islam: Brother and Sister Rules](https://miraathguide.com/guides/brother-and-sister-share-in-inheritance): A sister's share in her father's and her brother's property in Islam: the 2:1 rule, sibling shares when there are no children, and worked examples.
+
+## Lessons
+
+- [Rules of Inheritance in Islam: Who Inherits and How](https://miraathguide.com/learn/foundations-of-inheritance): The rules of inheritance in Islam explained: the Qur'anic sources, who can inherit, what prevents it, the types of heirs and the steps of every calculation.
+- [Can Grandchildren Inherit from Grandparents in Islam?](https://miraathguide.com/learn/children-and-grandchildren): When grandchildren inherit in Islam, orphaned grandchildren and Pakistan's law, plus how sons and daughters share: the 2:1 rule, 1/2 and 2/3.
+- [How to Calculate Inheritance in Islam: 8 Worked Examples](https://miraathguide.com/learn/worked-examples): How to divide inheritance in Islam step by step, with eight fully worked examples and amounts: children, parents, Umariyyatayn, Awl, Minbariyya and Radd.
+
+## Worked cases
+
+- [Two or more daughters with parents](https://miraathguide.com/common-cases/two-daughters-with-parents): Two or more daughters share two-thirds together, and the parents take their fixed sixths.
+
+## Reference
+
+- [Glossary](https://miraathguide.com/glossary): Islamic inheritance terms in plain English with the Arabic: asabah, ashab al-furud, hajb, kalalah, awl, radd and more.
+- [Sources](https://miraathguide.com/sources): The Qur'an verses (4:11, 4:12, 4:176) and hadith behind each rule.
+- [Methodology](https://miraathguide.com/methodology): The Hanafi rules behind the calculator: blocking, fixed shares, the residue, awl, radd and 20 classical test cases.
+- [About](https://miraathguide.com/about): Who builds Miraath Guide, how its rules are sourced and tested, and how to report an error.
