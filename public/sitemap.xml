@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://miraathguide.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://miraathguide.com/common-cases</loc>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://miraathguide.com/about</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://miraathguide.com/methodology</loc>
@@ -22,11 +22,11 @@
   </url>
   <url>
     <loc>https://miraathguide.com/glossary</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://miraathguide.com/inheritance-guide</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://miraathguide.com/guides</loc>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://miraathguide.com/sources</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://miraathguide.com/learn/foundations-of-inheritance</loc>
@@ -45,8 +45,20 @@
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
+    <loc>https://miraathguide.com/learn/kalalah</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://miraathguide.com/learn/radd</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://miraathguide.com/learn/worked-examples</loc>
     <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://miraathguide.com/common-cases/parents-one-daughter</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://miraathguide.com/common-cases/two-daughters-with-parents</loc>

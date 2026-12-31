@@ -314,6 +314,12 @@ export const FR_TRANSLATIONS = {
     eachInherits: 'Part individuelle',
     doesNotInherit: 'N’hérite pas dans ce cas',
   },
+  diagram: {
+    label: 'Arbre familial de cet exemple',
+    notAlive: 'Aucun en vie',
+    children: 'Enfants',
+    each: '{{amount}} chacun',
+  },
   shareTypes: {
     fixed: 'Part fixe',
     residuary: 'Résiduaire (asabah)',

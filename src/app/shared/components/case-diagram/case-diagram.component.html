@@ -1,0 +1,69 @@
+@let tree = layout();
+<figure class="diagram" role="img" [attr.aria-label]="ariaLabel()">
+  <div class="scroller">
+    <div
+      class="canvas"
+      [style.height.px]="tree.height"
+      [style.--columns]="tree.columns"
+      aria-hidden="true"
+    >
+      <svg
+        class="lines"
+        [attr.viewBox]="'0 0 ' + tree.width + ' ' + tree.height"
+        preserveAspectRatio="none"
+        focusable="false"
+      >
+        <path [attr.d]="tree.path" />
+        @if (tree.siblingPath) {
+          <path class="sibling" [attr.d]="tree.siblingPath" />
+        }
+      </svg>
+      @for (node of tree.nodes; track node.key) {
+        <div
+          class="node"
+          [class]="'node node-' + node.status"
+          [style.left.%]="node.left"
+          [style.top.px]="node.top"
+        >
+          <span class="dot">
+            @if (node.status === "root") {
+              <app-icon name="User" [size]="18" />
+            } @else {
+              <app-icon
+                [name]="node.group ? 'UsersRound' : 'UserRound'"
+                [size]="17"
+              />
+            }
+          </span>
+          <span class="name" dir="auto">{{ node.label }}</span>
+          @if (node.status === "root") {
+            <span class="amount" dir="ltr">{{ estate() }}</span>
+          } @else if (node.status === "excluded") {
+            <span class="share" dir="ltr">0</span>
+          } @else if (node.status !== "absent") {
+            @if (node.share) {
+              <span class="share" dir="ltr">{{ node.share }}</span>
+            }
+            @if (node.amount) {
+              <span class="amount" dir="ltr">{{ node.amount }}</span>
+            }
+            @if (node.each) {
+              <span class="amount" dir="auto">{{ node.each }}</span>
+            }
+          }
+        </div>
+      }
+    </div>
+  </div>
+  <figcaption class="legend" aria-hidden="true">
+    @for (item of legend(); track item.status) {
+      <span class="legend-item"
+        ><span class="swatch" [class]="'swatch swatch-' + item.status"></span
+        >{{ item.label }}</span
+      >
+    }
+  </figcaption>
+  @if (note()) {
+    <p class="note">{{ note() }}</p>
+  }
+</figure>
