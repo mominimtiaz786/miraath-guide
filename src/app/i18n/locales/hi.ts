@@ -314,6 +314,12 @@ export const HI_TRANSLATIONS = {
     eachInherits: 'हर एक को मिलता है',
     doesNotInherit: 'इस मामले में विरासत नहीं मिलती',
   },
+  diagram: {
+    label: 'इस मिसाल का ख़ानदानी शजरा',
+    notAlive: 'कोई ज़िंदा नहीं',
+    children: 'औलाद',
+    each: 'हर एक को {{amount}}',
+  },
   shareTypes: {
     fixed: 'निर्धारित हिस्सा (फ़र्ज़)',
     residuary: 'बाक़ी बचे का हक़दार (असबा)',

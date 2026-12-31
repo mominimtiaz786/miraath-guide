@@ -314,6 +314,12 @@ export const AR_TRANSLATIONS = {
     eachInherits: 'يرث كل فرد',
     doesNotInherit: 'لا يرث في هذه المسألة',
   },
+  diagram: {
+    label: 'شجرة العائلة لهذا المثال',
+    notAlive: 'لا أحد على قيد الحياة',
+    children: 'الأولاد',
+    each: '{{amount}} لكلٍّ منهم',
+  },
   shareTypes: {
     fixed: 'فرض',
     residuary: 'عصبة',

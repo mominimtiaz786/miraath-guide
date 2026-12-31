@@ -314,6 +314,12 @@ export const UR_TRANSLATIONS = {
     eachInherits: 'ہر ایک کا حصہ',
     doesNotInherit: 'اس صورت میں وارث نہیں',
   },
+  diagram: {
+    label: 'اس مثال کا خاندانی شجرہ',
+    notAlive: 'کوئی زندہ نہیں',
+    children: 'اولاد',
+    each: 'ہر ایک کو {{amount}}',
+  },
   shareTypes: {
     fixed: 'مقررہ حصہ',
     residuary: 'عصبہ (باقی ماندہ)',

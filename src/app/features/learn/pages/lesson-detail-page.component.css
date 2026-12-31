@@ -111,3 +111,8 @@ h1 {
   color: var(--color-primary);
   font-weight: 600;
 }
+
+/* Sections with diagrams render one rich-text per paragraph; keep the paragraph gap. */
+.lesson-section app-rich-text + app-rich-text {
+  margin-top: var(--space-3);
+}

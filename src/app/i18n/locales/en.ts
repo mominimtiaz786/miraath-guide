@@ -314,6 +314,12 @@ export const EN_TRANSLATIONS = {
     eachInherits: 'Each inherits',
     doesNotInherit: 'Does not inherit in this case',
   },
+  diagram: {
+    label: 'Family tree for this example',
+    notAlive: 'None living',
+    children: 'Children',
+    each: '{{amount}} each',
+  },
   shareTypes: {
     fixed: 'Fixed share',
     residuary: 'Residuary (Asabah)',

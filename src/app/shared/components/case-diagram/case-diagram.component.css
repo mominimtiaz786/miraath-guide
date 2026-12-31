@@ -1,0 +1,217 @@
+:host {
+  display: block;
+  margin: var(--space-4) 0 var(--space-5);
+}
+
+.diagram {
+  margin: 0;
+  padding: var(--space-4) var(--space-3) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-ivory);
+}
+
+.scroller {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.canvas {
+  --node-width: 96px;
+  position: relative;
+  width: 100%;
+  min-width: calc(var(--columns, 1) * var(--node-width));
+}
+
+:host-context([dir="rtl"]) .canvas {
+  transform: scaleX(-1);
+}
+
+.lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.lines path {
+  fill: none;
+  stroke: var(--color-green-soft-25);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.lines path.sibling {
+  stroke-dasharray: 4 4;
+}
+
+.node {
+  position: absolute;
+  width: var(--node-width);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1px;
+  transform: translateX(-50%);
+}
+
+:host-context([dir="rtl"]) .node {
+  transform: translateX(-50%) scaleX(-1);
+}
+
+.dot {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-pill);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 3px;
+  --dot-fill: var(--color-green-soft-09);
+  background:
+    linear-gradient(var(--dot-fill), var(--dot-fill)), var(--color-bg-ivory);
+  border: 1.5px solid transparent;
+  --icon-color: var(--color-primary);
+}
+
+.name {
+  font-size: 12px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: var(--color-text);
+  max-width: var(--node-width);
+}
+
+.share {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.amount {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+}
+
+.node-root .dot {
+  --dot-fill: var(--color-primary);
+  --icon-color: var(--color-on-primary);
+}
+
+.node-residuary .dot {
+  --dot-fill: var(--color-gold-soft-12);
+  border-color: var(--color-gold);
+  --icon-color: var(--color-gold);
+}
+
+.node-residuary .share {
+  color: var(--color-gold);
+}
+
+.node-fixed-plus-residue .dot {
+  background:
+    linear-gradient(
+      90deg,
+      var(--color-green-soft-09) 50%,
+      var(--color-gold-soft-30) 50%
+    ),
+    var(--color-bg-ivory);
+  border-color: var(--color-gold);
+}
+
+.node-radd .dot {
+  border-color: var(--color-gold);
+}
+
+.node-excluded .dot {
+  --dot-fill: var(--color-charcoal-soft-06);
+  --icon-color: var(--color-text-disabled);
+}
+
+.node-absent .dot {
+  --dot-fill: transparent;
+  border: 1.5px dashed var(--color-text-disabled);
+  --icon-color: var(--color-text-disabled);
+}
+
+.node-excluded .name,
+.node-absent .name,
+.node-excluded .share,
+.node-absent .share {
+  color: var(--color-text-disabled);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2) var(--space-4);
+  margin-top: var(--space-2);
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: var(--radius-pill);
+  background: var(--color-green-soft-09);
+  border: 1.5px solid var(--color-green-soft-25);
+}
+
+.swatch-residuary {
+  background: var(--color-gold-soft-12);
+  border-color: var(--color-gold);
+}
+
+.swatch-fixed-plus-residue {
+  background: linear-gradient(
+    90deg,
+    var(--color-green-soft-09) 50%,
+    var(--color-gold-soft-30) 50%
+  );
+  border-color: var(--color-gold);
+}
+
+.swatch-radd {
+  border-color: var(--color-gold);
+}
+
+.swatch-excluded {
+  background: var(--color-charcoal-soft-06);
+  border-color: var(--color-charcoal-soft-06);
+}
+
+.swatch-absent {
+  background: transparent;
+  border: 1.5px dashed var(--color-text-disabled);
+}
+
+.note {
+  margin: var(--space-2) 0 0;
+  font-size: 12px;
+  text-align: center;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 480px) {
+  .diagram {
+    padding-inline: var(--space-1);
+  }
+
+  .canvas {
+    --node-width: 76px;
+  }
+
+  .name {
+    font-size: 11px;
+  }
+}
