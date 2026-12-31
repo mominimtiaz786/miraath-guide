@@ -36,7 +36,10 @@ import {
 import { getLocaleDefinition } from '../../../i18n/config/locale.config';
 import { CaseDiagramComponent } from '../../../shared/components/case-diagram/case-diagram.component';
 import { LESSON_DIAGRAMS } from '../../../data/diagrams/lesson-diagrams';
-import { CaseDiagram } from '../../../data/diagrams/case-diagram.model';
+import {
+  diagramsAfter,
+  paragraphsOf,
+} from '../../../data/diagrams/case-diagram.model';
 
 @Component({
   selector: 'app-lesson-detail-page',
@@ -98,27 +101,8 @@ export class LessonDetailPageComponent implements OnDestroy {
     () => LESSON_DIAGRAMS[this.slug() ?? ''] ?? {},
   );
 
-  /** Same paragraph split as RichTextComponent, so a diagram can follow its own example. */
-  protected paragraphsOf(body: string): string[] {
-    return body
-      .split(/\n\s*\n/)
-      .map((p) => p.trim())
-      .filter(Boolean);
-  }
-
-  /** Diagrams after paragraph `index`; any whose paragraph a translation lacks go after the last one. */
-  protected diagramsAfter(
-    section: Record<number, CaseDiagram[]>,
-    index: number,
-    count: number,
-  ): CaseDiagram[] {
-    const own = section[index] ?? [];
-    if (index !== count - 1) return own;
-    const overflow = Object.entries(section)
-      .filter(([key]) => Number(key) >= count)
-      .flatMap(([, diagrams]) => diagrams);
-    return [...own, ...overflow];
-  }
+  protected readonly paragraphsOf = paragraphsOf;
+  protected readonly diagramsAfter = diagramsAfter;
   protected readonly relatedCases = computed(
     () =>
       this.lesson()

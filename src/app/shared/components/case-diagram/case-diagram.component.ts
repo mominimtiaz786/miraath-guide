@@ -53,6 +53,7 @@ const TOP = 6;
 const TEXT_BOTTOM = 112;
 const LEGEND_ORDER: DiagramStatus[] = [
   'fixed',
+  'fixed-plus-residue',
   'residuary',
   'radd',
   'excluded',

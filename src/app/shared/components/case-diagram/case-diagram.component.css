@@ -110,6 +110,17 @@
   color: var(--color-gold);
 }
 
+.node-fixed-plus-residue .dot {
+  background:
+    linear-gradient(
+      90deg,
+      var(--color-green-soft-09) 50%,
+      var(--color-gold-soft-30) 50%
+    ),
+    var(--color-bg-ivory);
+  border-color: var(--color-gold);
+}
+
 .node-radd .dot {
   border-color: var(--color-gold);
 }
@@ -158,6 +169,15 @@
 
 .swatch-residuary {
   background: var(--color-gold-soft-12);
+  border-color: var(--color-gold);
+}
+
+.swatch-fixed-plus-residue {
+  background: linear-gradient(
+    90deg,
+    var(--color-green-soft-09) 50%,
+    var(--color-gold-soft-30) 50%
+  );
   border-color: var(--color-gold);
 }
 
